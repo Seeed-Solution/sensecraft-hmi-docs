@@ -1,6 +1,6 @@
 ---
 title: 快速开始
-description: 一份实用指南，帮助您在 SenseCraft HMI 中配对第一台设备、查看设备状态并在需要时更新固件。
+description: 一份实用指南，帮助您在 SenseCraft Seeedash 中配对第一台设备、查看设备状态并在需要时更新固件。
 last_update:
   date: 11/05/2026
   author: dimo
@@ -8,11 +8,11 @@ last_update:
 
 <a id="overview"></a>
 
-本指南将带您完成 SenseCraft HMI 的首次使用核心流程，包括连接兼容设备、将其与您的账户配对、查看设备状态，以及在需要时更新固件。
+本指南将带您完成 SenseCraft Seeedash 的首次使用核心流程，包括连接兼容设备、将其与您的账户配对、查看设备状态，以及在需要时更新固件。
 
 如果您是第一次使用该平台，我们建议先阅读 [概览](/zh/overview/) 了解平台介绍、账户注册方式和核心功能。
 
-以下示例将以 **reTerminal E1002** 为例，演示 SenseCraft HMI 的基本使用流程。
+以下示例将以 **reTerminal E1002** 为例，演示 SenseCraft Seeedash 的基本使用流程。
 
 如果您使用的是其他设备，也可以按照相同的整体流程进行操作。您可以前往 [支持的硬件](/zh/supported_hardware/) 查找对应设备页面，或直接通过下方链接跳转到相应的 wiki 指南。
 
@@ -34,7 +34,7 @@ last_update:
 :::tip
 在配对设备之前，我们建议先将设备更新到最新固件版本，以获得最佳兼容性、错误修复和新功能支持。
 
-如果您希望先快速体验 SenseCraft HMI 平台，也可以暂时跳过这一节。
+如果您希望先快速体验 SenseCraft Seeedash 平台，也可以暂时跳过这一节。
 :::
 
 开始之前，请确认您已准备好：
@@ -42,7 +42,7 @@ last_update:
 * **稳定的网络连接**，用于下载固件文件
 * **受支持的浏览器**，例如 Chrome、Firefox、Safari 或 Edge
 * **足够的设备电量**，以确保更新过程安全完成
-* **一个已注册并可正常登录的 SenseCraft HMI 账户**
+* **一个已注册并可正常登录的 SenseCraft Seeedash 账户**
 
 ### 步骤 1：通过 USB 连接设备
 使用 USB 数据线将设备连接到您的电脑。
@@ -70,7 +70,7 @@ last_update:
 ### 刷写完成后
 等待设备自动重启，这可能需要一点时间。
 
-如果您执行的是 **Full Flash**，由于刷写过程中已清除设备中保存的设置，设备重启后需要重新完成设置。重启后它会返回配置模式。请先重新连接 Wi-Fi，然后按照下一节的步骤再次与 SenseCraft HMI 配对。
+如果您执行的是 **Full Flash**，由于刷写过程中已清除设备中保存的设置，设备重启后需要重新完成设置。重启后它会返回配置模式。请先重新连接 Wi-Fi，然后按照下一节的步骤再次与 SenseCraft Seeedash 配对。
 
 例如，如果您使用的是 reTerminal E1002，那么执行 **Full Flash** 后，设备屏幕会显示如下画面：
 
@@ -95,7 +95,7 @@ last_update:
 
 <div style={{textAlign:'center'}}><img src="https://files.seeedstudio.com/wiki/reterminal_e10xx/img/136.png" style={{width:600, height:'auto'}}/></div>
 
-### 步骤 4：在 SenseCraft HMI 中添加设备
+### 步骤 4：在 SenseCraft Seeedash 中添加设备
 回到 **Device** 页面后，点击 **+ Add NEW Device** 开始添加设备。
 
 <div style={{textAlign:'center'}}><img src="https://files.seeedstudio.com/wiki/hmi/img/hmi_getting_started_4.png" style={{width:600, height:'auto'}}/></div><br />

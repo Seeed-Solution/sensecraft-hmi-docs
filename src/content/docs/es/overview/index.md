@@ -1,12 +1,12 @@
 ---
-description: Introducción a SenseCraft HMI, una plataforma de UI sin código para pantallas ePaper. Conoce sus funciones, registro, actualización de firmware y cómo desplegar tu primera página.
+description: Introducción a SenseCraft Seeedash, una plataforma de UI sin código para pantallas ePaper. Conoce sus funciones, registro, actualización de firmware y cómo desplegar tu primera página.
 title: Descripción general
 last_update:
   date: 11/05/2026
   author: dimo
 ---
 
-**[SenseCraft HMI](https://sensecraft.seeed.cc/hmi)** es la plataforma en la nube de diseño de UI de Seeed Studio, creada específicamente para dispositivos con pantallas ePaper. Con ella, puedes diseñar páginas, ajustar contenido y desplegarlo en tu dispositivo rápidamente, sin escribir código.
+**[SenseCraft Seeedash](https://sensecraft.seeed.cc/hmi)** es la plataforma en la nube de diseño de UI de Seeed Studio, creada específicamente para dispositivos con pantallas ePaper. Con ella, puedes diseñar páginas, ajustar contenido y desplegarlo en tu dispositivo rápidamente, sin escribir código.
 
 <div style={{textAlign:'center'}}>
   <img src="https://files.seeedstudio.com/wiki/hmi/img/hmi_overview_1.png" style={{width:'100%', maxWidth:'900px', height:'auto', borderRadius:'8px'}}/>
@@ -26,7 +26,7 @@ last_update:
 <a id="pricing"></a>
 ### Precios
 
-SenseCraft HMI se encuentra actualmente en **Beta** y su uso es **gratuito**.
+SenseCraft Seeedash se encuentra actualmente en **Beta** y su uso es **gratuito**.
 
 Aunque la plataforma es gratuita, las funciones de generación con IA están sujetas a límites de uso.
 
@@ -36,7 +36,7 @@ Aunque la plataforma es gratuita, las funciones de generación con IA están suj
 <a id="sign-up-and-log-in"></a>
 ### Registro e inicio de sesión
 
-SenseCraft HMI utiliza un sistema de cuenta unificado. Puedes iniciar sesión con una cuenta existente de SenseCraft, SenseCAP, Google o GitHub. Si todavía no tienes una cuenta, también puedes crear una desde la misma página de inicio de sesión.
+SenseCraft Seeedash utiliza un sistema de cuenta unificado. Puedes iniciar sesión con una cuenta existente de SenseCraft, SenseCAP, Google o GitHub. Si todavía no tienes una cuenta, también puedes crear una desde la misma página de inicio de sesión.
 
 Haz clic en **Log in** en la esquina inferior izquierda para abrir la página de acceso y elige la opción que corresponda a tu situación:
 
@@ -58,7 +58,7 @@ Si olvidaste tu contraseña, haz clic en **Forgot Password** en la página de in
   <img src="https://files.seeedstudio.com/wiki/hmi/img/113.png" style={{width:'100%', maxWidth:'900px', height:'auto', borderRadius:'8px'}}/>
 </div>
 
-Después de iniciar sesión correctamente, accederás a la página **Home** de SenseCraft HMI, donde podrás empezar a explorar la plataforma.
+Después de iniciar sesión correctamente, accederás a la página **Home** de SenseCraft Seeedash, donde podrás empezar a explorar la plataforma.
 
 Para empezar, sigue la [Guía de inicio rápido](/es/guides/getting_started/) para crear tu primera página paso a paso.
 

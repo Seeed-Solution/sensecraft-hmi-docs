@@ -1,5 +1,5 @@
 ---
-description: SenseCraft HMI のワークスペースの使い方を学びます。基本描画、高度なコンポーネント、データ連携、カスタムウィジェットを含みます。
+description: SenseCraft Seeedash のワークスペースの使い方を学びます。基本描画、高度なコンポーネント、データ連携、カスタムウィジェットを含みます。
 title: Canvas Designer
 last_update:
   date: 11/05/2026

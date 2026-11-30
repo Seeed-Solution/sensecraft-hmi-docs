@@ -1,12 +1,12 @@
 ---
 title: 支持的硬件
-description: SenseCraft HMI 兼容设备完整列表，包括规格、产品预览和计划支持情况。
+description: SenseCraft Seeedash 兼容设备完整列表，包括规格、产品预览和计划支持情况。
 last_update:
   date: 11/05/2026
   author: dimo
 ---
 
-SenseCraft HMI 支持越来越多的 ePaper 显示设备。以下是按产品系列整理的完整兼容性概览。
+SenseCraft Seeedash 支持越来越多的 ePaper 显示设备。以下是按产品系列整理的完整兼容性概览。
 
 ## 兼容性表格
 <a id="compatibility-table"></a>
@@ -98,10 +98,10 @@ reTerminal E1002 配备 **7.3 英寸 ACeP 全彩 ePaper 显示屏**。它在保�
 </div><br />
 
 #### 简介
-reTerminal E1003 是一款 **10.3 英寸（1404×1872）16 级灰度 ePaper 显示设备**，基于 **ESP32-S3**。它原生支持 **SenseCraft HMI（无代码）**，并在 v1.1.2 固件中启用了触摸交互，同时仍兼容 Arduino 和 PlatformIO。未来更新还将支持开源触摸库和 ESPHome 驱动。
+reTerminal E1003 是一款 **10.3 英寸（1404×1872）16 级灰度 ePaper 显示设备**，基于 **ESP32-S3**。它原生支持 **SenseCraft Seeedash（无代码）**，并在 v1.1.2 固件中启用了触摸交互，同时仍兼容 Arduino 和 PlatformIO。未来更新还将支持开源触摸库和 ESPHome 驱动。
 
 #### 核心特性
-- 10.3 英寸单色 ePaper 显示屏，在 HMI 固件 v1.1.2 中支持触摸交互
+- 10.3 英寸单色 ePaper 显示屏，在 Seeedash 固件 v1.1.2 中支持触摸交互
 - 16 级灰度，1404×1872 高分辨率
 - 超低功耗，续航最高可达 6 个月
 
@@ -120,7 +120,7 @@ reTerminal E1003 是一款 **10.3 英寸（1404×1872）16 级灰度 ePaper 显�
 </div><br />
 
 #### 简介
-reTerminal E1004 配备 **13.3 英寸全彩 ePaper 显示屏**，基于 **ESP32-S3**。它支持 **SenseCraft HMI** 进行无代码仪表板设计和图像上传，同时完全兼容 **Home Assistant**、Arduino 和 ESP-IDF 开发。
+reTerminal E1004 配备 **13.3 英寸全彩 ePaper 显示屏**，基于 **ESP32-S3**。它支持 **SenseCraft Seeedash** 进行无代码仪表板设计和图像上传，同时完全兼容 **Home Assistant**、Arduino 和 ESP-IDF 开发。
 
 #### 核心特性
 - 13.3 英寸全彩 ePaper 显示屏
@@ -152,7 +152,7 @@ reTerminal E1004 配备 **13.3 英寸全彩 ePaper 显示屏**，基于 **ESP32-
 </div>
 
 #### 简介
-**EE02** 是一款高性能 **ESP32-S3** 驱动板，专为 **13.3 英寸** E-Ink 显示屏优化。它集成了 Wi-Fi 和蓝牙，可在 IoT 应用中实现便捷的无线连接。EE02 简化了大尺寸显示屏的控制流程，并完整支持 **SenseCraft HMI** 平台，方便进行无代码内容管理。
+**EE02** 是一款高性能 **ESP32-S3** 驱动板，专为 **13.3 英寸** E-Ink 显示屏优化。它集成了 Wi-Fi 和蓝牙，可在 IoT 应用中实现便捷的无线连接。EE02 简化了大尺寸显示屏的控制流程，并完整支持 **SenseCraft Seeedash** 平台，方便进行无代码内容管理。
 
 #### 特性
 
@@ -272,7 +272,7 @@ EE04 显示驱动板采用 **XIAO ESP32-S3 Plus**，支持 **24-pin** 和 **50-p
 
 #### 简介
 
-EE05 显示驱动板采用 **XIAO ESP32-S3 Plus**，支持多种 **24-pin ePaper 显示屏**，并可配合 SenseCraft HMI 进行无代码界面设计与下发。它配备扩展 IO、JST 电池接口和电源开关，非常适合低功耗智能显示应用。
+EE05 显示驱动板采用 **XIAO ESP32-S3 Plus**，支持多种 **24-pin ePaper 显示屏**，并可配合 SenseCraft Seeedash 进行无代码界面设计与下发。它配备扩展 IO、JST 电池接口和电源开关，非常适合低功耗智能显示应用。
 
 #### 特性
 
@@ -280,7 +280,7 @@ EE05 显示驱动板采用 **XIAO ESP32-S3 Plus**，支持多种 **24-pin ePaper
 - **广泛的显示兼容性：** 兼容多种 24-pin ePaper 显示屏，可满足不同项目需求。
 - **扩展 IO 接口：** 可连接温湿度等额外传感器，进一步扩展功能。
 - **带开关的 BAT 接口：** 方便连接电池，并支持高效电源管理和节能。
-- **支持 SenseCraft HMI：** 您可以借助 SenseCraft HMI 在无需编写代码的情况下完成设计、配置和下发。
+- **支持 SenseCraft Seeedash：** 您可以借助 SenseCraft Seeedash 在无需编写代码的情况下完成设计、配置和下发。
 
 #### 支持的 ePaper 屏幕
 
@@ -312,7 +312,7 @@ EE05 显示驱动板采用 **XIAO ESP32-S3 Plus**，支持多种 **24-pin ePaper
 
 #### 简介
 
-**TRMNL 7.5" (OG) DIY Kit** 是一款开放硬件 ePaper 套件，配备 7.5 英寸单色显示屏。您可以在该套件上安装 SenseCraft HMI，作为默认 TRMNL 固件的无代码替代方案。
+**TRMNL 7.5" (OG) DIY Kit** 是一款开放硬件 ePaper 套件，配备 7.5 英寸单色显示屏。您可以在该套件上安装 SenseCraft Seeedash，作为默认 TRMNL 固件的无代码替代方案。
 
 #### 特性
 

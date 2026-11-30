@@ -1,6 +1,6 @@
 ---
 title: はじめに
-description: SenseCraft HMI で最初のデバイスをペアリングし、デバイス状態を確認し、必要に応じてファームウェアを更新するための実践ガイド。
+description: SenseCraft Seeedash で最初のデバイスをペアリングし、デバイス状態を確認し、必要に応じてファームウェアを更新するための実践ガイド。
 last_update:
   date: 11/05/2026
   author: dimo
@@ -8,11 +8,11 @@ last_update:
 
 <a id="overview"></a>
 
-このガイドでは、SenseCraft HMI の初回利用における主要な流れとして、対応デバイスの接続、アカウントとのペアリング、デバイス状態の確認、必要に応じたファームウェア更新を順に説明します。
+このガイドでは、SenseCraft Seeedash の初回利用における主要な流れとして、対応デバイスの接続、アカウントとのペアリング、デバイス状態の確認、必要に応じたファームウェア更新を順に説明します。
 
 プラットフォームを初めて利用する場合は、まず [概要](/ja/overview/) を読んで、プラットフォーム紹介、アカウント登録方法、主な機能を把握することをおすすめします。
 
-以下では、**reTerminal E1002** を例に、SenseCraft HMI の基本的なワークフローを説明します。
+以下では、**reTerminal E1002** を例に、SenseCraft Seeedash の基本的なワークフローを説明します。
 
 別のデバイスを使っている場合でも、同じ基本的な流れで進められます。[対応ハードウェア](/ja/supported_hardware/) から該当デバイスのページを確認するか、以下のリンクから対応する wiki ガイドへ直接移動できます。
 
@@ -34,7 +34,7 @@ last_update:
 :::tip
 デバイスをペアリングする前に、最新のファームウェアへ更新しておくことをおすすめします。これにより、互換性の向上、不具合修正、新機能のサポートを最適な状態で利用できます。
 
-すぐに SenseCraft HMI を試したい場合は、この更新セクションを後回しにしても構いません。
+すぐに SenseCraft Seeedash を試したい場合は、この更新セクションを後回しにしても構いません。
 :::
 
 開始前に、以下を準備してください：
@@ -42,7 +42,7 @@ last_update:
 * **安定したインターネット接続**：ファームウェアファイルをダウンロードするため
 * **対応ブラウザー**：Chrome、Firefox、Safari、Edge など
 * **十分なデバイス電源**：安全に書き込みを完了するため
-* **登録済みの SenseCraft HMI アカウント**：プラットフォームにアクセスできる状態
+* **登録済みの SenseCraft Seeedash アカウント**：プラットフォームにアクセスできる状態
 
 ### ステップ 1：USB でデバイスを接続
 USB ケーブルを使ってデバイスをコンピューターに接続します。
@@ -70,7 +70,7 @@ USB ケーブルを使ってデバイスをコンピューターに接続しま�
 ### 書き込み後
 デバイスが自動的に再起動するまで待ちます。これには少し時間がかかる場合があります。
 
-**Full Flash** を実行した場合は、書き込み中に保存済み設定が消去されるため、再起動後にもう一度セットアップが必要です。再起動後、デバイスは設定モードに戻ります。まず Wi-Fi に再接続し、その後、次のセクションの手順に従って SenseCraft HMI と再度ペアリングしてください。
+**Full Flash** を実行した場合は、書き込み中に保存済み設定が消去されるため、再起動後にもう一度セットアップが必要です。再起動後、デバイスは設定モードに戻ります。まず Wi-Fi に再接続し、その後、次のセクションの手順に従って SenseCraft Seeedash と再度ペアリングしてください。
 
 たとえば reTerminal E1002 を使用している場合、**Full Flash** のあと、デバイス画面には次のように表示されます。
 
@@ -95,7 +95,7 @@ USB ケーブルを使ってデバイスをコンピューターに接続しま�
 
 <div style={{textAlign:'center'}}><img src="https://files.seeedstudio.com/wiki/reterminal_e10xx/img/136.png" style={{width:600, height:'auto'}}/></div>
 
-### ステップ 4：SenseCraft HMI でデバイスを追加
+### ステップ 4：SenseCraft Seeedash でデバイスを追加
 **Device** ページで **+ Add NEW Device** をクリックします。
 
 <div style={{textAlign:'center'}}><img src="https://files.seeedstudio.com/wiki/hmi/img/hmi_getting_started_4.png" style={{width:600, height:'auto'}}/></div><br />

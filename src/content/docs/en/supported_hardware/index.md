@@ -1,27 +1,28 @@
 ---
 title: Supported Hardware
-description: Complete list of devices compatible with SenseCraft HMI, including specs, product previews, and planned support.
+description: Complete list of devices compatible with SenseCraft Seeedash, including specs, product previews, and planned support.
 last_update:
   date: 11/05/2026
   author: dimo
 ---
 
-[SenseCraft HMI](https://sensecraft.seeed.cc/hmi) supports a growing range of ePaper display devices. Below is the full compatibility overview, organized by product series.
+[SenseCraft Seeedash](https://sensecraft.seeed.cc/hmi) supports a growing range of ePaper display devices. Below is the full compatibility overview, organized by product series.
 
 ## Compatibility Table
 <a id="compatibility-table"></a>
 
-| Device | Display Size | Colors | Resolution |
-|---|---|---|---|
-| [reTerminal E1001](https://www.seeedstudio.com/reTerminal-E1001-p-6534.html) | 7.5" | Monochrome (4-level grayscale) | 800×480 |
-| [reTerminal E1002](https://www.seeedstudio.com/reTerminal-E1002-p-6533.html) | 7.3" | Full color (Spectra 6) | 800×480 |
-| [reTerminal E1003](https://www.seeedstudio.com/catalogsearch/result/?q=e1003) | 10.3" | Monochrome (16-level grayscale) | 1404×1872 |
-| [reTerminal E1004](https://www.seeedstudio.com/reTerminal-E1004-p-6692.html) | 13.3" | Full color (Spectra 6) | 1200×1600 |
-| [XIAO ePaper DIY Kit EE02](https://www.seeedstudio.com/XIAO-ePaper-DIY-Kit-EE02-for-13-3-Spectratm-6-E-Ink.html) | 13.3" | Full color (Spectra 6) | 1200×1600 |
-| [XIAO ePaper DIY Kit EE03](https://www.seeedstudio.com/XIAO-ePaper-DIY-Kit-EE03-for-10-3-Monochrome-ePaper-Display.html) | 10.3" | Monochrome (16-level grayscale) | 1404×1872 |
-| [XIAO ePaper DIY Kit EE04](https://www.seeedstudio.com/XIAO-ePaper-EE04-DIY-Bundle-Kit.html) | 1.54"–7.5" | Monochrome / Color | Varies by panel |
-| [XIAO ePaper DIY Kit EE05](https://www.seeedstudio.com/XIAO-ePaper-DIY-Kit-ESP32-S3-EE05.html) | 1.54"–7.5" | Monochrome / Color | Varies by panel |
-| [TRMNL 7.5" (OG) DIY Kit](https://www.seeedstudio.com/TRMNL-7-5-Inch-OG-DIY-Kit-p-6481.html) | 7.5" | Monochrome (4-level grayscale) | 800×480 |
+| Device | Display Size | Colors | Resolution | Platform |
+|---|---|---|---|---|
+| [reTerminal E1001](https://www.seeedstudio.com/reTerminal-E1001-p-6534.html) | 7.5" | Monochrome (4-level grayscale) | 800×480 | Web & App |
+| [reTerminal E1002](https://www.seeedstudio.com/reTerminal-E1002-p-6533.html) | 7.3" | Full color (Spectra 6) | 800×480 | Web & App |
+| [reTerminal E1003](https://www.seeedstudio.com/catalogsearch/result/?q=e1003) | 10.3" | Monochrome (16-level grayscale) | 1404×1872 | Web & App |
+| [reTerminal E1004](https://www.seeedstudio.com/reTerminal-E1004-p-6692.html) | 13.3" | Full color (Spectra 6) | 1200×1600 | Web & App |
+| [reTerminal Sticky](https://www.seeedstudio.com/reTerminal-Sticky-p-6861.html) | 3.97" | Monochrome (black & white) | 480×800 | Web & App |
+| [XIAO ePaper DIY Kit EE02](https://www.seeedstudio.com/XIAO-ePaper-DIY-Kit-EE02-for-13-3-Spectratm-6-E-Ink.html) | 13.3" | Full color (Spectra 6) | 1200×1600 | Web only |
+| [XIAO ePaper DIY Kit EE03](https://www.seeedstudio.com/XIAO-ePaper-DIY-Kit-EE03-for-10-3-Monochrome-ePaper-Display.html) | 10.3" | Monochrome (16-level grayscale) | 1404×1872 | Web only |
+| [XIAO ePaper DIY Kit EE04](https://www.seeedstudio.com/XIAO-ePaper-EE04-DIY-Bundle-Kit.html) | 1.54"–7.5" | Monochrome / Color | Varies by panel | Web only |
+| [XIAO ePaper DIY Kit EE05](https://www.seeedstudio.com/XIAO-ePaper-DIY-Kit-ESP32-S3-EE05.html) | 1.54"–7.5" | Monochrome / Color | Varies by panel | Web only |
+| [TRMNL 7.5" (OG) DIY Kit](https://www.seeedstudio.com/TRMNL-7-5-Inch-OG-DIY-Kit-p-6481.html) | 7.5" | Monochrome (4-level grayscale) | 800×480 | Web only |
 
 ---
 
@@ -128,10 +129,10 @@ The reTerminal E1002 features a **7.3-inch ACeP full-color ePaper display**. It 
 </div><br />
 
 #### Introduction
-The reTerminal E1003 is a **10.3-inch (1404×1872) 16-level grayscale ePaper display** powered by an **ESP32-S3**. It natively supports **[SenseCraft HMI](https://sensecraft.seeed.cc/hmi) (no-code)**—with touch interaction enabled in v1.1.2—while remaining compatible with Arduino and PlatformIO. Future updates will include open-source touch libraries and ESPHome driver support.
+The reTerminal E1003 is a **10.3-inch (1404×1872) 16-level grayscale ePaper display** powered by an **ESP32-S3**. It natively supports **[SenseCraft Seeedash](https://sensecraft.seeed.cc/hmi) (no-code)**—with touch interaction enabled in v1.1.2—while remaining compatible with Arduino and PlatformIO. Future updates will include open-source touch libraries and ESPHome driver support.
 
 #### Key Features
-- 10.3-inch monochrome ePaper display with touch interaction support on HMI firmware v1.1.2
+- 10.3-inch monochrome ePaper display with touch interaction support on Seeedash firmware v1.1.2
 - 16-level grayscale with 1404×1872 high resolution
 - Up to 6-month battery life with ultra-low power operation
 
@@ -162,7 +163,7 @@ The reTerminal E1003 is a **10.3-inch (1404×1872) 16-level grayscale ePaper dis
 </div><br />
 
 #### Introduction
-The reTerminal E1004 features a **13.3-inch full-color ePaper display** powered by an **ESP32-S3**. It supports **[SenseCraft HMI](https://sensecraft.seeed.cc/hmi)** for no-code dashboarding and image uploads, with full compatibility for **Home Assistant**, Arduino, and ESP-IDF development.
+The reTerminal E1004 features a **13.3-inch full-color ePaper display** powered by an **ESP32-S3**. It supports **[SenseCraft Seeedash](https://sensecraft.seeed.cc/hmi)** for no-code dashboarding and image uploads, with full compatibility for **Home Assistant**, Arduino, and ESP-IDF development.
 
 #### Key Features
 - 13.3-inch full-color ePaper display
@@ -183,6 +184,29 @@ The reTerminal E1004 features a **13.3-inch full-color ePaper display** powered 
     <strong><span><font color={'FFFFFF'} size={"4"}>View Template</font></span></strong>
   </a>
 </div>
+
+<a id="reterminal-sticky"></a>
+### reTerminal Sticky
+
+<div style="text-align:center">
+  <img src="https://files.seeedstudio.com/wiki/reTerminal_Tesserae/img/sticky-product.jpg" alt="reTerminal Sticky" style="width:480px;height:auto;margin:0 auto" />
+</div><br />
+
+<div class="get_one_now_container" style="text-align:center">
+  <a class="get_one_now_item" href="https://www.seeedstudio.com/reTerminal-Sticky-p-6861.html" target="_blank" rel="noopener noreferrer">
+    <strong><span><font color="#FFFFFF" size="4">Get One Now</font></span></strong>
+  </a>
+</div><br />
+
+#### Introduction
+The reTerminal Sticky is a **3.97-inch monochrome ePaper display** built as an AI-powered note board for the home. It shows family notes, reminders, weather, photos, and smart home controls at a glance, and can be managed from both the **SenseCraft Seeedash Web platform** and the **mobile app**.
+
+#### Key Features
+- 3.97-inch monochrome (black & white) ePaper display
+- 480×800 resolution
+- AI-generated notes and reminders, plus weather and smart home controls
+- Magnetic, portable design for placement anywhere at home
+- Supported by both the SenseCraft Seeedash Web platform and mobile app
 
 ---
 
@@ -209,7 +233,7 @@ The reTerminal E1004 features a **13.3-inch full-color ePaper display** powered 
 </div>
 
 #### Introduction
-The **EE02** is a high-performance **ESP32-S3** driver board optimized for **13.3-inch** E-ink displays. It features integrated Wi-Fi and Bluetooth for seamless wireless connectivity in IoT applications. The EE02 simplifies large-format display control and fully supports the **[SenseCraft HMI](https://sensecraft.seeed.cc/hmi)** platform for effortless no-code content management.
+The **EE02** is a high-performance **ESP32-S3** driver board optimized for **13.3-inch** E-ink displays. It features integrated Wi-Fi and Bluetooth for seamless wireless connectivity in IoT applications. The EE02 simplifies large-format display control and fully supports the **[SenseCraft Seeedash](https://sensecraft.seeed.cc/hmi)** platform for effortless no-code content management.
 
 #### Features
 
@@ -344,7 +368,7 @@ Powered by **XIAO ESP32-S3** Plus, the display board EE04 supports both **24-pin
 
 #### Introduction
 
-Powered by the XIAO ESP32-S3 Plus, the display board EE05 supports a wide range of 24-pin ePaper displays and works with [SenseCraft HMI](https://sensecraft.seeed.cc/hmi) for no-code UI design and deployment. With extension IO and a battery connector power switch, it is ideal for low-power smart display applications.
+Powered by the XIAO ESP32-S3 Plus, the display board EE05 supports a wide range of 24-pin ePaper displays and works with [SenseCraft Seeedash](https://sensecraft.seeed.cc/hmi) for no-code UI design and deployment. With extension IO and a battery connector power switch, it is ideal for low-power smart display applications.
 
 #### Features
 
@@ -352,7 +376,7 @@ Powered by the XIAO ESP32-S3 Plus, the display board EE05 supports a wide range 
 - **Versatile Display Support:** Compatible with a wide range of 24-pin ePaper displays for various project requirements.
 - **Extension IO Port:** Enables connection of additional sensors, such as temperature and humidity sensors, for enhanced functionality.
 - **BAT Connector with Switch:** Provides simple battery connection and integrates a switch, enabling efficient power management and energy savings.
-- **SenseCraft HMI Support:** Use [SenseCraft HMI](https://sensecraft.seeed.cc/hmi) to design, configure, and deploy dashboards without writing code.
+- **SenseCraft Seeedash Support:** Use [SenseCraft Seeedash](https://sensecraft.seeed.cc/hmi) to design, configure, and deploy dashboards without writing code.
 
 #### Supported ePaper Panels
 
@@ -385,7 +409,7 @@ Powered by the XIAO ESP32-S3 Plus, the display board EE05 supports a wide range 
 
 #### Introduction
 
-The **TRMNL 7.5" (OG) DIY Kit** is an open-hardware ePaper kit with a 7.5-inch monochrome display. [SenseCraft HMI](https://sensecraft.seeed.cc/hmi) can be installed on this kit as a no-code alternative to the default TRMNL firmware.
+The **TRMNL 7.5" (OG) DIY Kit** is an open-hardware ePaper kit with a 7.5-inch monochrome display. [SenseCraft Seeedash](https://sensecraft.seeed.cc/hmi) can be installed on this kit as a no-code alternative to the default TRMNL firmware.
 
 #### Features
 

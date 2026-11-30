@@ -1,5 +1,5 @@
 ---
-description: Aprende a usar el espacio de trabajo de SenseCraft HMI, incluyendo dibujo básico, componentes avanzados, integración de datos y widgets personalizados.
+description: Aprende a usar el espacio de trabajo de SenseCraft Seeedash, incluyendo dibujo básico, componentes avanzados, integración de datos y widgets personalizados.
 title: Canvas Designer
 last_update:
   date: 11/05/2026

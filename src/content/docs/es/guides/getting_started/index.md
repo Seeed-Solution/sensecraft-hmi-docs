@@ -1,6 +1,6 @@
 ---
 title: Primeros pasos
-description: Una guía práctica para emparejar tu primer dispositivo, comprobar su estado y actualizar el firmware en SenseCraft HMI cuando sea necesario.
+description: Una guía práctica para emparejar tu primer dispositivo, comprobar su estado y actualizar el firmware en SenseCraft Seeedash cuando sea necesario.
 last_update:
   date: 11/05/2026
   author: dimo
@@ -8,11 +8,11 @@ last_update:
 
 <a id="overview"></a>
 
-Esta guía te lleva por el flujo principal de primer uso en SenseCraft HMI, incluyendo cómo conectar un dispositivo compatible, emparejarlo con tu cuenta, comprobar su estado y actualizar el firmware cuando sea necesario.
+Esta guía te lleva por el flujo principal de primer uso en SenseCraft Seeedash, incluyendo cómo conectar un dispositivo compatible, emparejarlo con tu cuenta, comprobar su estado y actualizar el firmware cuando sea necesario.
 
 Si eres nuevo en la plataforma, te recomendamos leer primero la [Descripción general](/es/overview/) para conocer la plataforma, el registro de cuenta y las funciones principales.
 
-El siguiente recorrido usa **reTerminal E1002** como ejemplo para demostrar el flujo básico de SenseCraft HMI.
+El siguiente recorrido usa **reTerminal E1002** como ejemplo para demostrar el flujo básico de SenseCraft Seeedash.
 
 Si estás usando otro dispositivo, puedes seguir el mismo flujo general. Puedes visitar [Hardware compatible](/es/supported_hardware/) para encontrar la página correspondiente de tu dispositivo, o usar los enlaces de abajo para ir directamente a la guía wiki adecuada.
 
@@ -34,7 +34,7 @@ Si estás usando otro dispositivo, puedes seguir el mismo flujo general. Puedes 
 :::tip
 Antes de emparejar un dispositivo, recomendamos actualizarlo a la versión más reciente del firmware para obtener la mejor compatibilidad, correcciones de errores y soporte de funciones.
 
-Si prefieres empezar a explorar SenseCraft HMI de inmediato, también puedes saltarte esta sección por ahora.
+Si prefieres empezar a explorar SenseCraft Seeedash de inmediato, también puedes saltarte esta sección por ahora.
 :::
 
 Antes de comenzar, asegúrate de tener:
@@ -42,7 +42,7 @@ Antes de comenzar, asegúrate de tener:
 * **Una conexión estable a Internet** para descargar los archivos de firmware
 * **Un navegador compatible** como Chrome, Firefox, Safari o Edge
 * **Suficiente energía en el dispositivo** para completar el proceso de flasheo de forma segura
-* **Una cuenta registrada de SenseCraft HMI** con acceso a la plataforma
+* **Una cuenta registrada de SenseCraft Seeedash** con acceso a la plataforma
 
 ### Paso 1: Conecta el dispositivo por USB
 Conecta el dispositivo a tu computadora mediante un cable USB.
@@ -70,7 +70,7 @@ En la mayoría de los casos, no necesitas usar el botón **Connect Serial Monito
 ### Después del flasheo
 Espera a que el dispositivo se reinicie automáticamente. Esto puede tardar un momento.
 
-Si realizaste un **Full Flash**, el dispositivo tendrá que configurarse de nuevo después del reinicio porque sus ajustes guardados se borraron durante el flasheo. Tras reiniciarse, volverá al modo de configuración. Vuelve a conectarlo al Wi-Fi y, a continuación, empareja de nuevo con SenseCraft HMI siguiendo los pasos de la siguiente sección.
+Si realizaste un **Full Flash**, el dispositivo tendrá que configurarse de nuevo después del reinicio porque sus ajustes guardados se borraron durante el flasheo. Tras reiniciarse, volverá al modo de configuración. Vuelve a conectarlo al Wi-Fi y, a continuación, empareja de nuevo con SenseCraft Seeedash siguiendo los pasos de la siguiente sección.
 
 Por ejemplo, si estás usando un reTerminal E1002, la pantalla se verá así después de un **Full Flash**:
 
@@ -95,7 +95,7 @@ Después de que el dispositivo se conecte correctamente al Wi-Fi, aparecerá aut
 
 <div style={{textAlign:'center'}}><img src="https://files.seeedstudio.com/wiki/reterminal_e10xx/img/136.png" style={{width:600, height:'auto'}}/></div>
 
-### Paso 4: Añade el dispositivo en SenseCraft HMI
+### Paso 4: Añade el dispositivo en SenseCraft Seeedash
 En la página **Device**, haz clic en **+ Add NEW Device**.
 
 <div style={{textAlign:'center'}}><img src="https://files.seeedstudio.com/wiki/hmi/img/hmi_getting_started_4.png" style={{width:600, height:'auto'}}/></div><br />

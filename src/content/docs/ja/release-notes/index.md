@@ -1,6 +1,6 @@
 ---
 title: リリースノート
-description: SenseCraft HMI プラットフォームの更新履歴とバージョン履歴
+description: SenseCraft Seeedash プラットフォームの更新履歴とバージョン履歴
 last_update:
   date: 11/05/2026
   author: dimo
@@ -8,7 +8,7 @@ last_update:
 
 <a id="latest-update"></a>
 
-## SenseCraft HMI v1.4.0 リリースノート
+## SenseCraft Seeedash v1.4.0 リリースノート
 リリース日：2026.04.10
 
 > 今回のリリースは 2 週間に分けて実施されました（先週 + 今日）。前回は事前告知ができず申し訳ありません。今後は開発ロードマップを公開し、公開ドキュメントでフィードバックを集めていきます。
@@ -32,9 +32,9 @@ last_update:
 - Group 内の複数コンポーネントロジックを改善
 - Inspector Panel を大幅に簡素化し、最も重要な設定のみを残して見通しを向上
 
-### SenseCraft HMI Core
+### SenseCraft Seeedash Core
 - サイドバーの 2 次メニューがホバーで展開するようになり、キャンバスデザイナーの作業領域を拡大
-- サイドバー上部に SenseCraft HMI のアイコンロゴを追加
+- サイドバー上部に SenseCraft Seeedash のアイコンロゴを追加
 - ホームページに重要なお知らせと更新用のバナーセクションを追加
 
 ### [Workspace](https://sensecraft.seeed.cc/hmi/workspace/page)
@@ -51,18 +51,18 @@ last_update:
 - [10.3" 16 階調グレースケール ePaper Display reTerminal E1003](https://www.seeedstudio.com/reTerminal-E1003-p-6731.html) の対応を追加
 
 ### ロードマップとフィードバック窓口
-リリース管理とコミュニティフィードバック収集をより良く進めるため、公開 Google ドキュメント [SenseCraft HMI Open Roadmap](https://docs.google.com/document/d/18xcOUtQjN6NweaFFQ7ZZEqQ3Hoaqs0XX7PX74HbDv4s/edit?usp=sharing) で開発ロードマップを共有しています。
+リリース管理とコミュニティフィードバック収集をより良く進めるため、公開 Google ドキュメント [SenseCraft Seeedash Open Roadmap](https://docs.google.com/document/d/18xcOUtQjN6NweaFFQ7ZZEqQ3Hoaqs0XX7PX74HbDv4s/edit?usp=sharing) で開発ロードマップを共有しています。
 
 機能要望や問題報告がある場合は：
 - Google ドキュメントに直接コメントする（定期的に確認します）
-- または [SenseCraft HMI Discord channel](https://discord.com/invite/Jj2CBXCjtf) に参加する（こちらのフィードバックも取り込み、ドキュメントに反映します）
+- または [SenseCraft Seeedash Discord channel](https://discord.com/invite/Jj2CBXCjtf) に参加する（こちらのフィードバックも取り込み、ドキュメントに反映します）
 
 いつもご支援ありがとうございます！
-SenseCraft HMI チーム
+SenseCraft Seeedash チーム
 
 ---
 
-## SenseCraft HMI v1.3.2 リリースノート
+## SenseCraft Seeedash v1.3.2 リリースノート
 更新日：2026.02.28
 
 **🚀 新機能**
@@ -80,7 +80,7 @@ SenseCraft HMI チーム
 - **Google Calendar Widget：** タイムゾーン表示の問題を修正（v1.3.1 で一部対応済み）
 - **Auto-save Enhancement：** Apply、Preview、Publish、Private Share（Dev Tool 内）をクリックすると自動保存され、手動保存不要に
 - **My Page Updates：** すべての Canvas Designs を標準表示（過去の Design、RSS、Web HTML ページも含む）。アップロード画像ページは右上のドロップダウンからアクセス可能
-- **SenseCraft HMI Homepage Featured：**
+- **SenseCraft Seeedash Homepage Featured：**
   - Featured Banner に閲覧数、いいね数、Add to My Page 数のソーシャル指標を追加
   - 過去の注目デザインを一覧できる **Featured** カテゴリを追加
 - **Device Support Updates：** ホームページとデバイス設定ページに 13.3'' EINK Spectra フルカラーの [reTerminal E1004](https://www.seeedstudio.com/reTerminal-E1004-p-6692.html) と [XIAO EE02 DIY ePaper Kit](https://www.seeedstudio.com/XIAO-ePaper-DIY-Kit-EE02-for-13-3-Spectratm-6-E-Ink.html) を追加
@@ -90,11 +90,11 @@ SenseCraft HMI チーム
 
 ---
 
-## SenseCraft HMI v1.3.0 リリースノート
+## SenseCraft Seeedash v1.3.0 リリースノート
 更新日：2026.01.30
 
 **🚀 UI テンプレートコミュニティへ**
-このリリースにより、SenseCraft HMI はより協調的なプラットフォームへ進化しました。コミュニティが作成した UI テンプレートを、より効率的に公開、発見、再利用できるようになりました。
+このリリースにより、SenseCraft Seeedash はより協調的なプラットフォームへ進化しました。コミュニティが作成した UI テンプレートを、より効率的に公開、発見、再利用できるようになりました。
 
 - **ホームページ再設計**
   - Featured Templates で優れたデザインを特集
@@ -115,7 +115,7 @@ SenseCraft HMI チーム
 
 **🐛 バグ修正と改善**
 - 4 階調グレースケール対応更新：新ファームウェア V1.1.1 により、reTerminal E1001–E1004 の表示対応を修正
-→ SenseCraft HMI の Tools Bar から直接ファームウェア更新可能
+→ SenseCraft Seeedash の Tools Bar から直接ファームウェア更新可能
 - Google Calendar タイムゾーン：異なるタイムゾーン間の同期問題を解決
 - プラットフォームバージョン表示：サイドバーの Release Notes アイコン（Doc Center 上）またはフッターの Change Logs から現在バージョンを確認可能
 
@@ -125,7 +125,7 @@ SenseCraft HMI チーム
 
 ---
 
-## SenseCraft HMI v1.2.6 リリースノート
+## SenseCraft Seeedash v1.2.6 リリースノート
 更新日：2026.01.19
 
 **Canvas Designer の改善**
@@ -166,7 +166,7 @@ SenseCraft HMI チーム
 
 ---
 
-## SenseCraft HMI v1.2.0 リリースノート 
+## SenseCraft Seeedash v1.2.0 リリースノート 
 更新日：2025.12.25
 
 **ハイライト**
@@ -201,11 +201,11 @@ Discord Channel: https://discord.com/invite/Jj2CBXCjtf
 
 メリークリスマス！
 
-SenseCraft HMI チーム
+SenseCraft Seeedash チーム
 
 ---
 
-## SenseCraft HMI v1.1.0 リリースノート 
+## SenseCraft Seeedash v1.1.0 リリースノート 
 更新日：2025.11.20
 
 **新対応：XIAO EE04 ePaper DIY Kit（ESP32-S3）**
@@ -220,7 +220,7 @@ SenseCraft HMI チーム
 <div style={{textAlign:'center'}}><img src="https://files.seeedstudio.com/wiki/reterminal_e10xx/sensecraft_hmi/update1.png" style={{width:800, height:'auto'}}/></div>
 
 ---
-## SenseCraft HMI v1.0 リリースノート 
+## SenseCraft Seeedash v1.0 リリースノート 
 更新日：2025.10.24
 
 **より簡単に作成できるよう再設計されたレイアウトとページリスト**
@@ -243,12 +243,12 @@ SenseCraft HMI チーム
 
 **ファームウェア書き込みと画像処理ツールページ**
 
-- SenseCraft HMI ファームウェアと TRMNL ファームウェア両方の書き込みに対応
+- SenseCraft Seeedash ファームウェアと TRMNL ファームウェア両方の書き込みに対応
 - 画像を処理して `.c` ファイルとして直接エクスポートできるディザリングツールを追加
 
 ---
 
-## SenseCraft HMI v0.6 リリースノート 
+## SenseCraft Seeedash v0.6 リリースノート 
 更新日：2025.9.23
 
 **初回リリース**

@@ -1,13 +1,15 @@
 ---
-description: Introduction to SenseCraft Seeedash (used to be known as SenseCraft HMI) — a no-code UI platform for ePaper displays. Learn about features, registration, firmware update, and how to deploy your first page.
+description: Introduction to SenseCraft Seeedash — a no-code UI platform for ePaper displays. Learn about features, registration, firmware update, and how to deploy your first page.
 title: Overview
 last_update:
-  date: 11/05/2026
-  author: dimo
+  date: 11/12/2026
+  author: meilily
 
 ---
 
-**[SenseCraft Seeedash, used to be known as SenseCraft HMI](https://sensecraft.seeed.cc/hmi)** is Seeed Studio's cloud-based UI design platform built specifically for ePaper display devices. With it, you can quickly design pages, adjust content, and deploy to your device without writing code.
+**[SenseCraft Seeedash](https://sensecraft.seeed.cc/hmi)** is Seeed Studio's cloud-based UI design platform built specifically for ePaper display devices. With it, you can quickly design pages, adjust content, and deploy to your device without writing code.
+
+SenseCraft Seeedash includes two ways to work: the **Web platform** for designing content and managing devices from a computer, and the [**SenseCraft Seeedash app**](https://sensecraft.seeed.cc/hmi/tools/app) for managing compatible devices from your phone.
 
 <div style={{textAlign:'center'}}>
   <img src="https://files.seeedstudio.com/wiki/hmi/img/hmi_overview_1.png" style={{width:'100%', maxWidth:'900px', height:'auto', borderRadius:'8px'}}/>
@@ -22,6 +24,7 @@ last_update:
 - **Live data integration** — connect to Weather, Stock, SenseCAP sensors, Google Calendar, RSS feeds, and more
 - **AI-powered generation** — describe what you want in plain text and let AI generate the image or layout
 - **One-click deployment** — push your design directly to the device over Wi-Fi
+- **Companion mobile app** — manage devices, playlists, Wi-Fi, and firmware updates from the SenseCraft Seeedash app on iOS and Android
 
 ---
 <a id="pricing"></a>
@@ -72,6 +75,7 @@ To get started, follow the [Quick Start Guide](/en/guides/getting_started/) to b
 | :--- | :--- |
 | **[Overview](/en/overview/)** | Platform introduction, features, pricing, registration, and quick start guide. |
 | **[Supported Hardware](/en/supported_hardware/)** | A complete list of compatible devices with purchase links and shortcuts to featured showcases/cases. |
-| **[Guides](/en/guides/getting_started/)** | Comprehensive tutorials covering quick start, device management, firmware flashing, canvas designer, and AI generation. |
+| **[Web Guides](/en/guides/getting_started/)** | Quick start, device management, firmware update, Workspace & Canvas Designer, AI generation, and device sharing. |
+| **[App Guides](/en/guides/app/getting_started/)** | Install the app, add a device over BLE, manage playlists and content, and configure device settings. |
 | **[Release Notes](/en/release-notes/)** | Version history, latest updates, and changelogs. |
 

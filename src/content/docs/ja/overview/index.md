@@ -1,12 +1,12 @@
 ---
-description: SenseCraft HMI の紹介。ePaper ディスプレイ向けのノーコード UI プラットフォームです。機能、登録方法、ファームウェア更新、最初のページの展開方法を学べます。
+description: SenseCraft Seeedash の紹介。ePaper ディスプレイ向けのノーコード UI プラットフォームです。機能、登録方法、ファームウェア更新、最初のページの展開方法を学べます。
 title: 概要
 last_update:
   date: 11/05/2026
   author: dimo
 ---
 
-**[SenseCraft HMI](https://sensecraft.seeed.cc/hmi)** は、Seeed Studio が ePaper ディスプレイ向けに特化して構築したクラウドベースの UI デザインプラットフォームです。これを使えば、コードを書かなくても、ページの作成、内容の調整、デバイスへのデプロイをすばやく行えます。
+**[SenseCraft Seeedash](https://sensecraft.seeed.cc/hmi)** は、Seeed Studio が ePaper ディスプレイ向けに特化して構築したクラウドベースの UI デザインプラットフォームです。これを使えば、コードを書かなくても、ページの作成、内容の調整、デバイスへのデプロイをすばやく行えます。
 
 <div style={{textAlign:'center'}}>
   <img src="https://files.seeedstudio.com/wiki/hmi/img/hmi_overview_1.png" style={{width:'100%', maxWidth:'900px', height:'auto', borderRadius:'8px'}}/>
@@ -26,7 +26,7 @@ last_update:
 <a id="pricing"></a>
 ### 価格
 
-SenseCraft HMI は現在 **Beta** 版で、**無料** で利用できます。
+SenseCraft Seeedash は現在 **Beta** 版で、**無料** で利用できます。
 
 プラットフォーム自体は無料ですが、AI 生成機能には利用制限があります。
 
@@ -36,7 +36,7 @@ SenseCraft HMI は現在 **Beta** 版で、**無料** で利用できます。
 <a id="sign-up-and-log-in"></a>
 ### サインアップとログイン
 
-SenseCraft HMI は統合 SenseCraft アカウントシステムを採用しています。既存の SenseCraft、SenseCAP、Google、GitHub アカウントでサインインでき、アカウントを持っていない場合は同じログインページから新規登録できます。
+SenseCraft Seeedash は統合 SenseCraft アカウントシステムを採用しています。既存の SenseCraft、SenseCAP、Google、GitHub アカウントでサインインでき、アカウントを持っていない場合は同じログインページから新規登録できます。
 
 左下の **Log in** をクリックしてログインページを開き、ご自身の状況に合った方法を選択してください。
 
@@ -58,7 +58,7 @@ SenseCraft HMI は統合 SenseCraft アカウントシステムを採用して�
   <img src="https://files.seeedstudio.com/wiki/hmi/img/113.png" style={{width:'100%', maxWidth:'900px', height:'auto', borderRadius:'8px'}}/>
 </div>
 
-サインインが完了すると、SenseCraft HMI の **Home** ページが表示され、すぐにプラットフォームの利用を始められます。
+サインインが完了すると、SenseCraft Seeedash の **Home** ページが表示され、すぐにプラットフォームの利用を始められます。
 
 はじめに [クイックスタートガイド](/ja/guides/getting_started/) を参照し、ステップに沿って最初のページを作成することをおすすめします。
 

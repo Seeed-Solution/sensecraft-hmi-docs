@@ -1,6 +1,6 @@
 ---
 title: Release Notes
-description: SenseCraft Seeedash (used to be named as SenseCraft HMI) platform iteration records and version history
+description: SenseCraft Seeedash platform iteration records and version history
 last_update:
   date: 18/11/2026
   author: meilily
@@ -9,7 +9,7 @@ last_update:
 <a id="latest-update"></a>
 
 ---
-## SenseCraft Seeedash (SenseCraft HMI) Web v1.7.0 Release Notes
+## SenseCraft Seeedash Web v1.7.0 Release Notes
 Release time: 2026.11.18
 
 This release brings a full upgrade to the template reuse experience, social enhancements to the template community, Workspace shortcuts, and more natural AI integration — making dashboard creation faster and more enjoyable than ever.
@@ -52,13 +52,8 @@ AI Image Generation in Image Widget: In addition to local upload, URL import, an
 
 💚 That's everything in V1.7.0 — go check it out! As always, we'd love to hear your feedback in [Discord channel](https://discord.com/invite/Jj2CBXCjtf), or you can report bugs here via our [SenseCraft Seeedash Open Roadmap](https://docs.google.com/document/d/18xcOUtQjN6NweaFFQ7ZZEqQ3Hoaqs0XX7PX74HbDv4s/edit?usp=sharing).
 
-
-
-
-
-
 ---
-## SenseCraft Seeedash (SenseCraft HMI) v1.6.0 Release Notes
+## SenseCraft Seeedash v1.6.0 Release Notes
 Release time: 2026.09.23
 
 We are excited to announce a new version of the SenseCraft Seeedash Web platform. This update brings powerful new widget features, enhanced customization, multi-language support, and critical bug fixes to improve your dashboard design experience.
@@ -110,25 +105,13 @@ We are excited to announce a new version of the SenseCraft Seeedash Web platform
 
 
 ---
-## reTerminal E1001-E1004 v1.2.2 Stock Firmware Release Notes
-Release time: 2026.09.10
-
-This firmware update focuses on more reliable screen refreshes, consistent update schedules, and reduced battery drain caused by refresh issues.
-
-### Bug Fixes
-- Resolved occasional screen freezes during refresh and related battery drain.
-- Automatic refresh schedules now stay on track after the daily 4:30 AM screen maintenance.
-- Fixed the issue where saved content failed to refresh after wake-up despite Wi-Fi being connected.
-
-Thank you for sharing your feedback! If you experience any issues, please let us know in our [Discord channel](https://discord.com/invite/Jj2CBXCjtf).
-
-## SenseCraft Seeedash (SenseCraft HMI) v1.5.0 Release Notes
+## SenseCraft Seeedash v1.5.0 Release Notes
 Release time: 2026.07.15
 
 >To better support the upcoming launch of [reTerminal Sticky (our 3.97" monochrome ePaper AI Sticky Note)](https://www.seeedstudio.com/sticky/) at the end of July, we've made several major updates across the platform.
 
 ### Key Changes
-- **SenseCraft HMI is now SenseCraft Seeedash** – with a new icon. The mobile app and web platform are now fully connected, allowing Sticky users to access their web‑saved designs and uploaded photos directly from the Seeedash mobile app. You can also upload images and create simple dashboards using the Seeedash mobile app on the go.
+- **The platform is now branded SenseCraft Seeedash** – with a new icon. The mobile app and web platform are now fully connected, allowing Sticky users to access their web‑saved designs and uploaded photos directly from the Seeedash mobile app. You can also upload images and create simple dashboards using the Seeedash mobile app on the go.
 - **Home Page** – added template search, sorting options (Newest, Most Added, Most Viewed, Most Liked), and device‑based filtering to quickly find compatible templates.
 
 ### Workspace & Designer Updates
@@ -156,7 +139,7 @@ SenseCraft Seeedash Team
 
 
 ---
-## SenseCraft HMI v1.4.0 Release Notes
+## SenseCraft Seeedash v1.4.0 Release Notes
 Release time: 2026.04.10
 
 
@@ -182,9 +165,9 @@ Release time: 2026.04.10
 - Multi-component logic inside Groups improved
 - Inspector Panel heavily trimmed: only the most essential settings remain. Cleaner, less overwhelming
 
-### SenseCraft HMI Core
+### SenseCraft Seeedash Core
 - Sidebar secondary menus now expand on hover – more room for the canvas designer
-- Sidebar now has the SenseCraft HMI icon logo at the top
+- Sidebar now has the SenseCraft Seeedash icon logo at the top
 - Homepage added a banner section for important news and updates
 
 ### [Workspace](https://sensecraft.seeed.cc/hmi/workspace/page)
@@ -201,21 +184,21 @@ Release time: 2026.04.10
 - Added support for [10.3" 16-grayscale ePaper Display reTerminal E1003](https://www.seeedstudio.com/reTerminal-E1003-p-6731.html)
 
 ### Roadmap & Feedback Channels
-To better manage releases and collect community feedback, we're now sharing our development roadmap in a [public Google Doc called SenseCraft HMI Open Roadmap](https://docs.google.com/document/d/18xcOUtQjN6NweaFFQ7ZZEqQ3Hoaqs0XX7PX74HbDv4s/edit?usp=sharing).
+To better manage releases and collect community feedback, we're now sharing our development roadmap in a [public Google Doc called SenseCraft Seeedash Open Roadmap](https://docs.google.com/document/d/18xcOUtQjN6NweaFFQ7ZZEqQ3Hoaqs0XX7PX74HbDv4s/edit?usp=sharing).
 
 If you have feature requests or run into issues, you can:
 - Leave a comment directly in the Google Doc (we'll review regularly)
-- Or reach out on [SenseCraft HMI Discord channel](https://discord.com/invite/Jj2CBXCjtf) as we also pull feedback from there and update the doc
+- Or reach out on [SenseCraft Seeedash Discord channel](https://discord.com/invite/Jj2CBXCjtf) as we also pull feedback from there and update the doc
 
 Thanks as always for your support! 💚
-SenseCraft HMI Team
+SenseCraft Seeedash Team
 
 
 
 
 ---
 
-## SenseCraft HMI v1.3.2 Release Notes
+## SenseCraft Seeedash v1.3.2 Release Notes
 Update time: 2026.02.28
 
 **🚀 New Features**
@@ -233,7 +216,7 @@ Update time: 2026.02.28
 - **Google Calendar Widget:** Fixed timezone display issue (addressed in v1.3.1)
 - **Auto-save Enhancement:** Designs are now automatically saved when users click Apply, Preview, Publish, or Private Share (located in Dev Tool) — no manual save needed
 - **My Page Updates:** Now displays all Canvas Designs by default (including all past Design, RSS, and Web HTML pages). User-uploaded Image pages can be accessed via the dropdown menu in the top-right corner
-- **SenseCraft HMI Homepage Featured:**
+- **SenseCraft Seeedash Homepage Featured:**
   - Added social metrics (views, likes, no. of add-to-my page) to the Featured Banner
   - New "Featured" Category showcasing all previously featured designs
 - **Device Support Updates:** Added the 13.3'' EINK Spectra full-color displays [reTerminal E1004](https://www.seeedstudio.com/reTerminal-E1004-p-6692.html) and [XIAO EE02 DIY ePaper Kit](https://www.seeedstudio.com/XIAO-ePaper-DIY-Kit-EE02-for-13-3-Spectratm-6-E-Ink.html) to homepage and device setup pages with product info and links
@@ -245,11 +228,11 @@ Try the new release and share your feedback! Report bugs, suggest new features, 
 
 ---
 
-## SenseCraft HMI v1.3.0 Release Notes
+## SenseCraft Seeedash v1.3.0 Release Notes
 Update time: 2026.01.30
 
 **🚀 Toward a UI Template Community**
-This release transforms SenseCraft HMI into a collaborative platform. Now you can publish, discover, and reuse UI templates built by the community in a more collaborative way.
+This release transforms SenseCraft Seeedash into a collaborative platform. Now you can publish, discover, and reuse UI templates built by the community in a more collaborative way.
 
 - **Redesigned Homepage**
   - Featured Templates spotlight outstanding designs.
@@ -271,7 +254,7 @@ This release transforms SenseCraft HMI into a collaborative platform. Now you ca
 
 **🐛 Bugs Fixed & Improvements**
 - 4‑Level Grayscale Support Update: Fixed for reTerminal E1001–E1004 with the new firmware V1.1.1.
-→ Update firmware directly via the Tools Bar in SenseCraft HMI.
+→ Update firmware directly via the Tools Bar in SenseCraft Seeedash.
 - Google Calendar Timezone: Resolved synchronization issues across different time zones.
 - Platform Version Visibility: Find the current version in the Release Notes icon (above Doc Center on the Side Bar) or in the Change Logs (footer).
 
@@ -288,7 +271,7 @@ This release transforms SenseCraft HMI into a collaborative platform. Now you ca
 ---
 
 
-## SenseCraft HMI v1.2.6 Release Notes
+## SenseCraft Seeedash v1.2.6 Release Notes
 Update time: 2026.01.19
 
 **Canvas Designer Improvements**
@@ -334,7 +317,7 @@ Report bugs and help shape our roadmap by joining our [Discord community #sensec
 ---
 
 
-## SenseCraft HMI v1.2.0 Release Notes 
+## SenseCraft Seeedash v1.2.0 Release Notes 
 Update time: 2025.12.25
 
 **Highlights**
@@ -371,11 +354,11 @@ Discord Channel: https://discord.com/invite/Jj2CBXCjtf
 
 🎄 Merry Christmas!
 
-🧑‍🎄 Team SenseCraft HMI
+🧑‍🎄 Team SenseCraft Seeedash
 
 ---
 
-## SenseCraft HMI v1.1.0 Release Notes 
+## SenseCraft Seeedash v1.1.0 Release Notes 
 Update time: 2025.11.20
 
 **New: XIAO EE04 ePaper DIY Kit Support (ESP32-S3)**
@@ -390,7 +373,7 @@ Supported Display Types:
 <div style={{textAlign:'center'}}><img src="https://files.seeedstudio.com/wiki/reterminal_e10xx/sensecraft_hmi/update1.png" style={{width:800, height:'auto'}}/></div>
 
 ---
-## SenseCraft HMI v1.0 Release Notes 
+## SenseCraft Seeedash v1.0 Release Notes 
 Update time: 2025.10.24
 
 **Re-Designed Layout & Pagelist for Easier Creation**
@@ -413,12 +396,12 @@ Update time: 2025.10.24
 
 **Firmware Flash and Image Processing Tool Page**
 
-- Supports flashing both SenseCraft HMI firmware and TRMNL firmware
+- Supports flashing both SenseCraft Seeedash firmware and TRMNL firmware
 - Add dithering tool to process image and export directly to x.c files
 
 ---
 
-## SenseCraft HMI v0.6 Release Notes 
+## SenseCraft Seeedash v0.6 Release Notes 
 Update time: 2025.9.23
 
 **Initial Release**

@@ -1,12 +1,12 @@
 ---
 title: Hardware compatible
-description: Lista completa de dispositivos compatibles con SenseCraft HMI, incluyendo especificaciones, vistas previas de producto y soporte planificado.
+description: Lista completa de dispositivos compatibles con SenseCraft Seeedash, incluyendo especificaciones, vistas previas de producto y soporte planificado.
 last_update:
   date: 11/05/2026
   author: dimo
 ---
 
-SenseCraft HMI es compatible con una gama cada vez mayor de dispositivos con pantallas ePaper. A continuación se muestra la vista completa de compatibilidad, organizada por series de producto.
+SenseCraft Seeedash es compatible con una gama cada vez mayor de dispositivos con pantallas ePaper. A continuación se muestra la vista completa de compatibilidad, organizada por series de producto.
 
 ## Tabla de compatibilidad
 <a id="compatibility-table"></a>
@@ -96,10 +96,10 @@ El reTerminal E1002 incorpora una **pantalla ePaper a color ACeP de 7.3 pulgadas
 </div><br />
 
 #### Introducción
-El reTerminal E1003 es una **pantalla ePaper de 10.3 pulgadas (1404×1872) con 16 niveles de escala de grises**, basada en **ESP32-S3**. Es compatible de forma nativa con **SenseCraft HMI (sin código)**, con interacción táctil habilitada en la versión de firmware v1.1.2, y sigue siendo compatible con Arduino y PlatformIO. Próximas actualizaciones añadirán bibliotecas táctiles de código abierto y soporte para controladores ESPHome.
+El reTerminal E1003 es una **pantalla ePaper de 10.3 pulgadas (1404×1872) con 16 niveles de escala de grises**, basada en **ESP32-S3**. Es compatible de forma nativa con **SenseCraft Seeedash (sin código)**, con interacción táctil habilitada en la versión de firmware v1.1.2, y sigue siendo compatible con Arduino y PlatformIO. Próximas actualizaciones añadirán bibliotecas táctiles de código abierto y soporte para controladores ESPHome.
 
 #### Características principales
-- Pantalla ePaper monocroma de 10.3 pulgadas con soporte táctil en el firmware HMI v1.1.2
+- Pantalla ePaper monocroma de 10.3 pulgadas con soporte táctil en el firmware Seeedash v1.1.2
 - 16 niveles de escala de grises y alta resolución 1404×1872
 - Funcionamiento de ultra bajo consumo con hasta 6 meses de autonomía
 
@@ -118,7 +118,7 @@ El reTerminal E1003 es una **pantalla ePaper de 10.3 pulgadas (1404×1872) con 1
 </div><br />
 
 #### Introducción
-El reTerminal E1004 incorpora una **pantalla ePaper a color de 13.3 pulgadas** basada en **ESP32-S3**. Es compatible con **SenseCraft HMI** para crear paneles sin código y cargar imágenes, y también ofrece plena compatibilidad con **Home Assistant**, Arduino y desarrollo con ESP-IDF.
+El reTerminal E1004 incorpora una **pantalla ePaper a color de 13.3 pulgadas** basada en **ESP32-S3**. Es compatible con **SenseCraft Seeedash** para crear paneles sin código y cargar imágenes, y también ofrece plena compatibilidad con **Home Assistant**, Arduino y desarrollo con ESP-IDF.
 
 #### Características principales
 - Pantalla ePaper a color de 13.3 pulgadas
@@ -150,7 +150,7 @@ El reTerminal E1004 incorpora una **pantalla ePaper a color de 13.3 pulgadas** b
 </div>
 
 #### Introducción
-**EE02** es una placa controladora de alto rendimiento basada en **ESP32-S3**, optimizada para pantallas E-Ink de **13.3 pulgadas**. Incorpora Wi-Fi y Bluetooth para una conectividad inalámbrica fluida en aplicaciones IoT. EE02 simplifica el proceso de control de pantallas de gran formato y es totalmente compatible con la plataforma **SenseCraft HMI** para una gestión de contenido sin código.
+**EE02** es una placa controladora de alto rendimiento basada en **ESP32-S3**, optimizada para pantallas E-Ink de **13.3 pulgadas**. Incorpora Wi-Fi y Bluetooth para una conectividad inalámbrica fluida en aplicaciones IoT. EE02 simplifica el proceso de control de pantallas de gran formato y es totalmente compatible con la plataforma **SenseCraft Seeedash** para una gestión de contenido sin código.
 
 #### Características
 
@@ -270,7 +270,7 @@ La placa de visualización EE04, basada en **XIAO ESP32-S3 Plus**, admite pantal
 
 #### Introducción
 
-La placa de visualización EE05, basada en **XIAO ESP32-S3 Plus**, es compatible con una amplia gama de **pantallas ePaper de 24 pines** y funciona con SenseCraft HMI para diseñar y desplegar interfaces sin código. Gracias a su IO de expansión, conector de batería JST e interruptor de alimentación, resulta ideal para aplicaciones de pantallas inteligentes de bajo consumo.
+La placa de visualización EE05, basada en **XIAO ESP32-S3 Plus**, es compatible con una amplia gama de **pantallas ePaper de 24 pines** y funciona con SenseCraft Seeedash para diseñar y desplegar interfaces sin código. Gracias a su IO de expansión, conector de batería JST e interruptor de alimentación, resulta ideal para aplicaciones de pantallas inteligentes de bajo consumo.
 
 #### Características
 
@@ -278,7 +278,7 @@ La placa de visualización EE05, basada en **XIAO ESP32-S3 Plus**, es compatible
 - **Compatibilidad de pantalla versátil:** admite una amplia gama de pantallas ePaper de 24 pines para distintos tipos de proyecto.
 - **Puerto IO de expansión:** permite conectar sensores adicionales, como sensores de temperatura y humedad, para ampliar funciones.
 - **Conector BAT con interruptor:** permite una conexión sencilla de batería y una gestión eficiente de la energía.
-- **Compatibilidad con SenseCraft HMI:** te permite diseñar, configurar y desplegar paneles sin escribir código.
+- **Compatibilidad con SenseCraft Seeedash:** te permite diseñar, configurar y desplegar paneles sin escribir código.
 
 #### Pantallas ePaper compatibles
 
@@ -311,7 +311,7 @@ La placa de visualización EE05, basada en **XIAO ESP32-S3 Plus**, es compatible
 
 #### Introducción
 
-El **TRMNL 7.5" (OG) DIY Kit** es un kit ePaper de hardware abierto con una pantalla monocroma de 7.5 pulgadas. SenseCraft HMI puede instalarse en este kit como alternativa sin código al firmware predeterminado de TRMNL.
+El **TRMNL 7.5" (OG) DIY Kit** es un kit ePaper de hardware abierto con una pantalla monocroma de 7.5 pulgadas. SenseCraft Seeedash puede instalarse en este kit como alternativa sin código al firmware predeterminado de TRMNL.
 
 #### Características
 

@@ -1,4 +1,4 @@
-/* SenseCraft HMI 自定义样式 */
+/* SenseCraft Seeedash 自定义样式 */
 
 /* 自定义主题颜色 */
 :root {
@@ -37,6 +37,49 @@ body {
 /* 侧边栏样式 */
 .sidebar {
   border-right: 1px solid var(--sl-color-hairline);
+}
+
+/* 侧边栏分级样式：同一层级内的分组标题与链接保持一致 */
+
+/* 一级 */
+.sidebar-content ul.top-level > li > a,
+.sidebar-content ul.top-level > li > details > summary,
+.sidebar-content ul.top-level > li > details > summary .large {
+  font-weight: 600;
+}
+
+/* 二级 */
+.sidebar-content ul.top-level > li > details > ul > li > a,
+.sidebar-content ul.top-level > li > details > ul > li > details > summary,
+.sidebar-content ul.top-level > li > details > ul > li > details > summary .large {
+  font-weight: 500;
+}
+
+/* 三级 */
+.sidebar-content ul.top-level > li > details > ul > li > details > ul > li > a,
+.sidebar-content ul.top-level > li > details > ul > li > details > ul > li > details > summary,
+.sidebar-content ul.top-level > li > details > ul > li > details > ul > li > details > summary .large {
+  font-weight: 500;
+}
+
+/* 四级及更深 */
+.sidebar-content ul.top-level > li > details > ul > li > details > ul > li > details > ul > li > a,
+.sidebar-content ul.top-level > li > details > ul > li > details > ul > li > details > ul > li > details > summary,
+.sidebar-content ul.top-level > li > details > ul > li > details > ul > li > details > ul > li > details > summary .large {
+  font-weight: 400;
+}
+
+/* 二级及更深的分组标题使用与同级链接相同的字号（Starlight 默认对所有分组使用 .large） */
+.sidebar-content ul.top-level > li > details > ul > li > details > summary .large,
+.sidebar-content ul.top-level ul > li > details > summary .large {
+  font-size: inherit;
+}
+
+@media (min-width: 50rem) {
+  .sidebar-content ul.top-level > li > details > ul > li > details > summary .large,
+  .sidebar-content ul.top-level ul > li > details > summary .large {
+    font-size: var(--sl-text-sm);
+  }
 }
 
 /* 视频容器样式 */
@@ -103,6 +146,18 @@ body {
 .get_one_now_item:visited,
 .community-template-button:visited {
   color: #ffffff;
+}
+
+/* App guide screenshots */
+.sl-markdown-content img.app-screenshot {
+  display: block;
+  width: 320px;
+  max-width: 100%;
+  height: auto;
+  margin: 1.25rem auto;
+  border: 1px solid var(--sl-color-hairline);
+  border-radius: 12px;
+  background: #ffffff;
 }
 
 /* 响应式优化 */
