@@ -1,6 +1,6 @@
 ---
 title: AI Generation
-description: SenseCraft HMI プラットフォーム内の AI 生成機能を紹介します。
+description: SenseCraft Seeedash プラットフォーム内の AI 生成機能を紹介します。
 last_update:
   date: 11/05/2026
   author: dimo
@@ -8,12 +8,12 @@ last_update:
 
 <a id="overview"></a>
 
-[SenseCraft HMI](https://sensecraft.seeed.cc/hmi) は、Seeed Studio がディスプレイベースのデバイス向けに構築したインタラクティブなインターフェースデザインプラットフォームです。その中でも特に強力な機能のひとつが **AI Generation** で、自然言語で要望を説明するだけで画像や UI レイアウトを作成できます。SenseCraft HMI では、AI Generation は 2 つのモードで利用できます：
+[SenseCraft Seeedash](https://sensecraft.seeed.cc/hmi) は、Seeed Studio がディスプレイベースのデバイス向けに構築したインタラクティブなインターフェースデザインプラットフォームです。その中でも特に強力な機能のひとつが **AI Generation** で、自然言語で要望を説明するだけで画像や UI レイアウトを作成できます。SenseCraft Seeedash では、AI Generation は 2 つのモードで利用できます：
 
 * **AI Image Generator**：入力した説明をもとに、単体のカスタム画像を生成します。
 * **AI Layout Generator**：ボタン、テキスト欄、データ表示などの機能要素を含む、完全な UI レイアウトを作成します。
 
-以下の手順に沿って、SenseCraft HMI の AI Generation 機能を実際に試してみましょう。
+以下の手順に沿って、SenseCraft Seeedash の AI Generation 機能を実際に試してみましょう。
 
 ---
 

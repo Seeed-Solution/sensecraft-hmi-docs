@@ -16,8 +16,8 @@ export default defineConfig({
   	},
 	integrations: [
 		starlight({
-			title: 'SenseCraft HMI',
-			description: 'Official documentation for SenseCraft HMI - No-code UI builder for Seeed Studio displays.',
+			title: 'SenseCraft Seeedash',
+			description: 'Official documentation for SenseCraft Seeedash - No-code UI builder for Seeed Studio displays.',
 			favicon: '/favicon.png',
 			social: [
 				{
@@ -115,151 +115,235 @@ export default defineConfig({
 				},
 				items: [
 					{
-						label: 'Getting Started',
+						label: 'Web',
 						collapsed: true,
-						translations: {
-							'zh-CN': '快速入门',
-							'ja': 'はじめに',
-							'es': 'Primeros pasos',
-						},
 						items: [
 							{
-								label: 'Update Your Device Firmware',
-								link: '/guides/getting_started/#firmware-update',
+								label: 'Getting Started',
+								collapsed: true,
 								translations: {
-									'zh-CN': '更新设备固件',
-									'ja': 'デバイスのファームウェアを更新',
-									'es': 'Actualiza el firmware de tu dispositivo',
+									'zh-CN': '快速入门',
+									'ja': 'はじめに',
+									'es': 'Primeros pasos',
 								},
+								items: [
+									{
+										label: 'Update Your Device Firmware',
+										link: '/guides/getting_started/#firmware-update',
+										translations: {
+											'zh-CN': '更新设备固件',
+											'ja': 'デバイスのファームウェアを更新',
+											'es': 'Actualiza el firmware de tu dispositivo',
+										},
+									},
+									{
+										label: 'Connect Your Device',
+										link: '/guides/getting_started/#connect-device',
+										translations: {
+											'zh-CN': '连接您的设备',
+											'ja': 'デバイスを接続する',
+											'es': 'Conecta tu dispositivo',
+										},
+									},
+									{
+										label: 'Manage Your Device',
+										link: '/guides/getting_started/#device-information',
+										translations: {
+											'zh-CN': '管理您的设备',
+											'ja': 'デバイスを管理する',
+											'es': 'Gestiona tu dispositivo',
+										},
+									},
+									{
+										label: 'Deploy Your First Content',
+										link: '/guides/getting_started/#quick-deployment',
+										translations: {
+											'zh-CN': '快速下发内容',
+											'ja': 'コンテンツをすばやくデプロイ',
+											'es': 'Despliega contenido rápidamente',
+										},
+									},
+								],
 							},
 							{
-								label: 'Connect Your Device',
-								link: '/guides/getting_started/#connect-device',
+								label: 'Workspace',
+								collapsed: true,
 								translations: {
-									'zh-CN': '连接您的设备',
-									'ja': 'デバイスを接続する',
-									'es': 'Conecta tu dispositivo',
+									'zh-CN': '工作区',
+									'ja': 'ワークスペース',
+									'es': 'Espacio de trabajo',
 								},
+								items: [
+									{
+										label: 'Get to Know the Canvas Designer',
+										link: '/guides/workspace/#workspace-layout',
+										translations: {
+											'zh-CN': '了解 Canvas Designer',
+											'ja': 'Canvas Designer を理解する',
+											'es': 'Conoce Canvas Designer',
+										},
+									},
+									{
+										label: 'How to Build Your Page',
+										link: '/guides/workspace/#build-your-page',
+										translations: {
+											'zh-CN': '如何创建您的页面',
+											'ja': 'ページの作成方法',
+											'es': 'Cómo crear tu página',
+										},
+									},
+									{
+										label: 'Basic Widgets',
+										link: '/guides/workspace/#basic',
+										translations: {
+											'zh-CN': 'Basic Widgets',
+											'ja': 'Basic Widgets',
+											'es': 'Basic Widgets',
+										},
+									},
+									{
+										label: 'Component Widgets',
+										link: '/guides/workspace/#component',
+										translations: {
+											'zh-CN': 'Component Widgets',
+											'ja': 'Component Widgets',
+											'es': 'Component Widgets',
+										},
+									},
+									{
+										label: 'My Widgets',
+										link: '/guides/workspace/#my-widgets',
+										translations: {
+											'zh-CN': 'My Widgets',
+											'ja': 'My Widgets',
+											'es': 'My Widgets',
+										},
+									},
+									{
+										label: 'Data Widgets',
+										link: '/guides/workspace/#data',
+										translations: {
+											'zh-CN': 'Data Widgets',
+											'ja': 'Data Widgets',
+											'es': 'Data Widgets',
+										},
+									},
+								],
 							},
 							{
-								label: 'Manage Your Device',
-								link: '/guides/getting_started/#device-information',
+								label: 'AI Generation',
+								collapsed: true,
 								translations: {
-									'zh-CN': '管理您的设备',
-									'ja': 'デバイスを管理する',
-									'es': 'Gestiona tu dispositivo',
+									'zh-CN': 'AI 生成',
+									'ja': 'AI 生成',
+									'es': 'Generación con IA',
 								},
+								items: [
+									{
+										label: 'Using AI to Generate Images',
+										link: '/guides/ai_gen/#ai-image-generator',
+										translations: {
+											'zh-CN': '使用 AI 生成图像',
+											'ja': 'AI を使って画像を生成する',
+											'es': 'Usar IA para generar imágenes',
+										},
+									},
+									{
+										label: 'Using AI to Build Layouts',
+										link: '/guides/ai_gen/#ai-layout-generator',
+										translations: {
+											'zh-CN': '使用 AI 生成布局',
+											'ja': 'AI を使ってレイアウトを作成する',
+											'es': 'Usar IA para crear diseños',
+										},
+									},
+									{
+										label: 'Best Practices for AI Generation',
+										link: '/guides/ai_gen/#best-practices-for-ai-generation',
+										translations: {
+											'zh-CN': 'AI 生成最佳实践',
+											'ja': 'AI 生成のベストプラクティス',
+											'es': 'Buenas prácticas para la generación con IA',
+										},
+									},
+								],
 							},
 							{
-								label: 'Quickly Deploy Content',
-								link: '/guides/getting_started/#quick-deployment',
+								label: 'Share Devices',
+								link: '/guides/share_devices/',
 								translations: {
-									'zh-CN': '快速下发内容',
-									'ja': 'コンテンツをすばやくデプロイ',
-									'es': 'Despliega contenido rápidamente',
+									'zh-CN': '共享设备',
+									'ja': 'デバイスの共有',
+									'es': 'Compartir dispositivos',
 								},
 							},
 						],
 					},
 					{
-						label: 'Canvas Designer',
+						label: 'App',
 						collapsed: true,
-						translations: {
-							'zh-CN': 'Canvas Designer',
-							'ja': 'Canvas Designer',
-							'es': 'Canvas Designer',
-						},
 						items: [
 							{
-								label: 'Get to Know the Canvas Designer',
-								link: '/guides/workspace/#workspace-layout',
+								label: 'Overview',
+								link: '/guides/app/',
 								translations: {
-									'zh-CN': '了解 Canvas Designer',
-									'ja': 'Canvas Designer を理解する',
-									'es': 'Conoce Canvas Designer',
+									'zh-CN': '应用概览',
+									'ja': 'アプリ概要',
+									'es': 'Descripción de la app',
 								},
 							},
 							{
-								label: 'How to Build Your Page',
-								link: '/guides/workspace/#build-your-page',
+								label: 'App Quick Start',
+								link: '/guides/app/getting_started/',
 								translations: {
-									'zh-CN': '如何创建您的页面',
-									'ja': 'ページの作成方法',
-									'es': 'Cómo crear tu página',
+									'zh-CN': '应用快速开始',
+									'ja': 'アプリ クイックスタート',
+									'es': 'Inicio rápido de la app',
 								},
 							},
 							{
-								label: 'Basic Widgets',
-								link: '/guides/workspace/#basic',
+								label: 'Device List & Compatibility',
+								link: '/guides/app/device_list/',
 								translations: {
-									'zh-CN': 'Basic Widgets',
-									'ja': 'Basic Widgets',
-									'es': 'Basic Widgets',
+									'zh-CN': '设备列表与兼容性',
+									'ja': 'デバイス一覧と互換性',
+									'es': 'Lista de dispositivos y compatibilidad',
 								},
 							},
 							{
-								label: 'Component Widgets',
-								link: '/guides/workspace/#component',
+								label: 'Device Home & Playlist',
+								link: '/guides/app/device_home/',
 								translations: {
-									'zh-CN': 'Component Widgets',
-									'ja': 'Component Widgets',
-									'es': 'Component Widgets',
+									'zh-CN': '设备主页与播放列表',
+									'ja': 'デバイスホームとプレイリスト',
+									'es': 'Inicio del dispositivo y lista de reproducción',
 								},
 							},
 							{
-								label: 'My Widgets',
-								link: '/guides/workspace/#my-widgets',
+								label: 'Photos & Designs',
+								link: '/guides/app/photos_designs/',
 								translations: {
-									'zh-CN': 'My Widgets',
-									'ja': 'My Widgets',
-									'es': 'My Widgets',
+									'zh-CN': '照片与设计',
+									'ja': '写真とデザイン',
+									'es': 'Fotos y diseños',
 								},
 							},
 							{
-								label: 'Data Widgets',
-								link: '/guides/workspace/#data',
+								label: 'Device Settings & Wi-Fi',
+								link: '/guides/app/device_settings/',
 								translations: {
-									'zh-CN': 'Data Widgets',
-									'ja': 'Data Widgets',
-									'es': 'Data Widgets',
-								},
-							},
-						],
-					},
-					{
-						label: 'AI Generation',
-						collapsed: true,
-						translations: {
-							'zh-CN': 'AI 生成',
-							'ja': 'AI 生成',
-							'es': 'Generación con IA',
-						},
-						items: [
-							{
-								label: 'Using AI to Generate Images',
-								link: '/guides/ai_gen/#ai-image-generator',
-								translations: {
-									'zh-CN': '使用 AI 生成图像',
-									'ja': 'AI を使って画像を生成する',
-									'es': 'Usar IA para generar imágenes',
+									'zh-CN': '设备设置与 Wi-Fi',
+									'ja': 'デバイス設定と Wi-Fi',
+									'es': 'Configuración del dispositivo y Wi-Fi',
 								},
 							},
 							{
-								label: 'Using AI to Build Layouts',
-								link: '/guides/ai_gen/#ai-layout-generator',
+								label: 'Device Sharing',
+								link: '/guides/app/device_share/',
 								translations: {
-									'zh-CN': '使用 AI 生成布局',
-									'ja': 'AI を使ってレイアウトを作成する',
-									'es': 'Usar IA para crear diseños',
-								},
-							},
-							{
-								label: 'Best Practices for AI Generation',
-								link: '/guides/ai_gen/#best-practices-for-ai-generation',
-								translations: {
-									'zh-CN': 'AI 生成最佳实践',
-									'ja': 'AI 生成のベストプラクティス',
-									'es': 'Buenas prácticas para la generación con IA',
+									'zh-CN': '设备共享',
+									'ja': 'デバイス共有',
+									'es': 'Compartir dispositivo',
 								},
 							},
 						],
@@ -276,13 +360,54 @@ export default defineConfig({
 				},
 				items: [
 					{
-						label: 'Latest Update',
-						link: '/release-notes/#latest-update',
+						label: 'Web',
+						collapsed: true,
+						items: [
+							{
+								label: 'Latest Update',
+								link: '/release-notes/#latest-update',
+								translations: {
+									'zh-CN': '最新更新',
+									'ja': '最新アップデート',
+									'es': 'Última actualización',
+								},
+							},
+						],
+					},
+					{
+						label: 'App',
+						collapsed: true,
+						items: [
+							{
+								label: 'Latest Update',
+								link: '/release-notes/app/#latest-update',
+								translations: {
+									'zh-CN': '最新更新',
+									'ja': '最新アップデート',
+									'es': 'Última actualización',
+								},
+							},
+						],
+					},
+					{
+						label: 'Firmware',
+						collapsed: true,
 						translations: {
-							'zh-CN': '最新更新',
-							'ja': '最新アップデート',
-							'es': 'Última actualización',
+							'zh-CN': '固件',
+							'ja': 'ファームウェア',
+							'es': 'Firmware',
 						},
+						items: [
+							{
+								label: 'Latest Update',
+								link: '/release-notes/firmware/#latest-update',
+								translations: {
+									'zh-CN': '最新更新',
+									'ja': '最新アップデート',
+									'es': 'Última actualización',
+								},
+							},
+						],
 					},
 				],
 			},
@@ -311,7 +436,7 @@ export default defineConfig({
 					tag: 'meta',
 					attrs: {
 						name: 'keywords',
-						content: 'Seeed Studio, e-paper, e-ink, ESP32, ESP32-S3, Home Assistant, TRMNL alternative, HMI, reTerminal E, no-code, UI builder, electronic paper display, IoT dashboard, Seeed e-paper, smart home display',
+						content: 'Seeed Studio, e-paper, e-ink, ESP32, ESP32-S3, Home Assistant, TRMNL alternative, Seeedash, reTerminal E, no-code, UI builder, electronic paper display, IoT dashboard, Seeed e-paper, smart home display',
 					},
 				},
 				{
@@ -336,7 +461,7 @@ export default defineConfig({
 					content: JSON.stringify({
 						'@context': 'https://schema.org',
 						'@type': 'SoftwareApplication',
-						'name': 'SenseCraft HMI',
+						'name': 'SenseCraft Seeedash',
 						'applicationCategory': 'DeveloperApplication',
 						'operatingSystem': 'ESP32-S3',
 						'description': 'No-code UI builder for e-paper displays. Build interfaces for Seeed reTerminal E, compatible with Home Assistant. Open-source TRMNL alternative.',

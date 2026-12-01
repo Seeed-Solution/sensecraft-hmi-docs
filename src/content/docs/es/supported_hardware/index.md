@@ -1,27 +1,28 @@
 ---
 title: Hardware compatible
-description: Lista completa de dispositivos compatibles con SenseCraft HMI, incluyendo especificaciones, vistas previas de producto y soporte planificado.
+description: Lista completa de dispositivos compatibles con SenseCraft Seeedash, incluyendo especificaciones, vistas previas de producto y soporte planificado.
 last_update:
   date: 11/05/2026
   author: dimo
 ---
 
-SenseCraft HMI es compatible con una gama cada vez mayor de dispositivos con pantallas ePaper. A continuación se muestra la vista completa de compatibilidad, organizada por series de producto.
+SenseCraft Seeedash es compatible con una gama cada vez mayor de dispositivos con pantallas ePaper. A continuación se muestra la vista completa de compatibilidad, organizada por series de producto.
 
 ## Tabla de compatibilidad
 <a id="compatibility-table"></a>
 
-| Dispositivo | Tamaño de pantalla | Colores | Resolución |
-|---|---|---|---|
-| [reTerminal E1001](https://www.seeedstudio.com/reTerminal-E1001-p-6534.html) | 7.5" | Monocromo (4 niveles de escala de grises) | 800×480 |
-| [reTerminal E1002](https://www.seeedstudio.com/reTerminal-E1002-p-6533.html) | 7.3" | Color completo (Spectra 6) | 800×480 |
-| [reTerminal E1003](https://www.seeedstudio.com/catalogsearch/result/?q=e1003) | 10.3" | Monocromo (16 niveles de escala de grises) | 1404×1872 |
-| [reTerminal E1004](https://www.seeedstudio.com/reTerminal-E1004-p-6692.html) | 13.3" | Color completo (Spectra 6) | 1200×1600 |
-| [XIAO ePaper DIY Kit EE02](https://www.seeedstudio.com/XIAO-ePaper-DIY-Kit-EE02-for-13-3-Spectratm-6-E-Ink.html) | 13.3" | Color completo (Spectra 6) | 1200×1600 |
-| [XIAO ePaper DIY Kit EE03](https://www.seeedstudio.com/XIAO-ePaper-DIY-Kit-EE03-for-10-3-Monochrome-ePaper-Display.html) | 10.3" | Monocromo (16 niveles de escala de grises) | 1404×1872 |
-| [XIAO ePaper DIY Kit EE04](https://www.seeedstudio.com/XIAO-ePaper-EE04-DIY-Bundle-Kit.html) | 1.54"/2.13"/2.9"/4.2"/4.26"/5.83"/7.3"/7.5" | Varía según el panel | Varía según el panel |
-| [XIAO ePaper DIY Kit EE05](https://www.seeedstudio.com/XIAO-ePaper-DIY-Kit-ESP32-S3-EE05.html) | Compatible con varios tamaños ePaper de 24 pines | Varía según el panel | Varía según el panel |
-| [TRMNL 7.5" (OG) DIY Kit](https://www.seeedstudio.com/TRMNL-7-5-Inch-OG-DIY-Kit-p-6481.html) | 7.5" | Monocromo (4 niveles de escala de grises) | 800×480 |
+| Dispositivo | Tamaño de pantalla | Colores | Resolución | Plataforma |
+|---|---|---|---|---|
+| [reTerminal E1001](https://www.seeedstudio.com/reTerminal-E1001-p-6534.html) | 7.5" | Monocromo (4 niveles de escala de grises) | 800×480 | Web y app |
+| [reTerminal E1002](https://www.seeedstudio.com/reTerminal-E1002-p-6533.html) | 7.3" | Color completo (Spectra 6) | 800×480 | Web y app |
+| [reTerminal E1003](https://www.seeedstudio.com/reTerminal-E1003-p-6731.html) | 10.3" | Monocromo (16 niveles de escala de grises) | 1404×1872 | Web y app |
+| [reTerminal E1004](https://www.seeedstudio.com/reTerminal-E1004-p-6692.html) | 13.3" | Color completo (Spectra 6) | 1200×1600 | Web y app |
+| [reTerminal Sticky](https://www.seeedstudio.com/reTerminal-Sticky-p-6861.html) | 3.97" | Monocromo (4 niveles de escala de grises) | 800×480 | Web y app |
+| [XIAO ePaper DIY Kit EE02](https://www.seeedstudio.com/XIAO-ePaper-DIY-Kit-EE02-for-13-3-Spectratm-6-E-Ink.html) | 13.3" | Color completo (Spectra 6) | 1200×1600 | Solo Web |
+| [XIAO ePaper DIY Kit EE03](https://www.seeedstudio.com/XIAO-ePaper-DIY-Kit-EE03-for-10-3-Monochrome-ePaper-Display.html) | 10.3" | Monocromo (16 niveles de escala de grises) | 1404×1872 | Solo Web |
+| [XIAO ePaper DIY Kit EE04](https://www.seeedstudio.com/XIAO-ePaper-EE04-DIY-Bundle-Kit.html) | 1.54"/2.13"/2.9"/4.2"/4.26"/5.83"/7.3"/7.5" | Varía según el panel | Varía según el panel | Solo Web |
+| [XIAO ePaper DIY Kit EE05](https://www.seeedstudio.com/XIAO-ePaper-DIY-Kit-ESP32-S3-EE05.html) | Compatible con varios tamaños ePaper de 24 pines | Varía según el panel | Varía según el panel | Solo Web |
+| [TRMNL 7.5" (OG) DIY Kit](https://www.seeedstudio.com/TRMNL-7-5-Inch-OG-DIY-Kit-p-6481.html) | 7.5" | Monocromo (4 niveles de escala de grises) | 800×480 | Solo Web |
 
 ---
 
@@ -58,6 +59,21 @@ El reTerminal E1001 cuenta con una **pantalla ePaper de 7.5 pulgadas y 800×480*
 - Consumo ultra bajo para una mayor duración de batería
 - Ideal para aplicaciones basadas en texto, como calendarios, listas de tareas y paneles informativos
 
+#### Plantillas de la comunidad
+
+<div style="text-align:center">
+  <img width="680" src="https://files.seeedstudio.com/wiki/hmi/img/146.png" alt="Ejemplos de plantillas de la comunidad para reterminal-e1001" />
+</div><br />
+
+<div class="community-template-actions" style="text-align:center">
+  <a class="community-template-button" href="https://sensecraft.seeed.cc/hmi/template/9" target="_blank" rel="noopener noreferrer">
+    <strong><span><font color="#FFFFFF" size="4">View Template</font></span></strong>
+  </a>
+  <a class="community-template-button" href="https://sensecraft.seeed.cc/hmi/template/200" target="_blank" rel="noopener noreferrer">
+    <strong><span><font color="#FFFFFF" size="4">View Template</font></span></strong>
+  </a>
+</div>
+
 <a id="reterminal-e1002"></a>
 ### reTerminal E1002
 
@@ -81,6 +97,21 @@ El reTerminal E1002 incorpora una **pantalla ePaper a color ACeP de 7.3 pulgadas
 - Rica representación del color manteniendo un bajo consumo energético
 - Ideal para exhibiciones de galería, paneles a color y aplicaciones orientadas a lo visual
 
+#### Plantillas de la comunidad
+
+<div style="text-align:center">
+  <img width="680" src="https://files.seeedstudio.com/wiki/hmi/img/147.png" alt="Ejemplos de plantillas de la comunidad para reterminal-e1002" />
+</div><br />
+
+<div class="community-template-actions" style="text-align:center">
+  <a class="community-template-button" href="https://sensecraft.seeed.cc/hmi/template/184" target="_blank" rel="noopener noreferrer">
+    <strong><span><font color="#FFFFFF" size="4">View Template</font></span></strong>
+  </a>
+  <a class="community-template-button" href="https://sensecraft.seeed.cc/hmi/template/205" target="_blank" rel="noopener noreferrer">
+    <strong><span><font color="#FFFFFF" size="4">View Template</font></span></strong>
+  </a>
+</div>
+
 <a id="reterminal-e1003"></a>
 ### reTerminal E1003
 
@@ -90,18 +121,30 @@ El reTerminal E1002 incorpora una **pantalla ePaper a color ACeP de 7.3 pulgadas
   <a class="get_one_now_item" href="https://wiki.seeedstudio.com/getting_started_with_reterminal_e1003" target="_blank" rel="noopener noreferrer">
     <strong><span><font color={'FFFFFF'} size={"4"}>reTerminal E1003 Wiki</font></span></strong>
   </a>
-  <a class="get_one_now_item" href="https://www.seeedstudio.com/catalogsearch/result/?q=e1003" target="_blank" rel="noopener noreferrer">
+  <a class="get_one_now_item" href="https://www.seeedstudio.com/reTerminal-E1003-p-6731.html" target="_blank" rel="noopener noreferrer">
     <strong><span><font color={'FFFFFF'} size={"4"}>Comprar ahora</font></span></strong>
   </a>
 </div><br />
 
 #### Introducción
-El reTerminal E1003 es una **pantalla ePaper de 10.3 pulgadas (1404×1872) con 16 niveles de escala de grises**, basada en **ESP32-S3**. Es compatible de forma nativa con **SenseCraft HMI (sin código)**, con interacción táctil habilitada en la versión de firmware v1.1.2, y sigue siendo compatible con Arduino y PlatformIO. Próximas actualizaciones añadirán bibliotecas táctiles de código abierto y soporte para controladores ESPHome.
+El reTerminal E1003 es una **pantalla ePaper de 10.3 pulgadas (1404×1872) con 16 niveles de escala de grises**, basada en **ESP32-S3**. Es compatible de forma nativa con **SenseCraft Seeedash (sin código)**, con interacción táctil habilitada en la versión de firmware v1.1.2, y sigue siendo compatible con Arduino y PlatformIO. Próximas actualizaciones añadirán bibliotecas táctiles de código abierto y soporte para controladores ESPHome.
 
 #### Características principales
-- Pantalla ePaper monocroma de 10.3 pulgadas con soporte táctil en el firmware HMI v1.1.2
+- Pantalla ePaper monocroma de 10.3 pulgadas con soporte táctil en el firmware Seeedash v1.1.2
 - 16 niveles de escala de grises y alta resolución 1404×1872
 - Funcionamiento de ultra bajo consumo con hasta 6 meses de autonomía
+
+#### Plantillas de la comunidad
+
+<div style="text-align:center">
+  <img width="680" src="https://files.seeedstudio.com/wiki/hmi/img/148.png" alt="Ejemplos de plantillas de la comunidad para reterminal-e1003" />
+</div><br />
+
+<div class="community-template-actions" style="text-align:center">
+  <a class="community-template-button" href="https://sensecraft.seeed.cc/hmi/template/155" target="_blank" rel="noopener noreferrer">
+    <strong><span><font color="#FFFFFF" size="4">View Template</font></span></strong>
+  </a>
+</div>
 
 <a id="reterminal-e1004"></a>
 ### reTerminal E1004
@@ -118,12 +161,51 @@ El reTerminal E1003 es una **pantalla ePaper de 10.3 pulgadas (1404×1872) con 1
 </div><br />
 
 #### Introducción
-El reTerminal E1004 incorpora una **pantalla ePaper a color de 13.3 pulgadas** basada en **ESP32-S3**. Es compatible con **SenseCraft HMI** para crear paneles sin código y cargar imágenes, y también ofrece plena compatibilidad con **Home Assistant**, Arduino y desarrollo con ESP-IDF.
+El reTerminal E1004 incorpora una **pantalla ePaper a color de 13.3 pulgadas** basada en **ESP32-S3**. Es compatible con **SenseCraft Seeedash** para crear paneles sin código y cargar imágenes, y también ofrece plena compatibilidad con **Home Assistant**, Arduino y desarrollo con ESP-IDF.
 
 #### Características principales
 - Pantalla ePaper a color de 13.3 pulgadas
 - Hasta 6 meses de autonomía para escenarios de visualización permanente
 - Compatible con Home Assistant, Arduino y ESP-IDF
+
+#### Plantillas de la comunidad
+
+<div style="text-align:center">
+  <img width="680" src="https://files.seeedstudio.com/wiki/hmi/img/149.png" alt="Ejemplos de plantillas de la comunidad para reterminal-e1004" />
+</div><br />
+
+<div class="community-template-actions" style="text-align:center">
+  <a class="community-template-button" href="https://sensecraft.seeed.cc/hmi/template/42" target="_blank" rel="noopener noreferrer">
+    <strong><span><font color="#FFFFFF" size="4">View Template</font></span></strong>
+  </a>
+  <a class="community-template-button" href="https://sensecraft.seeed.cc/hmi/template/16" target="_blank" rel="noopener noreferrer">
+    <strong><span><font color="#FFFFFF" size="4">View Template</font></span></strong>
+  </a>
+</div>
+
+<a id="reterminal-sticky"></a>
+### reTerminal Sticky
+
+<div style="text-align:center">
+  <img src="https://files.seeedstudio.com/wiki/reTerminal_Tesserae/img/sticky-product.jpg" alt="reTerminal Sticky" style="width:480px;height:auto;margin:0 auto" />
+</div><br />
+
+<div class="get_one_now_container" style="text-align:center">
+  <a class="get_one_now_item" href="https://www.seeedstudio.com/reTerminal-Sticky-p-6861.html" target="_blank" rel="noopener noreferrer">
+    <strong><span><font color="#FFFFFF" size="4">Comprar ahora</font></span></strong>
+  </a>
+</div><br />
+
+#### Introducción
+El reTerminal Sticky es una **pantalla ePaper monocroma de 3.97 pulgadas** diseñada como un tablón de notas con IA para el hogar. Muestra notas familiares, recordatorios, el tiempo y fotos de un vistazo, y se puede gestionar desde la **plataforma Web de SenseCraft Seeedash** y la **app móvil**. Con firmware de la comunidad como ESPHome u OpenDisplay, también puede funcionar como panel de control de Home Assistant.
+
+#### Características principales
+- Pantalla ePaper monocroma (4 niveles de escala de grises) de 3.97 pulgadas
+- Resolución de 800×480
+- Notas y recordatorios generados por IA, además del tiempo
+- Control de Home Assistant con firmware de la comunidad (ESPHome u OpenDisplay)
+- Diseño magnético y portátil para colocarlo en cualquier lugar del hogar
+- Compatible con la plataforma Web de SenseCraft Seeedash y la app móvil
 
 ---
 
@@ -150,7 +232,7 @@ El reTerminal E1004 incorpora una **pantalla ePaper a color de 13.3 pulgadas** b
 </div>
 
 #### Introducción
-**EE02** es una placa controladora de alto rendimiento basada en **ESP32-S3**, optimizada para pantallas E-Ink de **13.3 pulgadas**. Incorpora Wi-Fi y Bluetooth para una conectividad inalámbrica fluida en aplicaciones IoT. EE02 simplifica el proceso de control de pantallas de gran formato y es totalmente compatible con la plataforma **SenseCraft HMI** para una gestión de contenido sin código.
+**EE02** es una placa controladora de alto rendimiento basada en **ESP32-S3**, optimizada para pantallas E-Ink de **13.3 pulgadas**. Incorpora Wi-Fi y Bluetooth para una conectividad inalámbrica fluida en aplicaciones IoT. EE02 simplifica el proceso de control de pantallas de gran formato y es totalmente compatible con la plataforma **SenseCraft Seeedash** para una gestión de contenido sin código.
 
 #### Características
 
@@ -246,6 +328,18 @@ La placa de visualización EE04, basada en **XIAO ESP32-S3 Plus**, admite pantal
 
 ---
 
+#### Plantillas de la comunidad
+
+<div style="text-align:center">
+  <img width="680" src="https://files.seeedstudio.com/wiki/hmi/img/152.png" alt="Ejemplos de plantillas de la comunidad para XIAO ePaper DIY Kit EE04" />
+</div><br />
+
+<div class="community-template-actions" style="text-align:center">
+  <a class="community-template-button" href="https://sensecraft.seeed.cc/hmi/template/39" target="_blank" rel="noopener noreferrer">
+    <strong><span><font color="#FFFFFF" size="4">View Template</font></span></strong>
+  </a>
+</div>
+
 <a id="epaper-diy-kit-ee05"></a>
 ### XIAO ePaper DIY Kit EE05
 
@@ -270,7 +364,7 @@ La placa de visualización EE04, basada en **XIAO ESP32-S3 Plus**, admite pantal
 
 #### Introducción
 
-La placa de visualización EE05, basada en **XIAO ESP32-S3 Plus**, es compatible con una amplia gama de **pantallas ePaper de 24 pines** y funciona con SenseCraft HMI para diseñar y desplegar interfaces sin código. Gracias a su IO de expansión, conector de batería JST e interruptor de alimentación, resulta ideal para aplicaciones de pantallas inteligentes de bajo consumo.
+La placa de visualización EE05, basada en **XIAO ESP32-S3 Plus**, es compatible con una amplia gama de **pantallas ePaper de 24 pines** y funciona con SenseCraft Seeedash para diseñar y desplegar interfaces sin código. Gracias a su IO de expansión, conector de batería JST e interruptor de alimentación, resulta ideal para aplicaciones de pantallas inteligentes de bajo consumo.
 
 #### Características
 
@@ -278,7 +372,7 @@ La placa de visualización EE05, basada en **XIAO ESP32-S3 Plus**, es compatible
 - **Compatibilidad de pantalla versátil:** admite una amplia gama de pantallas ePaper de 24 pines para distintos tipos de proyecto.
 - **Puerto IO de expansión:** permite conectar sensores adicionales, como sensores de temperatura y humedad, para ampliar funciones.
 - **Conector BAT con interruptor:** permite una conexión sencilla de batería y una gestión eficiente de la energía.
-- **Compatibilidad con SenseCraft HMI:** te permite diseñar, configurar y desplegar paneles sin escribir código.
+- **Compatibilidad con SenseCraft Seeedash:** te permite diseñar, configurar y desplegar paneles sin escribir código.
 
 #### Pantallas ePaper compatibles
 
@@ -311,7 +405,7 @@ La placa de visualización EE05, basada en **XIAO ESP32-S3 Plus**, es compatible
 
 #### Introducción
 
-El **TRMNL 7.5" (OG) DIY Kit** es un kit ePaper de hardware abierto con una pantalla monocroma de 7.5 pulgadas. SenseCraft HMI puede instalarse en este kit como alternativa sin código al firmware predeterminado de TRMNL.
+El **TRMNL 7.5" (OG) DIY Kit** es un kit ePaper de hardware abierto con una pantalla monocroma de 7.5 pulgadas. SenseCraft Seeedash puede instalarse en este kit como alternativa sin código al firmware predeterminado de TRMNL.
 
 #### Características
 

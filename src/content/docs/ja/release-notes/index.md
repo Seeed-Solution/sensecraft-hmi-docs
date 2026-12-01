@@ -1,14 +1,141 @@
 ---
 title: リリースノート
-description: SenseCraft HMI プラットフォームの更新履歴とバージョン履歴
+description: SenseCraft Seeedash プラットフォームの更新履歴とバージョン履歴
 last_update:
-  date: 11/05/2026
-  author: dimo
+  date: 18/11/2026
+  author: meilily
 ---
 
 <a id="latest-update"></a>
 
-## SenseCraft HMI v1.4.0 リリースノート
+---
+## SenseCraft Seeedash Web v1.7.0 リリースノート
+リリース日：2026.11.18
+
+今回のリリースでは、テンプレートの再利用体験を全面的にアップグレードし、テンプレートコミュニティのソーシャル機能を強化し、Workspace のショートカットを追加し、AI 連携をより自然にしました。これにより、ダッシュボードの作成がこれまで以上に速く、快適になります。
+
+### 🚀新機能
+#### 01 ワンクリックテンプレート設定 — 手軽に再利用
+テンプレートのデータを独自の API やデータソースに置き換えやすくするため、すべてのデータウィジェットテンプレートの体験をアップグレードしました。
+- **対象ウィジェット**：Date/Time、Calendar、Day Counter、Clock、Weather、Device Sensors、Google Calendar、Todoist、Stock、CoinMarketCap、HTML、および Data セクションのすべてのウィジェット。
+- **使用方法**："Add to my page" をクリックすると、クイック設定プロンプトが表示され、すべてのデータウィジェットを 1 か所で設定できます。Designer の Inspector パネルを行き来する必要はもうありません。
+- たとえば、シンガポールの天気、日付、暗号資産の統計を表示する公開済みテンプレートは、設定ページで都市やタイムゾーンを切り替え、独自の暗号資産データ API を接続できます。すべて 1 回で完了します。
+
+#### 02 テンプレートコミュニティの刷新
+- **テンプレート詳細ページのコメント**：テンプレートの説明の下に新しいコメントセクションが追加され、過去のコメントを閲覧したり、気に入ったテンプレートへの感想を共有したりできます。
+- **ソーシャル共有の強化**：テンプレート詳細ページで、いいねや共有などのソーシャル機能が目立つようになりました。お気に入りのテンプレートを Facebook、Reddit、Twitter、Pinterest、Threads、BlueSky へ共有したり、ワンクリックでリンクをコピーしたりできます。
+- **ホームのテンプレートカードの改善**：デフォルトのテンプレートカバーがモックアップ表示になり、プレビューがより直感的になりました。ユーザーがアップロードしたカバーはそのまま表示されます。
+カードの情報は簡素化され、テンプレート名、作成者、いいね数、ダウンロード数のみを表示するようになり、閲覧がよりすっきりしました。
+
+#### 03 ユーザーセンターのアップグレード
+プロフィールページにいくつかの新しいソーシャル機能が追加されました。
+- **@User ID**：個人プロフィールにユーザー ID を表示し、他のユーザーをメンションしやすくしました。
+- **フォロー中 / フォロワーリスト**：フォローしているユーザーとフォローされているユーザーを表示し、データカードやテンプレートのショーケースも確認できます。
+- **ダイレクトメッセージボタン**：プロフィールページから作成者へ直接メッセージを送信できます。
+- **メッセージセンター**：アバターの上に新しい通知ハブを追加し、受信したコメントとダイレクトメッセージを 1 か所にまとめました。
+
+#### 04 Workspace のショートカット
+My Designs / My Photos / My Playlists ページに、より高速な一括操作を導入しました。
+- クリック＆ドラッグで 1 つまたは複数の項目を選択
+- 右クリックでクイックアクションメニューを表示：Duplicate / Apply to Device / Share / Publish / Download JSON / Delete
+- 作品の管理が大幅に効率化されました。
+
+#### 05 よりスマートで自然な AI 連携
+- **画像生成のアップグレード**：電子ペーパーディスプレイ向けに、10 種類のプリセット画像スタイル（E-ink、Flat、Pixel、Ink Wash、Line Art、Woodcut、Sketch など）を提供し、ニーズに合った画像を生成できるようになりました。
+- **レイアウト生成の改善**：3 つの新しいクイックスタートプロンプトにより、レイアウト生成を試しやすくなり、精度も向上しました。
+- **Designer への AI の直接統合**：上部ツールバーの AI Canvas Layout による自由な AI 微調整 — 複数のウィジェットの整列、フォントサイズの一括統一などが可能です。
+Image Widget の AI Image Generation：ローカルアップロード、URL インポート、プリセットアイコンに加えて、LLM で画像を直接生成し、デザインに埋め込めるようになりました。
+
+### 📝 その他の改善
+- 全体的なパフォーマンスと安定性の向上
+- [SenseCraft Seeedash Open Roadmap](https://docs.google.com/document/d/18xcOUtQjN6NweaFFQ7ZZEqQ3Hoaqs0XX7PX74HbDv4s/edit?usp=sharing) で言及されたさまざまな不具合を修正しました。
+
+💚 V1.7.0 の内容は以上です — ぜひお試しください！ いつもどおり、[Discord チャンネル](https://discord.com/invite/Jj2CBXCjtf) でのフィードバックをお待ちしています。また、[SenseCraft Seeedash Open Roadmap](https://docs.google.com/document/d/18xcOUtQjN6NweaFFQ7ZZEqQ3Hoaqs0XX7PX74HbDv4s/edit?usp=sharing) から不具合を報告することもできます。
+
+---
+## SenseCraft Seeedash v1.6.0 リリースノート
+リリース日：2026.09.23
+
+SenseCraft Seeedash Web プラットフォームの新バージョンを公開できることをうれしく思います。今回のアップデートでは、強力な新しいウィジェット機能、強化されたカスタマイズ、多言語サポート、重要な不具合修正により、ダッシュボード設計の体験を向上させます。
+
+### 🚀新機能
+#### Google Calendar Widget
+- **複数カレンダー対応**：同一の Google アカウント配下の複数カレンダー（共有カレンダーを含む）に対応しました。
+- **月表示**：1 か月のすべてのイベントを表示する新しい月表示モードを追加しました。大型スクリーン向けに最適化されています。
+- **スケジュール / リスト表示**：従来のグリッド / テーブル形式に代わり、イベントを時系列で一覧表示するスケジュール表示モードを追加しました。
+
+#### Stock / Crypto Price Widget
+- **プリセットプレビュー**：プリセットプレビューを追加し、Group View でウィジェットをすばやく適用して呼び出せるようになりました。
+
+#### Third-Party External Data Sources Widget
+- **グループデータのインポート**：返されたデータグループを Group として Designer に直接インポートできるようになりました。
+
+#### Weather Widget
+- **純白アイコン**：右側の Inspector Panel に天気アイコンの反転機能を追加しました。暗い背景のデザインに対応するために設計されています。
+
+#### Gauge Widget
+- **オンボードセンサー連携**：Gauge コンポーネントがオンボードの温度、湿度、バッテリー残量を表示できるようになりました。
+
+#### 多言語インターフェース対応
+- **対応言語の拡張**：中国語と英語に加え、User Center の Account & Security で日本語、ドイツ語、フランス語、オランダ語、スペイン語、ポーランド語に対応しました。
+- **ウィジェットのローカライズ**：ウィジェット（30-day Calendar、Weather、Weekday など）がユーザーインターフェースの言語設定に従い、ユーザーが選択した言語でコンテンツを表示できるようになりました。
+
+#### Designer の強化
+- **Position & Size**：サイズと座標の調整オプションが復活しました。これらの詳細なコントロールは、必要に応じて右側の Inspector Panel の Position & Size で確認できます。
+- **キャンバスパンのタッチパッドジェスチャー**：タッチパッドジェスチャーでキャンバス全体をパンできるようになり、キャンバスを拡大した際のナビゲーションが容易になりました。
+- **キャンバスの回転**：キャンバスの回転機能を追加し、開発ボードの表示内容をワンクリックで調整できるようになりました。
+
+#### デバイスページ / 写真管理の改善
+- **デプロイ済みのページと写真が、デバイス詳細ビュー内で分かりやすいカードとして表示されるようになりました**。カードをクリックすると、その場で編集・調整できます。
+
+#### その他の改善
+- **メインメニューバー**がアイコンのみの表示に更新され、ホバー時にテキストラベルが表示されるようになり、多言語対応が向上しました。
+- Workspace 内で、My Designs と My Photos の複数選択が可能になりました。**選択した項目を複数のデバイスへ一括デプロイ**できるため、複数デバイスを利用するユーザーのコンテンツ管理が効率化されます。My Playlist も、同じ解像度の複数デバイスへ同じプレイリストをプッシュできます。
+
+### 🐛 不具合修正
+- **HTML Widget の最適化**：
+  - プレビュー用のスクリーンショットを取得するため、読み込みタイムアウトを 3 秒に延長しました。
+  - "HTML live iframe" コンポーネントの説明に、タイムアウト時間に関する注記を追加しました。
+  - タイムアウト時には、空のフレームではなくエラープロンプトが表示されるようになりました。
+- **上部ツールバーの Duplicate 修正**：上部ツールバーの "Duplicate" 機能を使用した後、画像がレイヤーを調整できず、図形が位置座標を調整できない問題を修正しました。
+- **外部 API の通貨記号**：currencyUnit の設定に関係なく、外部 API からインポートしたデータの通貨記号が常に "$" と表示される問題を修正しました。
+- **外部 API の画像サイズ変更**：External API コンポーネントが返す画像が、デザインまたはキャンバスビューを再度開いた際に誤ったサイズへ自動的にリセットされる問題を修正しました。
+- **テキストボックスの自動サイズ調整**：データ型のテキストボックス（時刻など）で、データ値の変更後に数値が切り捨てられる問題を修正し、テキストボックスが長さに正しく適応するようになりました。
+
+---
+## SenseCraft Seeedash v1.5.0 リリースノート
+リリース日：2026.07.15
+
+> 7 月末に発売予定の [reTerminal Sticky（3.97 インチのモノクロ ePaper AI Sticky Note）](https://www.seeedstudio.com/sticky/) のローンチに合わせて、プラットフォーム全体でいくつかの重要なアップデートを行いました。
+
+### 主な変更点
+- **プラットフォーム名が SenseCraft Seeedash になりました** — 新しいアイコンも追加されました。モバイルアプリと Web プラットフォームが完全に連携され、Sticky ユーザーは Web で保存したデザインやアップロードした写真に、Seeedash モバイルアプリから直接アクセスできます。外出先でも Seeedash モバイルアプリで画像をアップロードし、簡単なダッシュボードを作成できます。
+- **ホームページ** – テンプレート検索、並べ替えオプション（Newest、Most Added、Most Viewed、Most Liked）、デバイス別のフィルタリングを追加し、互換性のあるテンプレートをすばやく見つけられるようになりました。
+
+### Workspace と Designer の更新
+- Workspace がコンテンツを My Designs、My Photos、My Playlists の 3 つのカテゴリに整理し、アルバム形式のスライドショーをより簡単に作成できるようになりました。
+- Web Designer のワンクリックデプロイが、デザインの解像度に基づいて互換性のあるデバイスをフィルタリングするようになりました。
+- テンプレートを公開すると、デザインのプレビューが自動的にカバー画像として使用されますが、独自の写真に置き換えることもできます。
+
+### サイドバーとナビゲーション
+- 言語設定がユーザープロフィールのアバター下の Account & Security に移動し、既定ではブラウザーの言語が使用されます。
+- すべてのドキュメントリンクが、サイドバーの単一の Docs エントリにまとめられました。
+- 互換性のあるすべての製品の完全なリスト（<https://sensecraft.seeed.cc/hmi/products>）にリンクする Products エントリを追加しました。
+
+### 新しい製品のサポート
+- Sticky がデバイスタブに表示されるようになり、デバイス詳細ビューではデザインと写真を別々のプレイリストで管理できます。
+- Sticky はリンク付きで Products ページにも追加され、デバイスが追加されていない場合はデバイスページに直接リンク付きで表示されます。
+
+### まだ進行中の項目
+今回のリリースには予想以上の時間がかかりました。チームが Sticky のサポートと Seeedash モバイルアプリを優先したため、以前ご要望いただいた Google Calendar の一部の改善はまだ保留中です。皆さまのフィードバックを追跡しており、引き続き対応していきます。
+
+今後も、機能リクエストや不具合報告は [SenseCraft Seeedash Open Roadmap](https://docs.google.com/document/d/18xcOUtQjN6NweaFFQ7ZZEqQ3Hoaqs0XX7PX74HbDv4s/edit?usp=sharing) または [Discord チャンネル](https://discord.com/invite/Jj2CBXCjtf) からお寄せください。
+
+長らくお待ちいただき、ご支援ありがとうございました。次回のリリースもお楽しみに！
+SenseCraft Seeedash チーム
+
+---
+## SenseCraft Seeedash v1.4.0 リリースノート
 リリース日：2026.04.10
 
 > 今回のリリースは 2 週間に分けて実施されました（先週 + 今日）。前回は事前告知ができず申し訳ありません。今後は開発ロードマップを公開し、公開ドキュメントでフィードバックを集めていきます。
@@ -32,9 +159,9 @@ last_update:
 - Group 内の複数コンポーネントロジックを改善
 - Inspector Panel を大幅に簡素化し、最も重要な設定のみを残して見通しを向上
 
-### SenseCraft HMI Core
+### SenseCraft Seeedash Core
 - サイドバーの 2 次メニューがホバーで展開するようになり、キャンバスデザイナーの作業領域を拡大
-- サイドバー上部に SenseCraft HMI のアイコンロゴを追加
+- サイドバー上部に SenseCraft Seeedash のアイコンロゴを追加
 - ホームページに重要なお知らせと更新用のバナーセクションを追加
 
 ### [Workspace](https://sensecraft.seeed.cc/hmi/workspace/page)
@@ -51,18 +178,18 @@ last_update:
 - [10.3" 16 階調グレースケール ePaper Display reTerminal E1003](https://www.seeedstudio.com/reTerminal-E1003-p-6731.html) の対応を追加
 
 ### ロードマップとフィードバック窓口
-リリース管理とコミュニティフィードバック収集をより良く進めるため、公開 Google ドキュメント [SenseCraft HMI Open Roadmap](https://docs.google.com/document/d/18xcOUtQjN6NweaFFQ7ZZEqQ3Hoaqs0XX7PX74HbDv4s/edit?usp=sharing) で開発ロードマップを共有しています。
+リリース管理とコミュニティフィードバック収集をより良く進めるため、公開 Google ドキュメント [SenseCraft Seeedash Open Roadmap](https://docs.google.com/document/d/18xcOUtQjN6NweaFFQ7ZZEqQ3Hoaqs0XX7PX74HbDv4s/edit?usp=sharing) で開発ロードマップを共有しています。
 
 機能要望や問題報告がある場合は：
 - Google ドキュメントに直接コメントする（定期的に確認します）
-- または [SenseCraft HMI Discord channel](https://discord.com/invite/Jj2CBXCjtf) に参加する（こちらのフィードバックも取り込み、ドキュメントに反映します）
+- または [SenseCraft Seeedash Discord channel](https://discord.com/invite/Jj2CBXCjtf) に参加する（こちらのフィードバックも取り込み、ドキュメントに反映します）
 
 いつもご支援ありがとうございます！
-SenseCraft HMI チーム
+SenseCraft Seeedash チーム
 
 ---
 
-## SenseCraft HMI v1.3.2 リリースノート
+## SenseCraft Seeedash v1.3.2 リリースノート
 更新日：2026.02.28
 
 **🚀 新機能**
@@ -80,7 +207,7 @@ SenseCraft HMI チーム
 - **Google Calendar Widget：** タイムゾーン表示の問題を修正（v1.3.1 で一部対応済み）
 - **Auto-save Enhancement：** Apply、Preview、Publish、Private Share（Dev Tool 内）をクリックすると自動保存され、手動保存不要に
 - **My Page Updates：** すべての Canvas Designs を標準表示（過去の Design、RSS、Web HTML ページも含む）。アップロード画像ページは右上のドロップダウンからアクセス可能
-- **SenseCraft HMI Homepage Featured：**
+- **SenseCraft Seeedash Homepage Featured：**
   - Featured Banner に閲覧数、いいね数、Add to My Page 数のソーシャル指標を追加
   - 過去の注目デザインを一覧できる **Featured** カテゴリを追加
 - **Device Support Updates：** ホームページとデバイス設定ページに 13.3'' EINK Spectra フルカラーの [reTerminal E1004](https://www.seeedstudio.com/reTerminal-E1004-p-6692.html) と [XIAO EE02 DIY ePaper Kit](https://www.seeedstudio.com/XIAO-ePaper-DIY-Kit-EE02-for-13-3-Spectratm-6-E-Ink.html) を追加
@@ -90,11 +217,11 @@ SenseCraft HMI チーム
 
 ---
 
-## SenseCraft HMI v1.3.0 リリースノート
+## SenseCraft Seeedash v1.3.0 リリースノート
 更新日：2026.01.30
 
 **🚀 UI テンプレートコミュニティへ**
-このリリースにより、SenseCraft HMI はより協調的なプラットフォームへ進化しました。コミュニティが作成した UI テンプレートを、より効率的に公開、発見、再利用できるようになりました。
+このリリースにより、SenseCraft Seeedash はより協調的なプラットフォームへ進化しました。コミュニティが作成した UI テンプレートを、より効率的に公開、発見、再利用できるようになりました。
 
 - **ホームページ再設計**
   - Featured Templates で優れたデザインを特集
@@ -115,7 +242,7 @@ SenseCraft HMI チーム
 
 **🐛 バグ修正と改善**
 - 4 階調グレースケール対応更新：新ファームウェア V1.1.1 により、reTerminal E1001–E1004 の表示対応を修正
-→ SenseCraft HMI の Tools Bar から直接ファームウェア更新可能
+→ SenseCraft Seeedash の Tools Bar から直接ファームウェア更新可能
 - Google Calendar タイムゾーン：異なるタイムゾーン間の同期問題を解決
 - プラットフォームバージョン表示：サイドバーの Release Notes アイコン（Doc Center 上）またはフッターの Change Logs から現在バージョンを確認可能
 
@@ -125,7 +252,7 @@ SenseCraft HMI チーム
 
 ---
 
-## SenseCraft HMI v1.2.6 リリースノート
+## SenseCraft Seeedash v1.2.6 リリースノート
 更新日：2026.01.19
 
 **Canvas Designer の改善**
@@ -166,7 +293,7 @@ SenseCraft HMI チーム
 
 ---
 
-## SenseCraft HMI v1.2.0 リリースノート 
+## SenseCraft Seeedash v1.2.0 リリースノート 
 更新日：2025.12.25
 
 **ハイライト**
@@ -201,11 +328,11 @@ Discord Channel: https://discord.com/invite/Jj2CBXCjtf
 
 メリークリスマス！
 
-SenseCraft HMI チーム
+SenseCraft Seeedash チーム
 
 ---
 
-## SenseCraft HMI v1.1.0 リリースノート 
+## SenseCraft Seeedash v1.1.0 リリースノート 
 更新日：2025.11.20
 
 **新対応：XIAO EE04 ePaper DIY Kit（ESP32-S3）**
@@ -220,7 +347,7 @@ SenseCraft HMI チーム
 <div style={{textAlign:'center'}}><img src="https://files.seeedstudio.com/wiki/reterminal_e10xx/sensecraft_hmi/update1.png" style={{width:800, height:'auto'}}/></div>
 
 ---
-## SenseCraft HMI v1.0 リリースノート 
+## SenseCraft Seeedash v1.0 リリースノート 
 更新日：2025.10.24
 
 **より簡単に作成できるよう再設計されたレイアウトとページリスト**
@@ -243,12 +370,12 @@ SenseCraft HMI チーム
 
 **ファームウェア書き込みと画像処理ツールページ**
 
-- SenseCraft HMI ファームウェアと TRMNL ファームウェア両方の書き込みに対応
+- SenseCraft Seeedash ファームウェアと TRMNL ファームウェア両方の書き込みに対応
 - 画像を処理して `.c` ファイルとして直接エクスポートできるディザリングツールを追加
 
 ---
 
-## SenseCraft HMI v0.6 リリースノート 
+## SenseCraft Seeedash v0.6 リリースノート 
 更新日：2025.9.23
 
 **初回リリース**

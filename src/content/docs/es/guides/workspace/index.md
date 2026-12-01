@@ -1,9 +1,9 @@
 ---
-description: Aprende a usar el espacio de trabajo de SenseCraft HMI, incluyendo dibujo básico, componentes avanzados, integración de datos y widgets personalizados.
-title: Canvas Designer
+description: Aprende a usar el Workspace y Canvas Designer de SenseCraft Seeedash, incluyendo la organización de contenido, listas de reproducción, dibujo básico, componentes avanzados, integración de datos y widgets personalizados.
+title: Workspace y Canvas Designer
 last_update:
-  date: 11/05/2026
-  author: dimo
+  date: 11/12/2026
+  author: meilily
 ---
 
 <!-- <div style={{textAlign:'center'}}><img src="https://files.seeedstudio.com/wiki/hmi/img/weather.jpg" style={{width:800, height:'auto'}}/></div> -->
@@ -11,6 +11,39 @@ last_update:
 <a id="overview"></a>
 
 En esta sección aprenderás a usar Canvas Designer para crear diseños. Primero te familiarizarás con el diseño de la interfaz, después crearás tu primer diseño paso a paso y, por último, conocerás las funciones de cada componente para empezar a diseñar con mayor fluidez.
+
+<a id="workspace"></a>
+
+## Workspace
+
+El **Workspace** es donde SenseCraft Seeedash organiza el contenido antes de desplegarlo en un dispositivo. Ábrelo desde la barra lateral para trabajar con tres pestañas:
+
+- **My Designs** — todos tus diseños guardados. Cada tarjeta muestra el nombre del diseño, la fecha de creación y el tamaño del lienzo.
+- **My Photos** — las imágenes que has subido.
+- **My Playlist** — la lista ordenada de contenido que el dispositivo usa para rotar.
+
+<a id="create-a-design"></a>
+
+### Crear un diseño
+
+En **My Designs**, haz clic en la tarjeta **+** para abrir el diálogo **New Design**:
+
+1. Introduce un nombre en **Give It a Name**.
+2. En **Designed for**, selecciona el dispositivo de destino. La lista muestra el tamaño de pantalla, la resolución y el modo de color de cada dispositivo, por ejemplo `reTerminal E1002, 7.3", 800x480, Full-Color`.
+3. Haz clic en **Confirm** para crear el diseño o en **Cancel** para cerrar el diálogo.
+
+### Acciones rápidas
+
+- En **My Designs**, haz clic en la tarjeta **+** para crear un diseño nuevo.
+- Abre **My Photos** para subir y gestionar las imágenes que se usan en tus diseños y listas de reproducción.
+- Haz clic en la miniatura de un diseño para abrirlo en Canvas Designer.
+- Haz clic derecho en un diseño para acceder a **Duplicate**, **Apply**, **Copies on devices**, **Share**, **Publish**, **Download** y **Delete**.
+- Para seleccionar varios elementos, arrastra un cuadro de selección a su alrededor o mantén **Ctrl** (o **Cmd** en Mac) y haz clic en cada elemento. Haz clic derecho en la selección para **Duplicate**, **Apply** o **Delete**. **Copies on devices**, **Share**, **Publish** y **Download** no están disponibles con selección múltiple.
+- Usa **My Playlist** para revisar y reordenar el contenido que se mostrará en un dispositivo.
+
+### Fotos y diseños
+
+Los diseños se gestionan en **My Designs** y las imágenes subidas en **My Photos**. Desde cualquiera de las dos pestañas puedes añadir contenido a una lista de reproducción o abrir un diseño en Canvas Designer. Para controlar lo que muestra realmente un dispositivo, gestiona la lista de reproducción y despliega los cambios.
 
 <a id="workspace-layout"></a>
 ## Conoce Canvas Designer
@@ -47,19 +80,7 @@ En el siguiente ejemplo usaré el reTerminal E1002 para crear un diseño sencill
 
 ### Paso 1: Crear un nuevo diseño
 
-**1.** Antes de comenzar, crea un nuevo proyecto. Haz clic en **Canvas Designer** en el Sidebar para abrir la página de diseños, donde aparecerán tus diseños anteriores.
-
-**2.** Haz clic en el botón **+ New** en la esquina superior izquierda para crear un nuevo lienzo. También puedes pasar el cursor sobre el elemento **Canvas Designer** del Sidebar para mostrar el botón de acceso rápido.
-
-<div style={{textAlign:'center'}}><img src="https://files.seeedstudio.com/wiki/hmi/img/136.png" style={{width:800, height:'auto'}}/></div>
-
-**3.** En la ventana emergente, selecciona **New Design** para iniciar un proyecto nuevo, o usa la opción **Import Image** para importar una imagen existente.
-
-<div style={{textAlign:'center'}}><img src="https://files.seeedstudio.com/wiki/hmi/img/137.png" style={{width:800, height:'auto'}}/></div>
-
-**4.** Después de seleccionar **New Design**, asigna un nombre a tu proyecto, selecciona el dispositivo objetivo desde la lista y haz clic en **Confirm**. Aparecerá un lienzo en blanco y podrás comenzar a diseñar tu interfaz personalizada.
-
-<div style={{textAlign:'center'}}><img src="https://files.seeedstudio.com/wiki/hmi/img/138.png" style={{width:800, height:'auto'}}/></div>
+Crea un diseño nuevo como se describe en [Crear un diseño](#create-a-design), usando **reTerminal E1002** como dispositivo de destino. Aparecerá un lienzo en blanco y podrás empezar a diseñar.
 
 ### Paso 2: Editar el diseño
 
@@ -93,7 +114,145 @@ En el siguiente ejemplo usaré el reTerminal E1002 para crear un diseño sencill
 
 ---
 
+<a id="save-and-deploy"></a>
+
+## Guardar y desplegar
+
+Guardar y desplegar son acciones distintas:
+
+- **Guardar (Save)**: guarda un diseño en tu Workspace. No cambia lo que muestra el dispositivo.
+- **Desplegar (Deploy)**: envía contenido al dispositivo y lo aplica. En Canvas Designer, usa **Apply** en la esquina superior derecha para desplegar.
+- **Publicar (Publish)**: comparte un diseño con la comunidad. No lo despliega en tu dispositivo.
+- El contenido añadido desde la app también debe desplegarse antes de aparecer en el dispositivo.
+
+<a id="playlist-and-rotation"></a>
+
+## Lista de reproducción y rotación de contenido
+
+Un dispositivo muestra el contenido de su **lista de reproducción**, una lista ordenada de diseños e imágenes. El dispositivo rota por la lista según el **Refresh Interval** configurado en los ajustes del dispositivo.
+
+El contenido se gestiona de dos formas:
+
+- **Contenido estático**: el dispositivo mantiene el contenido actual y comprueba periódicamente si la lista ha cambiado. Consume menos energía.
+- **Contenido dinámico**: el dispositivo solicita datos actualizados a la nube y también puede recibir contenido enviado desde la plataforma.
+
+Si añades, eliminas o reordenas elementos de la lista, vuelve a desplegarla para que el dispositivo recoja los cambios.
+
+<a id="multi-device-content"></a>
+
+## Gestionar contenido en varios dispositivos
+
+La plataforma Web permite gestionar contenido por lotes. En **My Designs** o **My Photos**, arrastra un cuadro de selección alrededor de varios elementos o mantén **Ctrl** (o **Cmd** en Mac) y haz clic en cada uno; después, haz clic derecho en la selección y elige **Apply** para desplegar los elementos seleccionados en un dispositivo, o **Delete** para quitarlos de tu biblioteca.
+
+Este flujo se gestiona en la plataforma Web y no forma parte de la app SenseCraft Seeedash.
+
+---
+
 Ahora que ya has creado y aplicado tu propio diseño, las siguientes secciones te mostrarán cómo funciona cada una de las principales categorías de widgets. Las veremos en este orden: **Basic**, **Component**, **My Widgets** y **Data Widgets**. Empezaremos por **Basic Widgets**, ya que es la sección más fundamental.
+
+---
+
+<a id="basic"></a>
+## Basic Widgets
+
+La sección **Basic Widgets** cubre necesidades fundamentales de diseño, incluyendo texto, imágenes, fechas, formas simples e incluso códigos de barras o códigos QR.
+
+A continuación se muestra una tabla con los componentes de Basic organizados por categoría:
+
+| Component | What It Does |
+|---|---|
+| Text | Adds plain text content to the page. |
+| Image | Inserts an image into the page. |
+| Date/Time | Displays the current date or time. |
+| Day Counter | Shows the number of days before or after a target date. |
+| Rectangle | Adds a rectangular shape for layout or decoration. |
+| Circle | Adds a circular shape to the page. |
+| Ellipse | Adds an ellipse shape for visual decoration. |
+| Triangle | Adds a triangle shape to the page. |
+| Polygon | Adds a polygon shape with multiple sides. |
+| Line | Adds a straight line for separation or decoration. |
+| Draw | Lets you draw custom freeform graphics manually. |
+| QRCode | Generates a QR code from text or a link. |
+| Barcode | Generates a barcode for encoded data. |
+A continuación, sigue estos pasos para usar componentes de Basic y crear una página de reloj sencilla.
+
+**Paso 1.** Haz clic en el componente **Date/Time** dentro de la pestaña Basic; aparecerá automáticamente en el lienzo.
+
+**Paso 2.** Haz clic en el componente para ver sus propiedades en la barra lateral derecha, donde podrás ajustar el formato de fecha/hora, el tamaño de la fuente, el color y más.
+
+**Paso 3.** Modifica el formato en la barra de propiedades, por ejemplo a `YYYY-MM-DD HH:mm:ss`.
+
+**Paso 4.** Deselecciona el componente o haz clic en el lienzo para ver la fecha y hora actualizadas con el formato elegido.
+
+<div style={{textAlign:'center'}}><img src="https://files.seeedstudio.com/wiki/hmi/img/124.png" style={{width:800, height:'auto'}}/></div>
+
+**Paso 5.** Selecciona el componente **Text** e introduce el texto que deseas mostrar. En el panel de propiedades de la derecha puedes ajustar el tamaño de la fuente, el color del texto y otros parámetros.
+
+<div style={{textAlign:'center'}}><img src="https://files.seeedstudio.com/wiki/hmi/img/125.png" style={{width:800, height:'auto'}}/></div>
+
+**Paso 6.** Selecciona el componente **Rectangle** para usarlo como forma de fondo. Puedes ajustar su tamaño y color desde el panel de propiedades de la derecha.
+
+<div style={{textAlign:'center'}}><img src="https://files.seeedstudio.com/wiki/hmi/img/126.png" style={{width:800, height:'auto'}}/></div>
+
+**Paso 7.** Selecciona el componente **Image**. En el panel de propiedades de la derecha puedes introducir una URL de imagen o contenido en Base64. Si todavía no tienes una imagen para usar, también puedes explorar la **Icon Library** para encontrar un icono adecuado.
+
+<div style={{textAlign:'center'}}><img src="https://files.seeedstudio.com/wiki/hmi/img/127.png" style={{width:800, height:'auto'}}/></div>
+
+**Paso 8.** Ajusta la posición de cada componente para mejorar la composición general. También puedes usar los ajustes del lienzo en la parte inferior para seguir refinando el aspecto de la página.
+
+**Paso 9.** Haz clic en **Preview** para comprobar cómo se verá la página en el lienzo. Cuando estés satisfecho con el resultado, haz clic en **Apply** para enviarla a tu dispositivo.
+
+<div style={{textAlign:'center'}}><img src="https://files.seeedstudio.com/wiki/hmi/img/128.png" style={{width:800, height:'auto'}}/></div>
+
+---
+
+<a id="component"></a>
+## Component Widgets
+
+La sección **Component Widgets** incluye widgets más complejos como gráficos, paneles, calendarios y relojes; puede considerarse una versión avanzada de la pestaña Basic.
+
+A continuación se muestra una tabla con los widgets de Component organizados por categoría:
+
+| Component | What It Does |
+|---|---|
+| Calendar | Displays a calendar view for a selected date. |
+| Clock | Displays an analog clock on the page. |
+| List | Shows multiple items in a list layout. |
+| Table | Displays structured data in rows and columns. |
+| Line Chart | Displays trends over time or across connected data points. |
+| Bar Chart | Visualizes values with bars for easy comparison. |
+| Pie Chart | Shows proportions as slices of a circle. |
+| Scatter Chart | Shows the distribution of data points across two axes. |
+| K-Line Chart | Displays open, high, low, and close values over time. |
+| Gauge Chart | Displays a value within a gauge-style range. |
+A continuación, retomemos el ejemplo de la sección Basic y usemos widgets de Component para seguir mejorando la página de reloj.
+
+**Paso 1.** Haz clic en el componente **Calendar** dentro de la pestaña Component para añadirlo al lienzo.
+
+**Paso 2.** Haz clic en el componente para configurar sus propiedades, como la fecha mostrada y el esquema de colores.
+
+**Paso 3.** Haz clic en el lienzo para ver el calendario actualizado con la configuración seleccionada.
+
+<div style={{textAlign:'center'}}><img src="https://files.seeedstudio.com/wiki/hmi/img/129.png" style={{width:800, height:'auto'}}/></div>
+
+**Paso 4.** Añade un componente **Clock** al lienzo. Después, usa el panel de propiedades de la derecha para ajustar opciones como el estilo, el tamaño y el color.
+
+<div style={{textAlign:'center'}}><img src="https://files.seeedstudio.com/wiki/hmi/img/130.png" style={{width:800, height:'auto'}}/></div>
+
+**Paso 5.** Reubica los componentes para conseguir una disposición más limpia. También puedes usar los ajustes del lienzo en la parte inferior para seguir refinando el aspecto general.
+
+**Paso 6.** Haz clic en **Preview** para comprobar cómo se verá la página. Cuando estés satisfecho con el resultado, haz clic en **Apply** para enviarla a tu dispositivo.
+
+<div style={{textAlign:'center'}}><img src="https://files.seeedstudio.com/wiki/hmi/img/131.png" style={{width:800, height:'auto'}}/></div>
+
+---
+
+<a id="my-widgets"></a>
+## My Widgets
+
+La sección **My Widgets** está pensada para tus componentes personalizados. Si utilizas una fuente de datos con frecuencia, puedes hacer clic en el botón **Add to My Widgets** en la esquina inferior derecha. Esto guarda el componente en tu biblioteca personal de widgets, lo que te permitirá arrastrarlo y soltarlo directamente la próxima vez sin volver a configurar la API.
+
+<div style={{textAlign:'center'}}><img src="https://files.seeedstudio.com/wiki/hmi/img/hmi_worksp_advance_2.png" style={{width:800, height:'auto'}}/></div>
 
 ---
 
@@ -314,6 +473,18 @@ Si eso ocurre, prueba primero con **Week** o **Weekdays**, ya que estas opciones
 
 --- 
 
+#### Community Templates
+Tras ajustar ligeramente el diseño y el estilo, el resultado puede parecerse a esta plantilla de la comunidad:
+
+<div style="text-align:center">
+  <a href="https://sensecraft.seeed.cc/hmi/template/89" target="_blank" rel="noopener noreferrer"><img width="300" src="https://files.seeedstudio.com/wiki/hmi/img/153.png" alt="Google Calendar community template" /></a>
+</div>
+<div class="community-template-actions" style="text-align:center">
+  <a class="community-template-button" href="https://sensecraft.seeed.cc/hmi/template/89" target="_blank" rel="noopener noreferrer">
+    <strong><span><font color="#FFFFFF" size="4">View Template</font></span></strong>
+  </a>
+</div>
+
 ### RSS Widget
 El RSS Widget te permite mostrar actualizaciones desde feeds RSS, como sitios de noticias, blogs o páginas de anuncios.
 Úsalo cuando quieras que tu pantalla se actualice automáticamente con los últimos titulares, sin actualizar contenido de forma manual.
@@ -467,122 +638,3 @@ Además de extraer datos externos, también ofrecemos el componente **Push to Se
 <div style={{textAlign:'center'}}><img src="https://files.seeedstudio.com/wiki/hmi/img/w9.jpg" style={{width:800, height:'auto'}}/></div>
 
 Esto resulta especialmente útil para monitorizar en tiempo real datos de sensores como temperatura, humedad o niveles de luz.
-
----
-
-<a id="basic"></a>
-## Basic Widgets
-
-La sección **Basic Widgets** cubre necesidades fundamentales de diseño, incluyendo texto, imágenes, fechas, formas simples e incluso códigos de barras o códigos QR.
-
-A continuación se muestra una tabla con los componentes de Basic organizados por categoría:
-
-| Component | What It Does |
-|---|---|
-| Text | Adds plain text content to the page. |
-| Image | Inserts an image into the page. |
-| Date/Time | Displays the current date or time. |
-| Day Counter | Shows the number of days before or after a target date. |
-| Rectangle | Adds a rectangular shape for layout or decoration. |
-| Circle | Adds a circular shape to the page. |
-| Ellipse | Adds an ellipse shape for visual decoration. |
-| Triangle | Adds a triangle shape to the page. |
-| Polygon | Adds a polygon shape with multiple sides. |
-| Line | Adds a straight line for separation or decoration. |
-| Draw | Lets you draw custom freeform graphics manually. |
-| QRCode | Generates a QR code from text or a link. |
-| Barcode | Generates a barcode for encoded data. |
-A continuación, sigue estos pasos para usar componentes de Basic y crear una página de reloj sencilla.
-
-**Paso 1.** Haz clic en el componente **Date/Time** dentro de la pestaña Basic; aparecerá automáticamente en el lienzo.
-
-**Paso 2.** Haz clic en el componente para ver sus propiedades en la barra lateral derecha, donde podrás ajustar el formato de fecha/hora, el tamaño de la fuente, el color y más.
-
-**Paso 3.** Modifica el formato en la barra de propiedades, por ejemplo a `YYYY-MM-DD HH:mm:ss`.
-
-**Paso 4.** Deselecciona el componente o haz clic en el lienzo para ver la fecha y hora actualizadas con el formato elegido.
-
-<div style={{textAlign:'center'}}><img src="https://files.seeedstudio.com/wiki/hmi/img/124.png" style={{width:800, height:'auto'}}/></div>
-
-**Paso 5.** Selecciona el componente **Text** e introduce el texto que deseas mostrar. En el panel de propiedades de la derecha puedes ajustar el tamaño de la fuente, el color del texto y otros parámetros.
-
-<div style={{textAlign:'center'}}><img src="https://files.seeedstudio.com/wiki/hmi/img/125.png" style={{width:800, height:'auto'}}/></div>
-
-**Paso 6.** Selecciona el componente **Rectangle** para usarlo como forma de fondo. Puedes ajustar su tamaño y color desde el panel de propiedades de la derecha.
-
-<div style={{textAlign:'center'}}><img src="https://files.seeedstudio.com/wiki/hmi/img/126.png" style={{width:800, height:'auto'}}/></div>
-
-**Paso 7.** Selecciona el componente **Image**. En el panel de propiedades de la derecha puedes introducir una URL de imagen o contenido en Base64. Si todavía no tienes una imagen para usar, también puedes explorar la **Icon Library** para encontrar un icono adecuado.
-
-<div style={{textAlign:'center'}}><img src="https://files.seeedstudio.com/wiki/hmi/img/127.png" style={{width:800, height:'auto'}}/></div>
-
-**Paso 8.** Ajusta la posición de cada componente para mejorar la composición general. También puedes usar los ajustes del lienzo en la parte inferior para seguir refinando el aspecto de la página.
-
-**Paso 9.** Haz clic en **Preview** para comprobar cómo se verá la página en el lienzo. Cuando estés satisfecho con el resultado, haz clic en **Apply** para enviarla a tu dispositivo.
-
-<div style={{textAlign:'center'}}><img src="https://files.seeedstudio.com/wiki/hmi/img/128.png" style={{width:800, height:'auto'}}/></div>
-
----
-
-<a id="component"></a>
-## Component Widgets
-
-La sección **Component Widgets** incluye widgets más complejos como gráficos, paneles, calendarios y relojes; puede considerarse una versión avanzada de la pestaña Basic.
-
-A continuación se muestra una tabla con los widgets de Component organizados por categoría:
-
-| Component | What It Does |
-|---|---|
-| Calendar | Displays a calendar view for a selected date. |
-| Clock | Displays an analog clock on the page. |
-| List | Shows multiple items in a list layout. |
-| Table | Displays structured data in rows and columns. |
-| Line Chart | Displays trends over time or across connected data points. |
-| Bar Chart | Visualizes values with bars for easy comparison. |
-| Pie Chart | Shows proportions as slices of a circle. |
-| Scatter Chart | Shows the distribution of data points across two axes. |
-| K-Line Chart | Displays open, high, low, and close values over time. |
-| Gauge Chart | Displays a value within a gauge-style range. |
-A continuación, retomemos el ejemplo de la sección Basic y usemos widgets de Component para seguir mejorando la página de reloj.
-
-**Paso 1.** Haz clic en el componente **Calendar** dentro de la pestaña Component para añadirlo al lienzo.
-
-**Paso 2.** Haz clic en el componente para configurar sus propiedades, como la fecha mostrada y el esquema de colores.
-
-**Paso 3.** Haz clic en el lienzo para ver el calendario actualizado con la configuración seleccionada.
-
-<div style={{textAlign:'center'}}><img src="https://files.seeedstudio.com/wiki/hmi/img/129.png" style={{width:800, height:'auto'}}/></div>
-
-**Paso 4.** Añade un componente **Clock** al lienzo. Después, usa el panel de propiedades de la derecha para ajustar opciones como el estilo, el tamaño y el color.
-
-<div style={{textAlign:'center'}}><img src="https://files.seeedstudio.com/wiki/hmi/img/130.png" style={{width:800, height:'auto'}}/></div>
-
-**Paso 5.** Reubica los componentes para conseguir una disposición más limpia. También puedes usar los ajustes del lienzo en la parte inferior para seguir refinando el aspecto general.
-
-**Paso 6.** Haz clic en **Preview** para comprobar cómo se verá la página. Cuando estés satisfecho con el resultado, haz clic en **Apply** para enviarla a tu dispositivo.
-
-<div style={{textAlign:'center'}}><img src="https://files.seeedstudio.com/wiki/hmi/img/131.png" style={{width:800, height:'auto'}}/></div>
-
----
-
-<a id="my-widgets"></a>
-## My Widgets
-
-La sección **My Widgets** está pensada para tus componentes personalizados. Si utilizas una fuente de datos con frecuencia, puedes hacer clic en el botón **Add to My Widgets** en la esquina inferior derecha. Esto guarda el componente en tu biblioteca personal de widgets, lo que te permitirá arrastrarlo y soltarlo directamente la próxima vez sin volver a configurar la API.
-
-<div style={{textAlign:'center'}}><img src="https://files.seeedstudio.com/wiki/hmi/img/hmi_worksp_advance_2.png" style={{width:800, height:'auto'}}/></div>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-

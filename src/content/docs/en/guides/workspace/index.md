@@ -1,14 +1,45 @@
 ---
-description: Learn how to use the SenseCraft Seeedash (used to be known as SenseCraft HMI) Canvas Designer, including basic drawing, advanced components, data integration, and custom widgets.
-title: Canvas Designer
+description: Learn how to use the SenseCraft Seeedash Workspace and Canvas Designer, including content organization, playlists, basic drawing, advanced components, data integration, and custom widgets.
+title: Workspace & Canvas Designer
 last_update:
-  date: 03/09/2026
+  date: 11/12/2026
   author: meilily
 ---
 
 <a id="overview"></a>
 
-This section shows you how to use the Canvas Designer to create designs. We will first walk through the interface layout, then build a simple design step by step, and finally introduce the function of each widget to help you get started more smoothly.
+This section covers the Workspace and the Canvas Designer. We will first explain how content is organized in the Workspace, then walk through the Canvas Designer interface, build a simple design step by step, and finally introduce each widget category to help you get started smoothly.
+
+<a id="workspace"></a>
+
+## Workspace
+
+The **Workspace** is where SenseCraft Seeedash organizes your content before it is deployed to a device. Open it from the sidebar to work with three tabs:
+
+- **My Designs** — all of your saved designs. Each card shows the design name, creation date, and canvas size.
+- **My Photos** — images you have uploaded.
+- **My Playlist** — the ordered content list that a device uses for rotation.
+
+### Create a Design
+
+In **My Designs**, click the **+** card to open the **New Design** dialog:
+
+1. Enter a name in **Give It a Name**.
+2. In **Designed for**, select the target device. The list shows each device's screen size, resolution, and color mode, such as `reTerminal E1002, 7.3", 800x480, Full-Color`.
+3. Click **Confirm** to create the design, or **Cancel** to close the dialog.
+
+### Quick Actions
+
+- In **My Designs**, click the **+** card to create a new design.
+- Open **My Photos** to upload and manage the images used in your designs and playlists.
+- Click a design thumbnail to open it in the Canvas Designer.
+- Right-click a single design to access **Duplicate**, **Apply**, **Copies on devices**, **Share**, **Publish**, **Download**, and **Delete**.
+- To select multiple items, drag a selection box around them or hold **Ctrl** (or **Cmd** on Mac) and click each item. Right-click the selection to **Duplicate**, **Apply**, or **Delete**. **Copies on devices**, **Share**, **Publish**, and **Download** are unavailable for multiple selections.
+- Use **My Playlist** to review and reorder the content that will be shown on a device.
+
+### Photos and Designs
+
+Designs are managed in **My Designs**, and uploaded images are managed in **My Photos**. From either tab, you can add content to a playlist or open a design in the Canvas Designer. To control what a device actually displays, manage the playlist and deploy the changes.
 
 <a id="workspace-layout"></a>
 
@@ -123,19 +154,7 @@ The following example uses the reTerminal E1002 to create a simple weather-and-c
 
 ### Step 1: Create a New Design
 
-**1.** Before getting started, create a new project. Click **Canvas Designer** in the Sidebar to open the page library, where your previous designs are listed.
-
-**2.** Click the **+ New** button in the top-left corner to create a new canvas. Alternatively, hover over the **Canvas Designer** item in the Sidebar to reveal the quick-add button.
-
-<div style={{textAlign:'center'}}><img src="https://files.seeedstudio.com/wiki/hmi/img/136.png" style={{width:800, height:'auto'}}/></div>
-
-**3.** In the pop-up window, select **New Design** to start a fresh project, or use the **Import Image** option below to bring in an existing graphic.
-
-<div style={{textAlign:'center'}}><img src="https://files.seeedstudio.com/wiki/hmi/img/137.png" style={{width:800, height:'auto'}}/></div>
-
-**4.** After selecting **New Design**, give your project a name, select the target device from the device list, and click **Confirm**. A blank canvas will appear, and you can begin designing your custom interface.
-
-<div style={{textAlign:'center'}}><img src="https://files.seeedstudio.com/wiki/hmi/img/138.png" style={{width:800, height:'auto'}}/></div>
+Create a new design as described in [Create a Design](#create-a-design), using **reTerminal E1002** as the target device. A blank canvas appears, and you can start designing.
 
 
 ### Step 2: Edit the Design
@@ -162,7 +181,7 @@ The following example uses the reTerminal E1002 to create a simple weather-and-c
 
 <div style={{textAlign:'center'}}><img src="https://files.seeedstudio.com/wiki/hmi/img/122.png" style={{width:800, height:'auto'}}/></div>
 
-**7.** Click **Apply** in the top-right corner to save the design to your project.
+**7.** Click **Apply** in the top-right corner to deploy the design to the selected device. The design is also saved to your Workspace.
 
 **8.** If you are happy with your design and want to share it with others, click **Publish** in the top-right corner to post the design to the community for other users to explore.
 
@@ -170,6 +189,39 @@ The following example uses the reTerminal E1002 to create a simple weather-and-c
 
 ---
 
+<a id="save-and-deploy"></a>
+
+## Save vs. Deploy
+
+Saving and deploying are different actions:
+
+- **Save** stores a design in your Workspace. It does not change what the device displays.
+- **Deploy** sends content to the device and makes it take effect. In the Canvas Designer, use **Apply** in the top-right corner to deploy.
+- **Publish** shares a design with the community. It does not deploy the design to your device.
+- Content added from the app must also be deployed before it appears on the device.
+
+<a id="playlist-and-rotation"></a>
+
+## Playlist and Content Rotation
+
+A device shows content from its **playlist**, an ordered list of designs and images. The device rotates through the playlist using the **Refresh Interval** configured in the device settings.
+
+Content is handled in two ways:
+
+- **Static content** — the device keeps the current content and periodically checks whether the playlist has changed. This uses less power.
+- **Dynamic content** — the device requests updated data from the cloud and can also receive content pushed from the platform.
+
+If you add, remove, or reorder items in the playlist, deploy the playlist again so the device picks up the change.
+
+<a id="multi-device-content"></a>
+
+## Manage Content Across Multiple Devices
+
+Batch content management is available on the Web platform. In **My Designs** or **My Photos**, drag a selection box around multiple items or hold **Ctrl** (or **Cmd** on Mac) and click each item, then right-click the selection and choose **Apply** to deploy the selected items to a device, or **Delete** to remove them from your library.
+
+This workflow is managed on the Web platform and is not part of the SenseCraft Seeedash app.
+
+---
 
 <a id="basic"></a>
 
