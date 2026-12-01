@@ -22,6 +22,8 @@ last_update:
 - **My Photos** — アップロードした画像。
 - **My Playlist** — デバイスがローテーション表示に使用する、順序付きのコンテンツリスト。
 
+<a id="create-a-design"></a>
+
 ### デザインを作成する
 
 **My Designs** で **+** カードをクリックすると、**New Design** ダイアログが開きます。
@@ -78,19 +80,7 @@ Canvas Designer のレイアウトを理解したところで、次はシンプ�
 
 ### ステップ 1：新しいデザインを作成
 
-**1.** はじめに、新しいプロジェクトを作成します。Sidebar の **Canvas Designer** をクリックしてデザイン一覧ページを開くと、これまでに作成したデザインが一覧表示されます。
-
-**2.** 左上の **+ New** ボタンをクリックして新しいキャンバスを作成します。あるいは Sidebar 内の **Canvas Designer** にマウスを重ねると、クイック追加ボタンが表示されます。
-
-<div style={{textAlign:'center'}}><img src="https://files.seeedstudio.com/wiki/hmi/img/136.png" style={{width:800, height:'auto'}}/></div>
-
-**3.** ポップアップウィンドウで **New Design** を選択すると新規プロジェクトを開始できます。下部の **Import Image** を使えば、既存画像を取り込むこともできます。
-
-<div style={{textAlign:'center'}}><img src="https://files.seeedstudio.com/wiki/hmi/img/137.png" style={{width:800, height:'auto'}}/></div>
-
-**4.** **New Design** を選択したら、プロジェクト名を入力し、デバイス一覧から対象デバイスを選び、**Confirm** をクリックします。空白のキャンバスが表示され、カスタムインターフェースの設計を開始できます。
-
-<div style={{textAlign:'center'}}><img src="https://files.seeedstudio.com/wiki/hmi/img/138.png" style={{width:800, height:'auto'}}/></div>
+上の [デザインを作成する](#create-a-design) の手順に従って新しいデザインを作成し、対象デバイスとして **reTerminal E1002** を選択します。空白のキャンバスが表示されたら、デザインを開始できます。
 
 ### ステップ 2：デザインを編集
 

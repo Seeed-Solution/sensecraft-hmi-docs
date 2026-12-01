@@ -22,6 +22,8 @@ El **Workspace** es donde SenseCraft Seeedash organiza el contenido antes de des
 - **My Photos** — las imágenes que has subido.
 - **My Playlist** — la lista ordenada de contenido que el dispositivo usa para rotar.
 
+<a id="create-a-design"></a>
+
 ### Crear un diseño
 
 En **My Designs**, haz clic en la tarjeta **+** para abrir el diálogo **New Design**:
@@ -78,19 +80,7 @@ En el siguiente ejemplo usaré el reTerminal E1002 para crear un diseño sencill
 
 ### Paso 1: Crear un nuevo diseño
 
-**1.** Antes de comenzar, crea un nuevo proyecto. Haz clic en **Canvas Designer** en el Sidebar para abrir la página de diseños, donde aparecerán tus diseños anteriores.
-
-**2.** Haz clic en el botón **+ New** en la esquina superior izquierda para crear un nuevo lienzo. También puedes pasar el cursor sobre el elemento **Canvas Designer** del Sidebar para mostrar el botón de acceso rápido.
-
-<div style={{textAlign:'center'}}><img src="https://files.seeedstudio.com/wiki/hmi/img/136.png" style={{width:800, height:'auto'}}/></div>
-
-**3.** En la ventana emergente, selecciona **New Design** para iniciar un proyecto nuevo, o usa la opción **Import Image** para importar una imagen existente.
-
-<div style={{textAlign:'center'}}><img src="https://files.seeedstudio.com/wiki/hmi/img/137.png" style={{width:800, height:'auto'}}/></div>
-
-**4.** Después de seleccionar **New Design**, asigna un nombre a tu proyecto, selecciona el dispositivo objetivo desde la lista y haz clic en **Confirm**. Aparecerá un lienzo en blanco y podrás comenzar a diseñar tu interfaz personalizada.
-
-<div style={{textAlign:'center'}}><img src="https://files.seeedstudio.com/wiki/hmi/img/138.png" style={{width:800, height:'auto'}}/></div>
+Crea un diseño nuevo como se describe en [Crear un diseño](#create-a-design), usando **reTerminal E1002** como dispositivo de destino. Aparecerá un lienzo en blanco y podrás empezar a diseñar.
 
 ### Paso 2: Editar el diseño
 

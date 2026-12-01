@@ -22,6 +22,8 @@ last_update:
 - **My Photos**：您上传的图片。
 - **My Playlist**：设备用于轮播的有序内容列表。
 
+<a id="create-a-design"></a>
+
 ### 创建设计
 
 在 **My Designs** 中点击 **+** 卡片打开 **New Design** 对话框：
@@ -78,19 +80,7 @@ last_update:
 
 ### 步骤 1：创建新设计
 
-**1.** 开始之前，先创建一个新项目。点击左侧边栏中的 **Canvas Designer** 打开设计列表页面，您此前创建的设计会显示在这里。
-
-**2.** 点击左上角的 **+ New** 按钮创建新画布。您也可以将鼠标悬停在左侧边栏中的 **Canvas Designer** 项上，以显示快速添加按钮。
-
-<div style={{textAlign:'center'}}><img src="https://files.seeedstudio.com/wiki/hmi/img/136.png" style={{width:800, height:'auto'}}/></div>
-
-**3.** 在弹出的窗口中，选择 **New Design** 开始一个全新项目，或者使用下方的 **Import Image** 导入已有图片。
-
-<div style={{textAlign:'center'}}><img src="https://files.seeedstudio.com/wiki/hmi/img/137.png" style={{width:800, height:'auto'}}/></div>
-
-**4.** 选择 **New Design** 后，输入项目名称，从设备列表中选择目标设备，并点击 **Confirm**。随后会出现一个空白画布，您就可以开始设计自定义界面了。
-
-<div style={{textAlign:'center'}}><img src="https://files.seeedstudio.com/wiki/hmi/img/138.png" style={{width:800, height:'auto'}}/></div>
+按照上方 [创建设计](#create-a-design) 的说明创建新设计，目标设备选择 **reTerminal E1002**。随后会出现一个空白画布，您就可以开始设计了。
 
 ### 步骤 2：编辑设计
 
