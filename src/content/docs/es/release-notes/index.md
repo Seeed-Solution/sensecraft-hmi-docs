@@ -2,12 +2,139 @@
 title: Notas de versión
 description: Historial de iteraciones y versiones de la plataforma SenseCraft Seeedash
 last_update:
-  date: 11/05/2026
-  author: dimo
+  date: 18/11/2026
+  author: meilily
 ---
 
 <a id="latest-update"></a>
 
+---
+## Notas de la versión SenseCraft Seeedash Web v1.7.0
+Fecha de lanzamiento: 2026.11.18
+
+Esta versión trae una actualización completa de la experiencia de reutilización de plantillas, mejoras sociales para la comunidad de plantillas, atajos en Workspace y una integración de IA más natural, lo que hace que la creación de dashboards sea más rápida y agradable que nunca.
+
+### 🚀 Novedades
+#### 01 Configuración de plantillas con un clic — reutiliza con facilidad
+Para que sea más sencillo sustituir los datos de las plantillas por tus propias APIs y fuentes de datos, hemos mejorado la experiencia para todas las plantillas de widgets de datos.
+- **Widgets incluidos**: Date/Time, Calendar, Day Counter, Clock, Weather, Device Sensors, Google Calendar, Todoist, Stock, CoinMarketCap, HTML y todos los widgets de la sección Data.
+- **Cómo funciona**: después de hacer clic en "Add to my page", un aviso de Quick Setup te guía para configurar todos los widgets de datos en un solo lugar, sin tener que ir y venir por el Inspector panel del Designer.
+- Por ejemplo: una plantilla publicada que muestra el clima de Singapur, la fecha y estadísticas de criptomonedas ahora puede personalizarse en la página de configuración; cambia la ciudad, la zona horaria y conecta tu propia API de datos de criptomonedas, todo de una vez.
+
+#### 02 Renovación de la comunidad de plantillas
+- **Comentarios en la página de detalles de la plantilla**: una nueva sección de comentarios debajo de la descripción de la plantilla te permite ver comentarios anteriores y compartir lo que opinas sobre las plantillas que te gustan.
+- **Uso compartido social mejorado**: las páginas de detalles de plantillas ahora destacan funciones sociales como los likes y las acciones de compartir. Comparte tus plantillas favoritas en Facebook, Reddit, Twitter, Pinterest, Threads o BlueSky, o copia el enlace con un solo clic.
+- **Mejoras en las tarjetas de plantillas de la página principal**: las portadas predeterminadas de las plantillas ahora usan una presentación tipo mockup para una vista previa más intuitiva; las portadas subidas por el usuario se mantienen tal cual.
+La información de las tarjetas se ha simplificado: ahora muestra solo el nombre de la plantilla, el creador, los likes y las descargas para una navegación más limpia.
+
+#### 03 Actualización del centro de usuario
+La página de perfil incorpora varias funciones sociales nuevas:
+- **@User ID**: visualización del User ID en los perfiles personales, lo que facilita mencionar a otras personas.
+- **Listas de seguidos y seguidores**: consulta a quién sigues y quién te sigue, con tarjetas de datos y muestras de plantillas.
+- **Botón de mensaje directo**: envía mensajes a los creadores directamente desde su página de perfil.
+- **Message Center**: un nuevo centro de notificaciones encima de tu avatar que reúne los comentarios y mensajes directos recibidos en un solo lugar.
+
+#### 04 Atajos en Workspace
+En las páginas My Designs / My Photos / My Playlists, hemos introducido operaciones por lotes más rápidas:
+- Haz clic y arrastra para seleccionar uno o varios elementos
+- Haz clic derecho para abrir un menú de acciones rápidas: Duplicate / Apply to Device / Share / Publish / Download JSON / Delete
+- Gestionar tu trabajo ahora es mucho más eficiente.
+
+#### 05 Integración de IA más inteligente y natural
+- **Mejora de la generación de imágenes**: ahora, adaptados a las pantallas e-ink, ofrecemos 10 estilos de imagen predefinidos (E-ink, Flat, Pixel, Ink Wash, Line Art, Woodcut, Sketch y más) para ayudarte a generar imágenes que se ajusten perfectamente a tus necesidades.
+- **Mejoras en la generación de diseños**: tres nuevos prompts de inicio rápido facilitan probar la generación de diseños, con una precisión mejorada.
+- **IA integrada directamente en el Designer**: AI Canvas Layout en la barra de herramientas superior: funciones gratuitas de ajuste fino con IA, como alinear varios widgets, unificar tamaños de fuente con un solo clic y más.
+Generación de imágenes con IA en el Image Widget: además de la carga local, la importación por URL y los iconos predefinidos, ahora puedes generar imágenes directamente con LLM e incrustarlas en tu diseño.
+
+### 📝 Otras mejoras
+- Mejoras generales de rendimiento y estabilidad
+- Diversas correcciones de errores mencionadas en la [SenseCraft Seeedash Open Roadmap](https://docs.google.com/document/d/18xcOUtQjN6NweaFFQ7ZZEqQ3Hoaqs0XX7PX74HbDv4s/edit?usp=sharing).
+
+💚 Eso es todo en la V1.7.0, ¡ve a probarla! Como siempre, nos encantará conocer tus comentarios en nuestro [canal de Discord](https://discord.com/invite/Jj2CBXCjtf), o puedes informar de errores aquí mediante nuestra [SenseCraft Seeedash Open Roadmap](https://docs.google.com/document/d/18xcOUtQjN6NweaFFQ7ZZEqQ3Hoaqs0XX7PX74HbDv4s/edit?usp=sharing).
+
+---
+## Notas de la versión SenseCraft Seeedash v1.6.0
+Fecha de lanzamiento: 2026.09.23
+
+Nos complace anunciar una nueva versión de la plataforma web SenseCraft Seeedash. Esta actualización incorpora potentes nuevas funciones de widgets, mayor personalización, soporte multilingüe y correcciones de errores importantes para mejorar tu experiencia de diseño de dashboards.
+
+### 🚀 Nuevas funciones
+#### Google Calendar Widget
+- **Compatibilidad con varios calendarios**: ahora admite varios calendarios bajo la misma cuenta de Google, incluidos los calendarios compartidos.
+- **Vista mensual**: se añadió un nuevo modo de vista mensual para mostrar todos los eventos de un mes, optimizado para pantallas grandes.
+- **Vista de agenda/lista**: se añadió un modo de visualización de agenda que lista los eventos en orden cronológico (formato de lista) en lugar del tradicional formato de cuadrícula/tabla.
+
+#### Stock / Crypto Price Widget
+- **Vistas previas predefinidas**: se añadieron vistas previas predefinidas que permiten a los usuarios aplicar y llamar rápidamente al widget en la Group View.
+
+#### Third-Party External Data Sources Widget
+- **Importación de grupos de datos**: ahora admite importar los grupos de datos devueltos directamente en el Designer como un Group.
+
+#### Weather Widget
+- **Iconos en blanco puro**: se añadió una función Reverse para los iconos del clima en el Inspector Panel derecho, diseñada para cubrir diseños con fondos oscuros.
+
+#### Gauge Widget
+- **Integración de sensores integrados**: el componente Gauge ahora admite mostrar la temperatura, la humedad y el nivel de batería integrados.
+
+#### Soporte de interfaz multilingüe
+- **Más opciones de idioma**: además del chino y el inglés, hemos añadido compatibilidad con japonés, alemán, francés, neerlandés, español y polaco en el User Center, dentro de Account & Security.
+- **Localización de widgets**: los widgets (incluidos 30-day Calendar, Weather y Weekday) ahora admiten seguir la configuración de idioma de la interfaz de usuario, mostrando el contenido en el idioma seleccionado por el usuario.
+
+#### Mejoras del Designer
+- **Position & Size**: han vuelto las opciones de ajuste de tamaño y coordenadas. Ahora puedes encontrar estas opciones de control detallado en Position & Size, dentro del Inspector Panel derecho, visibles cuando las necesites.
+- **Gestos de touchpad para desplazar el lienzo**: se añadió compatibilidad con gestos de touchpad para desplazar todo el lienzo, lo que facilita la navegación cuando el lienzo está ampliado.
+- **Rotación del lienzo**: se añadió una función de rotación del lienzo que te permite ajustar el contenido mostrado para las placas de desarrollo con un solo clic.
+
+#### Mejora en la gestión de páginas y fotos del dispositivo
+- **Las páginas y fotos desplegadas ahora se muestran como tarjetas claras** dentro de la vista de detalles del dispositivo. Haz clic en cualquier tarjeta para editarla y ajustarla directamente.
+
+#### Otras mejoras
+- **La barra de menú principal** se ha actualizado para mostrar solo iconos; las etiquetas de texto aparecen al pasar el cursor para un mejor soporte multilingüe.
+- Dentro de Workspace, la selección múltiple está habilitada para My Designs y My Photos. **El despliegue por lotes de los elementos seleccionados a varios dispositivos** agiliza la gestión de contenido para los usuarios con múltiples dispositivos. My Playlist también admite enviar la misma playlist a varios dispositivos con la misma resolución.
+
+### 🐛 Correcciones de errores
+- **Optimización del HTML Widget**:
+  - Se aumentó el tiempo de espera de carga a 3 segundos para capturar una captura de pantalla para la vista previa.
+  - Se añadió una nota en la descripción del componente "HTML live iframe" sobre la duración del tiempo de espera.
+  - Ahora se mostrará un aviso de error cuando se agote el tiempo de espera, en lugar de mostrar un marco en blanco.
+- **Corrección del Duplicate de la barra de herramientas superior**: se corrigió un problema por el que las imágenes no podían ajustar sus capas y las formas no podían ajustar sus coordenadas de posición tras usar la función "Duplicate" de la barra de herramientas superior.
+- **Símbolo de moneda de las External API**: se corrigió un problema por el que el símbolo de moneda de los datos importados de las External API siempre se mostraba como "$", independientemente del ajuste currencyUnit.
+- **Redimensionado de imágenes de las External API**: se corrigió un problema por el que las imágenes devueltas por el componente External API volvían automáticamente a un tamaño incorrecto al reabrir el diseño o la vista del lienzo.
+- **Ajuste automático de tamaño de los cuadros de texto**: se corrigió un problema por el que los cuadros de texto de tipo datos (como la hora) sufrían truncamiento de números tras cambiar los valores de los datos, lo que garantiza que el cuadro de texto se adapte correctamente a la longitud.
+
+---
+## Notas de la versión SenseCraft Seeedash v1.5.0
+Fecha de lanzamiento: 2026.07.15
+
+> Para apoyar mejor el próximo lanzamiento de [reTerminal Sticky (nuestra nota adhesiva AI con ePaper monocromo de 3.97")](https://www.seeedstudio.com/sticky/) a finales de julio, hemos hecho varias actualizaciones importantes en toda la plataforma.
+
+### Cambios clave
+- **La plataforma ahora se llama SenseCraft Seeedash**, con un nuevo icono. La app móvil y la plataforma web ahora están totalmente conectadas, lo que permite a los usuarios de Sticky acceder a sus diseños guardados en la web y a las fotos subidas directamente desde la app móvil de Seeedash. También puedes subir imágenes y crear dashboards sencillos con la app móvil de Seeedash sobre la marcha.
+- **Home Page**: se añadieron búsqueda de plantillas, opciones de ordenación (Newest, Most Added, Most Viewed, Most Liked) y filtrado por dispositivo para encontrar rápidamente plantillas compatibles.
+
+### Actualizaciones de Workspace y Designer
+- Workspace ahora organiza el contenido en tres categorías: My Designs, My Photos y My Playlists, lo que facilita crear presentaciones de diapositivas tipo álbum.
+- El despliegue con un clic en el Designer web ahora filtra los dispositivos compatibles según la resolución del diseño.
+- Al publicar una plantilla, la vista previa del diseño se usa automáticamente como imagen de portada, pero puedes reemplazarla por tu propia foto.
+
+### Barra lateral y navegación
+- La configuración de idioma se movió a Account & Security, dentro del avatar del perfil de usuario, y toma por defecto el idioma de tu navegador.
+- Todos los enlaces de documentación ahora se agrupan bajo una única entrada Docs en la barra lateral.
+- Se añadió una entrada Products, que enlaza a la lista completa de todos los productos compatibles: https://sensecraft.seeed.cc/hmi/products
+
+### Nuevo soporte de producto
+- Sticky ahora aparece en la pestaña de dispositivos, con playlists separadas para diseños y fotos en la vista de detalles del dispositivo.
+- Sticky también se añadió a la página Products con enlaces, y se muestra en la página Device cuando no hay ningún dispositivo añadido, con un enlace directo.
+
+### Qué queda pendiente
+Esta versión tardó más de lo esperado. Algunas mejoras de Google Calendar solicitadas anteriormente siguen pendientes, ya que el equipo dio prioridad al soporte de Sticky y a la app móvil de Seeedash. Hemos estado siguiendo tus comentarios y seguiremos atendiendo esas solicitudes.
+
+De ahora en adelante, no dudes en compartir solicitudes de funciones o informes de errores a través de nuestra [SenseCraft Seeedash Open Roadmap](https://docs.google.com/document/d/18xcOUtQjN6NweaFFQ7ZZEqQ3Hoaqs0XX7PX74HbDv4s/edit?usp=sharing) o de nuestro [canal de Discord](https://discord.com/invite/Jj2CBXCjtf).
+
+¡Gracias por tu paciencia y apoyo, y esperamos con ganas la próxima versión!
+Equipo de SenseCraft Seeedash
+
+---
 ## Notas de la versión SenseCraft Seeedash v1.4.0
 Fecha de lanzamiento: 2026.04.10
 

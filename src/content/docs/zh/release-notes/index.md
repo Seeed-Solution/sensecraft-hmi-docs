@@ -2,12 +2,139 @@
 title: 发布说明
 description: SenseCraft Seeedash 平台迭代记录与版本历史
 last_update:
-  date: 11/05/2026
-  author: dimo
+  date: 18/11/2026
+  author: meilily
 ---
 
 <a id="latest-update"></a>
 
+---
+## SenseCraft Seeedash Web v1.7.0 发布说明
+发布时间：2026.11.18
+
+本次发布全面升级了模板复用体验，增强了模板社区的社交功能，新增工作区快捷操作，并让 AI 集成更加自然——让仪表板创建更快、更轻松。
+
+### 🚀新增功能
+#### 01 一键模板配置——轻松复用
+为了让您更轻松地将模板数据替换为自己的 API 和数据源，我们升级了所有数据组件模板的体验。
+- **包含的组件**：日期/时间、日历、天数计数器、时钟、天气、设备传感器、Google Calendar、Todoist、股票、CoinMarketCap、HTML，以及 Data 区域中的所有组件。
+- **使用方式**：点击 "Add to my page" 后，快速配置向导会引导您在一个地方完成所有数据组件的配置，无需在 Designer 的 Inspector 面板中来回切换。
+- 例如：一个展示新加坡天气、日期和加密货币数据的已发布模板，现在可以在配置页面中切换城市、时区，并接入自己的加密货币数据 API，一次完成。
+
+#### 02 模板社区全面升级
+- **模板详情页评论**：模板描述下方新增评论区，可查看历史评论并分享您的想法。
+- **增强社交分享**：模板详情页突出展示点赞和分享等社交功能。可一键分享到 Facebook、Reddit、Twitter、Pinterest、Threads、BlueSky，或复制链接。
+- **首页模板卡片优化**：默认模板封面改用样机展示，预览更直观；用户上传的封面保持不变。
+卡片信息精简为只显示模板名称、创建者、点赞数和下载量，浏览更清爽。
+
+#### 03 用户中心升级
+个人主页新增多项社交功能：
+- **@User ID**：在个人主页显示用户 ID，方便提及其他用户。
+- **关注 / 粉丝列表**：查看您关注的人和关注您的人，并展示数据卡片和模板。
+- **私信按钮**：可直接从个人主页给创建者发消息。
+- **消息中心**：头像上方新增通知中心，集中显示收到的评论和私信。
+
+#### 04 工作区快捷操作
+在 My Designs / My Photos / My Playlists 页面新增更快的批量操作：
+- 点击并拖动可选择单个或多个项目
+- 右键打开快捷菜单：Duplicate / Apply to Device / Share / Publish / Download JSON / Delete
+- 让作品管理更高效。
+
+#### 05 更智能、更自然的 AI 集成
+- **图像生成升级**：针对墨水屏提供 10 种预设图像风格（E-ink、Flat、Pixel、Ink Wash、Line Art、Woodcut、Sketch 等），帮助生成更符合需求的图像。
+- **布局生成改进**：新增三个快速开始提示，布局生成更易上手，准确率也有所提升。
+- **AI 直接集成到 Designer**：顶部工具栏的 AI Canvas Layout 支持自由 AI 微调——对齐多个组件、一键统一字体大小等。
+Image Widget 中的 AI Image Generation：除本地上传、URL 导入和预设图标外，现在可以直接用 LLM 生成图像并嵌入设计。
+
+### 📝 其他改进
+- 整体性能和稳定性提升
+- 修复了 [SenseCraft Seeedash Open Roadmap](https://docs.google.com/document/d/18xcOUtQjN6NweaFFQ7ZZEqQ3Hoaqs0XX7PX74HbDv4s/edit?usp=sharing) 中提到的多个问题。
+
+💚 以上就是 V1.7.0 的全部内容——快去体验吧！一如既往，欢迎在 [Discord 频道](https://discord.com/invite/Jj2CBXCjtf) 反馈，或通过 [SenseCraft Seeedash Open Roadmap](https://docs.google.com/document/d/18xcOUtQjN6NweaFFQ7ZZEqQ3Hoaqs0XX7PX74HbDv4s/edit?usp=sharing) 报告问题。
+
+---
+## SenseCraft Seeedash v1.6.0 发布说明
+发布时间：2026.09.23
+
+我们很高兴发布 SenseCraft Seeedash Web 平台的新版本。本次更新带来了强大的组件新功能、更强的自定义能力、多语言支持以及关键问题修复，进一步提升仪表板设计体验。
+
+### 🚀新增功能
+#### Google Calendar Widget
+- **多日历支持**：现在支持同一 Google 账户下的多个日历，包括共享日历。
+- **月视图**：新增月视图模式，可在一个月内展示所有事件，针对大屏优化。
+- **日程 / 列表视图**：新增按时间顺序展示事件的日程模式，替代传统的网格/表格形式。
+
+#### Stock / Crypto Price Widget
+- **预设预览**：新增预设预览，可在 Group View 中快速应用和调用组件。
+
+#### Third-Party External Data Sources Widget
+- **分组数据导入**：现在支持将返回的数据分组直接作为 Group 导入 Designer。
+
+#### Weather Widget
+- **纯白图标**：右侧 Inspector 面板新增天气图标反色功能，适合深色背景的设计。
+
+#### Gauge Widget
+- **板载传感器集成**：Gauge 组件现在支持显示板载温度、湿度和电量。
+
+#### 多语言界面支持
+- **扩展语言选项**：除中文和英文外，用户中心的 Account & Security 下新增日语、德语、法语、荷兰语、西班牙语和波兰语。
+- **组件本地化**：组件（包括 30 天日历、天气和星期）现在支持跟随界面语言设置，以用户选择的语言显示内容。
+
+#### Designer 增强
+- **位置与尺寸**：尺寸和坐标调整选项已回归。需要时可在右侧 Inspector 面板的 Position & Size 下找到这些精细控制选项。
+- **触控板手势平移画布**：新增触控板手势支持，可平移整个画布，放大画布后导航更方便。
+- **画布旋转**：新增画布旋转功能，可一键调整开发板的显示方向。
+
+#### 设备页面 / 照片管理改进
+- **已下发的页面和照片现在以清晰的卡片形式**显示在设备详情视图中。点击任意卡片即可直接编辑和调整。
+
+#### 其他改进
+- **主菜单栏**更新为仅显示图标，悬停时显示文字标签，更好地支持多语言。
+- 在工作区中，My Designs 和 My Photos 支持多选。**可将所选项目批量下发到多台设备**，方便多设备用户管理内容。My Playlist 也支持将同一播放列表推送到多台分辨率相同的设备。
+
+### 🐛 问题修复
+- **HTML Widget 优化**：
+  - 将截图预览的加载超时增加到 3 秒。
+  - 在 "HTML live iframe" 组件说明中补充了超时时长的说明。
+  - 超时后现在会显示错误提示，而不是空白画面。
+- **顶部工具栏 Duplicate 修复**：修复了使用顶部工具栏的 "Duplicate" 后，图片无法调整图层、形状无法调整位置坐标的问题。
+- **External API 货币符号**：修复了无论 currencyUnit 如何设置，外部 API 导入数据的货币符号始终显示为 "$" 的问题。
+- **External API 图片尺寸**：修复了重新打开设计或画布视图时，External API 组件返回的图片会自动重置为错误尺寸的问题。
+- **文本框自动调整大小**：修复了数据类文本框（如时间）在数据变化后数字被截断的问题，确保文本框能正确适应内容长度。
+
+---
+## SenseCraft Seeedash v1.5.0 发布说明
+发布时间：2026.07.15
+
+>为了更好地支持 [reTerminal Sticky（我们的 3.97 英寸单色 ePaper AI 便签）](https://www.seeedstudio.com/sticky/) 在 7 月底的发布，我们对平台进行了多项重要更新。
+
+### 主要变化
+- **平台品牌更名为 SenseCraft Seeedash**，并启用新图标。移动应用和 Web 平台现已完全打通，Sticky 用户可以直接在 Seeedash 移动应用中访问网页保存的设计和上传的照片。您也可以在移动应用中上传图片并创建简单的仪表板。
+- **首页**：新增模板搜索、排序选项（最新、添加最多、浏览最多、点赞最多）和基于设备的筛选，方便快速找到兼容模板。
+
+### 工作区与 Designer 更新
+- 工作区现在将内容分为三个类别：My Designs、My Photos 和 My Playlists，更方便创建相册式幻灯片。
+- Web Designer 的一键下发现在会根据设计分辨率筛选兼容设备。
+- 发布模板时，设计预览会自动用作封面图，您也可以替换为自己的照片。
+
+### 侧边栏与导航
+- 语言设置移至用户头像下的 Account & Security，默认跟随浏览器语言。
+- 所有文档链接现在统一归入侧边栏的 Docs 入口。
+- 新增 Products 入口，链接到所有兼容产品的完整列表：https://sensecraft.seeed.cc/hmi/products
+
+### 新产品支持
+- Sticky 现在出现在设备标签页中，设备详情视图为设计和照片提供独立的播放列表。
+- Sticky 也已加入 Products 页面并提供链接；当尚未添加设备时，Device 页面会显示其直达链接。
+
+### 仍在进行中
+本次发布比预期耗时更长。此前提出的一些 Google Calendar 改进仍在处理中，因为团队优先支持了 Sticky 和 Seeedash 移动应用。我们一直在跟踪您的反馈，并将继续处理。
+
+今后，欢迎通过 [SenseCraft Seeedash Open Roadmap](https://docs.google.com/document/d/18xcOUtQjN6NweaFFQ7ZZEqQ3Hoaqs0XX7PX74HbDv4s/edit?usp=sharing) 或 [Discord 频道](https://discord.com/invite/Jj2CBXCjtf) 提交功能建议或问题反馈。
+
+感谢您的耐心与支持，期待下一个版本！
+SenseCraft Seeedash 团队
+
+---
 ## SenseCraft Seeedash v1.4.0 发布说明
 发布时间：2026.04.10
 

@@ -29,7 +29,7 @@ Tap a device to open its dashboard. From there you can manage its playlist, phot
 
 ## Compatibility Requirements
 
-The app (v1.3.0) supports:
+The app (v1.4.0) supports:
 
 - **reTerminal E1001**
 - **reTerminal E1002**

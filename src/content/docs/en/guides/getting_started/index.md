@@ -44,7 +44,7 @@ If you are using a device that already has compatible firmware and want to explo
 Before you begin, make sure you have:
 * **A USB-C data cable** to connect the device to your computer (not a charge-only cable)
 * **A stable internet connection** to download firmware files
-* **A supported browser** such as Chrome, Firefox, Safari, or Edge
+* **A supported browser** such as Chrome or Edge (Web Serial is not available in Firefox or Safari)
 * **Enough device power** to complete the flashing process safely
 * **A registered [SenseCraft Seeedash](https://sensecraft.seeed.cc/hmi) account** with access to the platform
 
@@ -59,14 +59,14 @@ Connect your device to your computer with a USB-C data cable. The same cable pow
 3. In the **Device** section, select your device. If you are using a driver board, select the board entry that matches your hardware.
 4. In the **Firmware** section, select the firmware for your device. If you are using a driver board, choose the entry that matches your connected screen.
 
-<div style={{textAlign:'center'}}><img src="https://files.seeedstudio.com/wiki/hmi/img/web/1.png" style={{width:600, height:'auto'}}/></div><br />
+<img class="doc-screenshot" src="https://files.seeedstudio.com/wiki/hmi/img/web/1.png" style="width:600px;height:auto" alt="Firmware Flasher with the device and firmware selection sections" />
 
 ### Step 3: Flash the Firmware
 1. Click **Flash**.
 2. In the dialog, select the board's serial port.
 3. Wait for the flashing process to finish. Do not disconnect the device or close the browser tab.
 
-<div style={{textAlign:'center'}}><img src="https://files.seeedstudio.com/wiki/hmi/img/web/2.png" style={{width:600, height:'auto'}}/></div><br />
+<img class="doc-screenshot" src="https://files.seeedstudio.com/wiki/hmi/img/web/2.png" style="width:600px;height:auto" alt="Serial port selection dialog in the Firmware Flasher" />
 
 :::tip
 If no serial port appears, press the **RESET** button on the board and try again. Make sure your USB-C cable supports data transfer, not just charging.
@@ -91,7 +91,7 @@ If you used **Full Flash** on a configured device, it returns to factory state a
 
 For example, if you are using a reTerminal E1002, the screen will look like this after a **Full Flash**:
 
-<div style={{textAlign:'center'}}><img src="https://files.seeedstudio.com/wiki/hmi/img/web/3.png" style={{width:600, height:'auto'}}/></div><br />
+<img class="doc-screenshot" src="https://files.seeedstudio.com/wiki/hmi/img/web/3.png" style="width:600px;height:auto" alt="reTerminal E1002 boot screen with app and web setup options" />
 
 ---
 
@@ -100,27 +100,27 @@ For example, if you are using a reTerminal E1002, the screen will look like this
 ### Step 1: Enter Config Mode and Connect to Device Wi-Fi
 By default, new devices, or devices after a **Full Flash**, enter configuration mode automatically after startup. In this mode, use your phone or computer to connect to the Wi-Fi hotspot shown on the ePaper screen.
 
-<div style={{textAlign:'center'}}><img src="https://files.seeedstudio.com/wiki/reterminal_e10xx/img/5.png" style={{width:400, height:'auto'}}/></div><br />
+<img class="doc-screenshot" src="https://files.seeedstudio.com/wiki/reterminal_e10xx/img/5.png" style="width:400px;height:auto" alt="Device screen showing the configuration Wi-Fi hotspot" />
 
 ### Step 2: Open the Config Page and Set Up Wi-Fi
 In your browser, go to `http://192.168.4.1/`. Then select your local Wi-Fi network, enter the password, and click **Connect**.
 
-<div style={{textAlign:'center'}}><img src="https://files.seeedstudio.com/wiki/reterminal_e10xx/img/6.png" style={{width:700, height:'auto'}}/></div><br />
+<img class="doc-screenshot" src="https://files.seeedstudio.com/wiki/reterminal_e10xx/img/6.png" style="width:700px;height:auto" alt="Configure Wi-Fi page with saved and available networks" />
 
 ### Step 3: Get the Pairing Code
 After the device connects successfully, a **6-digit pairing code** will appear automatically on the screen.
 
-<div style={{textAlign:'center'}}><img src="https://files.seeedstudio.com/wiki/hmi/img/web/4.png" style={{width:600, height:'auto'}}/></div>
+<img class="doc-screenshot" src="https://files.seeedstudio.com/wiki/hmi/img/web/4.png" style="width:600px;height:auto" alt="Six-digit pairing code displayed on the device" />
 
 ### Step 4: Add the Device in SenseCraft Seeedash
 On the **Device** page, click **+ Add NEW Device**.
 
-<div style={{textAlign:'center'}}><img src="https://files.seeedstudio.com/wiki/hmi/img/web/5.png" style={{width:600, height:'auto'}}/></div><br />
+<img class="doc-screenshot" src="https://files.seeedstudio.com/wiki/hmi/img/web/5.png" style="width:600px;height:auto" alt="Device page with the Add New Device option" />
 
 ### Step 5: Complete Pairing
 Enter a custom device name and the 6-digit pairing code, then click **Create**.
 
-<div style={{textAlign:'center'}}><img src="https://files.seeedstudio.com/wiki/reterminal_e10xx/img/8.png" style={{width:600, height:'auto'}}/></div>
+<img class="doc-screenshot" src="https://files.seeedstudio.com/wiki/reterminal_e10xx/img/8.png" style="width:600px;height:auto" alt="Add New Device dialog with device name and pairing code fields" />
 
 ---
 
@@ -130,7 +130,7 @@ After pairing, you can view your device on the **Device** page. The top section 
 
 For example, an E1002 device may display a custom name such as `test`, along with the model `reTerminal E1002`, a supported screen size of `7.3"`, a color mode of `Full color`, an SN number such as `1049****0040`, `Offline` status, `0%` battery, and firmware version `1.1.2`.
 
-<div style={{textAlign:'center'}}><img src="https://files.seeedstudio.com/wiki/hmi/img/hmi_getting_started_5.png" style={{width:600, height:'auto'}}/></div><br />
+<img class="doc-screenshot" src="https://files.seeedstudio.com/wiki/hmi/img/hmi_getting_started_5.png" style="width:600px;height:auto" alt="Device card showing model, screen size, color mode, SN, status, battery, and firmware version" />
 
 Click the device card to open the detailed view. From there, you can check and manage:
 * **Low Power Mode**: Enable or disable power-saving behavior.
@@ -140,7 +140,7 @@ Click the device card to open the detailed view. From there, you can check and m
 * **Active Page**: View the content currently shown and switch between pages in the playlist.
 * **Content Management**: Add, remove, reorder, and deploy content from the device detail page. Changes are saved to your Workspace first and take effect on the device only after deployment.
 
-<div style={{textAlign:'center'}}><img src="https://files.seeedstudio.com/wiki/hmi/img/hmi_getting_started_6.png" style={{width:600, height:'auto'}}/></div><br />
+<img class="doc-screenshot" src="https://files.seeedstudio.com/wiki/hmi/img/hmi_getting_started_6.png" style="width:600px;height:auto" alt="Device detail page with power, refresh, battery, and content controls" />
 
 ---
 
@@ -152,15 +152,15 @@ Now that your device is paired, deploy one piece of content to complete the firs
 
 **Step 2.** Open any template shared by another user to view its details.
 
-<div style={{textAlign:'center'}}><img src="https://files.seeedstudio.com/wiki/hmi/img/114.png" style={{width:600, height:'auto'}}/></div><br />
+<img class="doc-screenshot" src="https://files.seeedstudio.com/wiki/hmi/img/114.png" style="width:600px;height:auto" alt="Community template gallery with a template selected" />
 
 **Step 3.** On the right side of the details page, click **Add to My Page** to add the template to your page library.
 
-<div style={{textAlign:'center'}}><img src="https://files.seeedstudio.com/wiki/hmi/img/115.png" style={{width:600, height:'auto'}}/></div><br />
+<img class="doc-screenshot" src="https://files.seeedstudio.com/wiki/hmi/img/115.png" style="width:600px;height:auto" alt="Template details page with the Add to My Page button" />
 
 **Step 4.** On the page that opens next, click **Apply** in the top-right corner to send the template to your device.
 
-<div style={{textAlign:'center'}}><img src="https://files.seeedstudio.com/wiki/hmi/img/116.png" style={{width:600, height:'auto'}}/></div><br />
+<img class="doc-screenshot" src="https://files.seeedstudio.com/wiki/hmi/img/116.png" style="width:600px;height:auto" alt="Page editor with the Apply button in the top-right corner" />
 
 **Step 5.** Wait a moment while the content is delivered to the device.
 

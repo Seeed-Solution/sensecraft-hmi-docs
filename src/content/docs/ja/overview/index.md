@@ -2,11 +2,13 @@
 description: SenseCraft Seeedash の紹介。ePaper ディスプレイ向けのノーコード UI プラットフォームです。機能、登録方法、ファームウェア更新、最初のページの展開方法を学べます。
 title: 概要
 last_update:
-  date: 11/05/2026
-  author: dimo
+  date: 11/12/2026
+  author: meilily
 ---
 
 **[SenseCraft Seeedash](https://sensecraft.seeed.cc/hmi)** は、Seeed Studio が ePaper ディスプレイ向けに特化して構築したクラウドベースの UI デザインプラットフォームです。これを使えば、コードを書かなくても、ページの作成、内容の調整、デバイスへのデプロイをすばやく行えます。
+
+SenseCraft Seeedash には 2 つの使い方があります。パソコンでは **Web プラットフォーム** でコンテンツの設計とデバイス管理を行い、スマートフォンでは [**SenseCraft Seeedash アプリ**](https://sensecraft.seeed.cc/hmi/tools/app) で対応デバイスを管理できます。
 
 <div style={{textAlign:'center'}}>
   <img src="https://files.seeedstudio.com/wiki/hmi/img/hmi_overview_1.png" style={{width:'100%', maxWidth:'900px', height:'auto', borderRadius:'8px'}}/>
@@ -68,5 +70,6 @@ SenseCraft Seeedash は統合 SenseCraft アカウントシステムを採用し
 | :--- | :--- |
 | **[概要](/ja/overview/)** | プラットフォーム紹介、機能、価格、登録方法、クイックスタートガイド。 |
 | **[対応ハードウェア](/ja/supported_hardware/)** | 購入リンクと注目展示/事例へのショートカットを含む、互換デバイスの完全な一覧。 |
-| **[ガイド](/ja/guides/getting_started/)** | クイックスタート、デバイス管理、ファームウェア書き込み、キャンバスデザイナー、AI 生成を網羅したチュートリアル。 |
+| **[Web ガイド](/ja/guides/getting_started/)** | クイックスタート、デバイス管理、ファームウェア更新、ワークスペースと Canvas Designer、AI 生成、デバイス共有。 |
+| **[アプリガイド](/ja/guides/app/getting_started/)** | アプリのインストール、BLE でのデバイス追加、プレイリストとコンテンツ管理、デバイス設定。 |
 | **[リリースノート](/ja/release-notes/)** | バージョン履歴、最新アップデート、変更履歴。 |

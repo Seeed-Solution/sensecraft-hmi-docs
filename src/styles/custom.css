@@ -160,6 +160,14 @@ body {
   background: #ffffff;
 }
 
+/* Web guide screenshots */
+.sl-markdown-content img.doc-screenshot {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 1.25rem auto;
+}
+
 /* 响应式优化 */
 @media (max-width: 768px) {
   .sl-markdown-content {

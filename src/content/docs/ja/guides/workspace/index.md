@@ -1,9 +1,9 @@
 ---
-description: SenseCraft Seeedash のワークスペースの使い方を学びます。基本描画、高度なコンポーネント、データ連携、カスタムウィジェットを含みます。
-title: Canvas Designer
+description: SenseCraft Seeedash のワークスペースと Canvas Designer の使い方を学びます。コンテンツ整理、プレイリスト、基本描画、高度なコンポーネント、データ連携、カスタムウィジェットを含みます。
+title: ワークスペースと Canvas Designer
 last_update:
-  date: 11/05/2026
-  author: dimo
+  date: 11/12/2026
+  author: meilily
 ---
 
 <!-- <div style={{textAlign:'center'}}><img src="https://files.seeedstudio.com/wiki/hmi/img/weather.jpg" style={{width:800, height:'auto'}}/></div> -->
@@ -11,6 +11,37 @@ last_update:
 <a id="overview"></a>
 
 このセクションでは、Canvas Designer を使ってデザインを作成する方法を学びます。まず画面レイアウトに慣れ、その後は最初のデザインを一つずつ作成しながら、最後に各コンポーネントの機能を紹介して、よりスムーズにデザインを始められるようにします。
+
+<a id="workspace"></a>
+
+## ワークスペース
+
+**ワークスペース**は、SenseCraft Seeedash がコンテンツをデバイスにデプロイする前に整理する場所です。サイドバーから開くと、3 つのタブを使用できます。
+
+- **My Designs** — 保存済みのすべてのデザイン。各カードにはデザイン名、作成日、キャンバスサイズが表示されます。
+- **My Photos** — アップロードした画像。
+- **My Playlist** — デバイスがローテーション表示に使用する、順序付きのコンテンツリスト。
+
+### デザインを作成する
+
+**My Designs** で **+** カードをクリックすると、**New Design** ダイアログが開きます。
+
+1. **Give It a Name** に名前を入力します。
+2. **Designed for** で対象デバイスを選択します。リストには各デバイスの画面サイズ、解像度、カラーモードが表示されます（例: `reTerminal E1002, 7.3", 800x480, Full-Color`）。
+3. **Confirm** をクリックしてデザインを作成するか、**Cancel** でダイアログを閉じます。
+
+### クイック操作
+
+- **My Designs** で **+** カードをクリックして新しいデザインを作成します。
+- **My Photos** を開いて、デザインやプレイリストで使用する画像をアップロード・管理します。
+- デザインのサムネイルをクリックすると、Canvas Designer で開きます。
+- 1 つのデザインを右クリックすると、**Duplicate**、**Apply**、**Copies on devices**、**Share**、**Publish**、**Download**、**Delete** を使用できます。
+- 複数の項目を選択するには、選択ボックスをドラッグするか、**Ctrl**（Mac では **Cmd**）を押しながら各項目をクリックします。選択範囲を右クリックすると **Duplicate**、**Apply**、**Delete** を実行できます。複数選択時は **Copies on devices**、**Share**、**Publish**、**Download** は使用できません。
+- **My Playlist** で、デバイスに表示するコンテンツの確認と並べ替えができます。
+
+### 写真とデザイン
+
+デザインは **My Designs**、アップロードした画像は **My Photos** で管理します。どちらのタブからでも、コンテンツをプレイリストに追加したり、デザインを Canvas Designer で開いたりできます。デバイスに実際に表示する内容を制御するには、プレイリストを管理して変更をデプロイしてください。
 
 <a id="workspace-layout"></a>
 ## Canvas Designer を理解する
@@ -93,7 +124,145 @@ Canvas Designer のレイアウトを理解したところで、次はシンプ�
 
 ---
 
+<a id="save-and-deploy"></a>
+
+## 保存とデプロイ
+
+保存とデプロイは異なる操作です。
+
+- **Save**：デザインをワークスペースに保存します。デバイスの表示は変わりません。
+- **Deploy**：コンテンツをデバイスに送信して反映します。Canvas Designer では、右上の **Apply** をクリックしてデプロイします。
+- **Publish**：デザインをコミュニティに共有します。デバイスへのデプロイは行われません。
+- アプリから追加したコンテンツも、デバイスに表示するにはデプロイが必要です。
+
+<a id="playlist-and-rotation"></a>
+
+## プレイリストとコンテンツのローテーション
+
+デバイスは、デザインと画像を順序付けた**プレイリスト**の内容を表示します。デバイスはデバイス設定で構成した **Refresh Interval** に従ってプレイリストをローテーションします。
+
+コンテンツの扱い方は 2 つあります。
+
+- **静的コンテンツ**：デバイスは現在のコンテンツを保持し、定期的にプレイリストが変更されたかを確認します。消費電力が少なくなります。
+- **動的コンテンツ**：デバイスがクラウドから最新データを取得し、プラットフォームからプッシュされたコンテンツも受信できます。
+
+プレイリストの項目を追加、削除、並べ替えた場合は、デバイスに変更を反映するためにプレイリストを再度デプロイしてください。
+
+<a id="multi-device-content"></a>
+
+## 複数デバイスのコンテンツ管理
+
+Web プラットフォームでは一括コンテンツ管理を利用できます。**My Designs** または **My Photos** で複数の項目を選択ボックスで囲むか、**Ctrl**（Mac では **Cmd**）を押しながら各項目をクリックし、選択範囲を右クリックして **Apply** を選ぶと、選択した項目をデバイスにデプロイできます。**Delete** を選ぶとライブラリから削除できます。
+
+このワークフローは Web プラットフォームで管理するもので、SenseCraft Seeedash アプリの機能ではありません。
+
+---
+
 ここまでで自分のデザインを作成し、デバイスに適用する流れをひと通り体験できました。次のセクションでは、各主要ウィジェットカテゴリの使い方を順番に説明します。紹介する順序は **Basic**、**Component**、**My Widgets**、**Data Widgets** です。まずは最も基本となる **Basic Widgets** から見ていきましょう。
+
+---
+
+<a id="basic"></a>
+## Basic Widgets
+
+**Basic Widgets** セクションでは、テキスト、画像、日付、単純な図形、さらにはバーコードや QR コードなど、基本的なデザイン要素を扱えます。
+
+以下の表は、Basic セクションのコンポーネントをカテゴリ別にまとめたものです：
+
+| Component | What It Does |
+|---|---|
+| Text | Adds plain text content to the page. |
+| Image | Inserts an image into the page. |
+| Date/Time | Displays the current date or time. |
+| Day Counter | Shows the number of days before or after a target date. |
+| Rectangle | Adds a rectangular shape for layout or decoration. |
+| Circle | Adds a circular shape to the page. |
+| Ellipse | Adds an ellipse shape for visual decoration. |
+| Triangle | Adds a triangle shape to the page. |
+| Polygon | Adds a polygon shape with multiple sides. |
+| Line | Adds a straight line for separation or decoration. |
+| Draw | Lets you draw custom freeform graphics manually. |
+| QRCode | Generates a QR code from text or a link. |
+| Barcode | Generates a barcode for encoded data. |
+次に、以下の手順に沿って Basic セクションのコンポーネントを使い、シンプルな時計ページを作成してみましょう。
+
+**ステップ 1.** Basic タブ内の **Date/Time** コンポーネントをクリックすると、自動的にキャンバスへ追加されます。
+
+**ステップ 2.** コンポーネントをクリックすると、右側サイドバーにプロパティが表示され、日付/時刻フォーマット、フォントサイズ、色などを調整できます。
+
+**ステップ 3.** プロパティバーでフォーマットを `YYYY-MM-DD HH:mm:ss` などに変更します。
+
+**ステップ 4.** コンポーネントの選択を外すかキャンバスをクリックすると、指定した形式で日時表示が更新されます。
+
+<div style={{textAlign:'center'}}><img src="https://files.seeedstudio.com/wiki/hmi/img/124.png" style={{width:800, height:'auto'}}/></div>
+
+**ステップ 5.** **Text** コンポーネントを選択し、表示したいテキストを入力します。右側のプロパティパネルでフォントサイズや文字色などを調整できます。
+
+<div style={{textAlign:'center'}}><img src="https://files.seeedstudio.com/wiki/hmi/img/125.png" style={{width:800, height:'auto'}}/></div>
+
+**ステップ 6.** **Rectangle** コンポーネントを選択して背景図形として使用します。右側のプロパティパネルでサイズや色を調整できます。
+
+<div style={{textAlign:'center'}}><img src="https://files.seeedstudio.com/wiki/hmi/img/126.png" style={{width:800, height:'auto'}}/></div>
+
+**ステップ 7.** **Image** コンポーネントを選択します。右側のプロパティパネルで画像 URL や Base64 データを入力できます。使いたい画像がない場合は、**Icon Library** から適したアイコンを探すこともできます。
+
+<div style={{textAlign:'center'}}><img src="https://files.seeedstudio.com/wiki/hmi/img/127.png" style={{width:800, height:'auto'}}/></div>
+
+**ステップ 8.** 各コンポーネントの位置を調整し、全体のレイアウトを整えます。必要に応じて、画面下部のキャンバス設定を使って外観をさらに調整できます。
+
+**ステップ 9.** **Preview** をクリックしてページの見え方を確認します。問題なければ **Apply** をクリックしてページをデバイスに送信します。
+
+<div style={{textAlign:'center'}}><img src="https://files.seeedstudio.com/wiki/hmi/img/128.png" style={{width:800, height:'auto'}}/></div>
+
+---
+
+<a id="component"></a>
+## Component Widgets
+
+**Component Widgets** セクションには、チャート、ダッシュボード、カレンダー、時計など、より複雑なウィジェットが含まれます。Basic タブの強化版と考えると分かりやすいです。
+
+以下の表は、Component セクションのウィジェットをカテゴリ別にまとめたものです：
+
+| Component | What It Does |
+|---|---|
+| Calendar | Displays a calendar view for a selected date. |
+| Clock | Displays an analog clock on the page. |
+| List | Shows multiple items in a list layout. |
+| Table | Displays structured data in rows and columns. |
+| Line Chart | Displays trends over time or across connected data points. |
+| Bar Chart | Visualizes values with bars for easy comparison. |
+| Pie Chart | Shows proportions as slices of a circle. |
+| Scatter Chart | Shows the distribution of data points across two axes. |
+| K-Line Chart | Displays open, high, low, and close values over time. |
+| Gauge Chart | Displays a value within a gauge-style range. |
+次に、前の Basic セクションの例を引き続き使い、Component ウィジェットで時計ページをさらに仕上げていきます。
+
+**ステップ 1.** Component タブ内の **Calendar** コンポーネントをクリックしてキャンバスへ追加します。
+
+**ステップ 2.** コンポーネントをクリックし、表示日付や配色などのプロパティを設定します。
+
+**ステップ 3.** キャンバスをクリックすると、選択した設定に合わせてカレンダーが更新されます。
+
+<div style={{textAlign:'center'}}><img src="https://files.seeedstudio.com/wiki/hmi/img/129.png" style={{width:800, height:'auto'}}/></div>
+
+**ステップ 4.** **Clock** コンポーネントをキャンバスに追加し、右側のプロパティパネルでスタイル、サイズ、色などを調整します。
+
+<div style={{textAlign:'center'}}><img src="https://files.seeedstudio.com/wiki/hmi/img/130.png" style={{width:800, height:'auto'}}/></div>
+
+**ステップ 5.** 各コンポーネントの位置を調整して、より見やすいレイアウトに整えます。必要に応じて、画面下部のキャンバス設定で全体の見た目も調整できます。
+
+**ステップ 6.** **Preview** をクリックしてページの見え方を確認します。問題なければ **Apply** をクリックしてページをデバイスに送信します。
+
+<div style={{textAlign:'center'}}><img src="https://files.seeedstudio.com/wiki/hmi/img/131.png" style={{width:800, height:'auto'}}/></div>
+
+---
+
+<a id="my-widgets"></a>
+## My Widgets
+
+**My Widgets** セクションはカスタムコンポーネント用です。頻繁に使うデータソースがある場合は、右下の **Add to My Widgets** ボタンをクリックして個人ウィジェットライブラリへ保存できます。次回からは API を再設定せずに、そのままドラッグ＆ドロップで利用できます。
+
+<div style={{textAlign:'center'}}><img src="https://files.seeedstudio.com/wiki/hmi/img/hmi_worksp_advance_2.png" style={{width:800, height:'auto'}}/></div>
 
 ---
 
@@ -314,6 +483,18 @@ After simple layout and style adjustments, your result can look like this commun
 
 --- 
 
+#### Community Templates
+レイアウトとスタイルを簡単に調整すると、このコミュニティテンプレートのような仕上がりになります：
+
+<div style="text-align:center">
+  <a href="https://sensecraft.seeed.cc/hmi/template/89" target="_blank" rel="noopener noreferrer"><img width="300" src="https://files.seeedstudio.com/wiki/hmi/img/153.png" alt="Google Calendar community template" /></a>
+</div>
+<div class="community-template-actions" style="text-align:center">
+  <a class="community-template-button" href="https://sensecraft.seeed.cc/hmi/template/89" target="_blank" rel="noopener noreferrer">
+    <strong><span><font color="#FFFFFF" size="4">View Template</font></span></strong>
+  </a>
+</div>
+
 ### RSS Widget
 RSS Widget は、ニュースサイトやブログ、告知ページなどの RSS フィード更新を画面に表示できます。
 最新の見出しを手動更新なしで自動反映したい場合に、このウィジェットが適しています。
@@ -467,121 +648,3 @@ After simple layout and style adjustments, your result can look like this commun
 <div style={{textAlign:'center'}}><img src="https://files.seeedstudio.com/wiki/hmi/img/w9.jpg" style={{width:800, height:'auto'}}/></div>
 
 この機能は、温度、湿度、照度などのセンサーデータをリアルタイム監視する用途に特に有効です。
-
----
-
-<a id="basic"></a>
-## Basic Widgets
-
-**Basic Widgets** セクションでは、テキスト、画像、日付、単純な図形、さらにはバーコードや QR コードなど、基本的なデザイン要素を扱えます。
-
-以下の表は、Basic セクションのコンポーネントをカテゴリ別にまとめたものです：
-
-| Component | What It Does |
-|---|---|
-| Text | Adds plain text content to the page. |
-| Image | Inserts an image into the page. |
-| Date/Time | Displays the current date or time. |
-| Day Counter | Shows the number of days before or after a target date. |
-| Rectangle | Adds a rectangular shape for layout or decoration. |
-| Circle | Adds a circular shape to the page. |
-| Ellipse | Adds an ellipse shape for visual decoration. |
-| Triangle | Adds a triangle shape to the page. |
-| Polygon | Adds a polygon shape with multiple sides. |
-| Line | Adds a straight line for separation or decoration. |
-| Draw | Lets you draw custom freeform graphics manually. |
-| QRCode | Generates a QR code from text or a link. |
-| Barcode | Generates a barcode for encoded data. |
-次に、以下の手順に沿って Basic セクションのコンポーネントを使い、シンプルな時計ページを作成してみましょう。
-
-**ステップ 1.** Basic タブ内の **Date/Time** コンポーネントをクリックすると、自動的にキャンバスへ追加されます。
-
-**ステップ 2.** コンポーネントをクリックすると、右側サイドバーにプロパティが表示され、日付/時刻フォーマット、フォントサイズ、色などを調整できます。
-
-**ステップ 3.** プロパティバーでフォーマットを `YYYY-MM-DD HH:mm:ss` などに変更します。
-
-**ステップ 4.** コンポーネントの選択を外すかキャンバスをクリックすると、指定した形式で日時表示が更新されます。
-
-<div style={{textAlign:'center'}}><img src="https://files.seeedstudio.com/wiki/hmi/img/124.png" style={{width:800, height:'auto'}}/></div>
-
-**ステップ 5.** **Text** コンポーネントを選択し、表示したいテキストを入力します。右側のプロパティパネルでフォントサイズや文字色などを調整できます。
-
-<div style={{textAlign:'center'}}><img src="https://files.seeedstudio.com/wiki/hmi/img/125.png" style={{width:800, height:'auto'}}/></div>
-
-**ステップ 6.** **Rectangle** コンポーネントを選択して背景図形として使用します。右側のプロパティパネルでサイズや色を調整できます。
-
-<div style={{textAlign:'center'}}><img src="https://files.seeedstudio.com/wiki/hmi/img/126.png" style={{width:800, height:'auto'}}/></div>
-
-**ステップ 7.** **Image** コンポーネントを選択します。右側のプロパティパネルで画像 URL や Base64 データを入力できます。使いたい画像がない場合は、**Icon Library** から適したアイコンを探すこともできます。
-
-<div style={{textAlign:'center'}}><img src="https://files.seeedstudio.com/wiki/hmi/img/127.png" style={{width:800, height:'auto'}}/></div>
-
-**ステップ 8.** 各コンポーネントの位置を調整し、全体のレイアウトを整えます。必要に応じて、画面下部のキャンバス設定を使って外観をさらに調整できます。
-
-**ステップ 9.** **Preview** をクリックしてページの見え方を確認します。問題なければ **Apply** をクリックしてページをデバイスに送信します。
-
-<div style={{textAlign:'center'}}><img src="https://files.seeedstudio.com/wiki/hmi/img/128.png" style={{width:800, height:'auto'}}/></div>
-
----
-
-<a id="component"></a>
-## Component Widgets
-
-**Component Widgets** セクションには、チャート、ダッシュボード、カレンダー、時計など、より複雑なウィジェットが含まれます。Basic タブの強化版と考えると分かりやすいです。
-
-以下の表は、Component セクションのウィジェットをカテゴリ別にまとめたものです：
-
-| Component | What It Does |
-|---|---|
-| Calendar | Displays a calendar view for a selected date. |
-| Clock | Displays an analog clock on the page. |
-| List | Shows multiple items in a list layout. |
-| Table | Displays structured data in rows and columns. |
-| Line Chart | Displays trends over time or across connected data points. |
-| Bar Chart | Visualizes values with bars for easy comparison. |
-| Pie Chart | Shows proportions as slices of a circle. |
-| Scatter Chart | Shows the distribution of data points across two axes. |
-| K-Line Chart | Displays open, high, low, and close values over time. |
-| Gauge Chart | Displays a value within a gauge-style range. |
-次に、前の Basic セクションの例を引き続き使い、Component ウィジェットで時計ページをさらに仕上げていきます。
-
-**ステップ 1.** Component タブ内の **Calendar** コンポーネントをクリックしてキャンバスへ追加します。
-
-**ステップ 2.** コンポーネントをクリックし、表示日付や配色などのプロパティを設定します。
-
-**ステップ 3.** キャンバスをクリックすると、選択した設定に合わせてカレンダーが更新されます。
-
-<div style={{textAlign:'center'}}><img src="https://files.seeedstudio.com/wiki/hmi/img/129.png" style={{width:800, height:'auto'}}/></div>
-
-**ステップ 4.** **Clock** コンポーネントをキャンバスに追加し、右側のプロパティパネルでスタイル、サイズ、色などを調整します。
-
-<div style={{textAlign:'center'}}><img src="https://files.seeedstudio.com/wiki/hmi/img/130.png" style={{width:800, height:'auto'}}/></div>
-
-**ステップ 5.** 各コンポーネントの位置を調整して、より見やすいレイアウトに整えます。必要に応じて、画面下部のキャンバス設定で全体の見た目も調整できます。
-
-**ステップ 6.** **Preview** をクリックしてページの見え方を確認します。問題なければ **Apply** をクリックしてページをデバイスに送信します。
-
-<div style={{textAlign:'center'}}><img src="https://files.seeedstudio.com/wiki/hmi/img/131.png" style={{width:800, height:'auto'}}/></div>
-
----
-
-<a id="my-widgets"></a>
-## My Widgets
-
-**My Widgets** セクションはカスタムコンポーネント用です。頻繁に使うデータソースがある場合は、右下の **Add to My Widgets** ボタンをクリックして個人ウィジェットライブラリへ保存できます。次回からは API を再設定せずに、そのままドラッグ＆ドロップで利用できます。
-
-<div style={{textAlign:'center'}}><img src="https://files.seeedstudio.com/wiki/hmi/img/hmi_worksp_advance_2.png" style={{width:800, height:'auto'}}/></div>
-
-
-
-
-
-
-
-
-
-
-
-
-
-

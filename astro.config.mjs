@@ -169,9 +169,9 @@ export default defineConfig({
 								label: 'Workspace',
 								collapsed: true,
 								translations: {
-									'zh-CN': 'Canvas Designer',
-									'ja': 'Canvas Designer',
-									'es': 'Canvas Designer',
+									'zh-CN': '工作区',
+									'ja': 'ワークスペース',
+									'es': 'Espacio de trabajo',
 								},
 								items: [
 									{
@@ -271,6 +271,11 @@ export default defineConfig({
 							{
 								label: 'Share Devices',
 								link: '/guides/share_devices/',
+								translations: {
+									'zh-CN': '共享设备',
+									'ja': 'デバイスの共有',
+									'es': 'Compartir dispositivos',
+								},
 							},
 						],
 					},

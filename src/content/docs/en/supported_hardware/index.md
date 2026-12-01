@@ -15,9 +15,9 @@ last_update:
 |---|---|---|---|---|
 | [reTerminal E1001](https://www.seeedstudio.com/reTerminal-E1001-p-6534.html) | 7.5" | Monochrome (4-level grayscale) | 800×480 | Web & App |
 | [reTerminal E1002](https://www.seeedstudio.com/reTerminal-E1002-p-6533.html) | 7.3" | Full color (Spectra 6) | 800×480 | Web & App |
-| [reTerminal E1003](https://www.seeedstudio.com/catalogsearch/result/?q=e1003) | 10.3" | Monochrome (16-level grayscale) | 1404×1872 | Web & App |
+| [reTerminal E1003](https://www.seeedstudio.com/reTerminal-E1003-p-6731.html) | 10.3" | Monochrome (16-level grayscale) | 1404×1872 | Web & App |
 | [reTerminal E1004](https://www.seeedstudio.com/reTerminal-E1004-p-6692.html) | 13.3" | Full color (Spectra 6) | 1200×1600 | Web & App |
-| [reTerminal Sticky](https://www.seeedstudio.com/reTerminal-Sticky-p-6861.html) | 3.97" | Monochrome (black & white) | 480×800 | Web & App |
+| [reTerminal Sticky](https://www.seeedstudio.com/reTerminal-Sticky-p-6861.html) | 3.97" | Monochrome (4-level grayscale) | 800×480 | Web & App |
 | [XIAO ePaper DIY Kit EE02](https://www.seeedstudio.com/XIAO-ePaper-DIY-Kit-EE02-for-13-3-Spectratm-6-E-Ink.html) | 13.3" | Full color (Spectra 6) | 1200×1600 | Web only |
 | [XIAO ePaper DIY Kit EE03](https://www.seeedstudio.com/XIAO-ePaper-DIY-Kit-EE03-for-10-3-Monochrome-ePaper-Display.html) | 10.3" | Monochrome (16-level grayscale) | 1404×1872 | Web only |
 | [XIAO ePaper DIY Kit EE04](https://www.seeedstudio.com/XIAO-ePaper-EE04-DIY-Bundle-Kit.html) | 1.54"–7.5" | Monochrome / Color | Varies by panel | Web only |
@@ -123,7 +123,7 @@ The reTerminal E1002 features a **7.3-inch ACeP full-color ePaper display**. It 
   <a class="get_one_now_item" href="https://wiki.seeedstudio.com/getting_started_with_reterminal_e1003" target="_blank" rel="noopener noreferrer">
     <strong><span><font color={'FFFFFF'} size={"4"}>reTerminal E1003 Wiki</font></span></strong>
   </a>
-  <a class="get_one_now_item" href="https://www.seeedstudio.com/catalogsearch/result/?q=e1003" target="_blank" rel="noopener noreferrer">
+  <a class="get_one_now_item" href="https://www.seeedstudio.com/reTerminal-E1003-p-6731.html" target="_blank" rel="noopener noreferrer">
     <strong><span><font color={'FFFFFF'} size={"4"}>Get One Now</font></span></strong>
   </a>
 </div><br />
@@ -199,12 +199,13 @@ The reTerminal E1004 features a **13.3-inch full-color ePaper display** powered 
 </div><br />
 
 #### Introduction
-The reTerminal Sticky is a **3.97-inch monochrome ePaper display** built as an AI-powered note board for the home. It shows family notes, reminders, weather, photos, and smart home controls at a glance, and can be managed from both the **SenseCraft Seeedash Web platform** and the **mobile app**.
+The reTerminal Sticky is a **3.97-inch monochrome ePaper display** built as an AI-powered note board for the home. It shows family notes, reminders, weather, and photos at a glance, and can be managed from both the **SenseCraft Seeedash Web platform** and the **mobile app**. With community firmware such as ESPHome or OpenDisplay, it can also serve as a Home Assistant control panel.
 
 #### Key Features
-- 3.97-inch monochrome (black & white) ePaper display
-- 480×800 resolution
-- AI-generated notes and reminders, plus weather and smart home controls
+- 3.97-inch monochrome (4-level grayscale) ePaper display
+- 800×480 resolution
+- AI-generated notes and reminders, plus weather
+- Home Assistant control with community firmware (ESPHome or OpenDisplay)
 - Magnetic, portable design for placement anywhere at home
 - Supported by both the SenseCraft Seeedash Web platform and mobile app
 

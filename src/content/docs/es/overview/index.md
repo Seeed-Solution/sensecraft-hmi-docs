@@ -2,11 +2,13 @@
 description: Introducción a SenseCraft Seeedash, una plataforma de UI sin código para pantallas ePaper. Conoce sus funciones, registro, actualización de firmware y cómo desplegar tu primera página.
 title: Descripción general
 last_update:
-  date: 11/05/2026
-  author: dimo
+  date: 11/12/2026
+  author: meilily
 ---
 
 **[SenseCraft Seeedash](https://sensecraft.seeed.cc/hmi)** es la plataforma en la nube de diseño de UI de Seeed Studio, creada específicamente para dispositivos con pantallas ePaper. Con ella, puedes diseñar páginas, ajustar contenido y desplegarlo en tu dispositivo rápidamente, sin escribir código.
+
+SenseCraft Seeedash ofrece dos formas de trabajar: la **plataforma Web** para diseñar contenido y gestionar dispositivos desde un ordenador, y la [**app SenseCraft Seeedash**](https://sensecraft.seeed.cc/hmi/tools/app) para gestionar dispositivos compatibles desde el móvil.
 
 <div style={{textAlign:'center'}}>
   <img src="https://files.seeedstudio.com/wiki/hmi/img/hmi_overview_1.png" style={{width:'100%', maxWidth:'900px', height:'auto', borderRadius:'8px'}}/>
@@ -68,5 +70,6 @@ Para empezar, sigue la [Guía de inicio rápido](/es/guides/getting_started/) pa
 | :--- | :--- |
 | **[Descripción general](/es/overview/)** | Introducción a la plataforma, funciones, precios, registro y guía de inicio rápido. |
 | **[Hardware compatible](/es/supported_hardware/)** | Lista completa de dispositivos compatibles con enlaces de compra y accesos rápidos a demostraciones/casos destacados. |
-| **[Guías](/es/guides/getting_started/)** | Tutoriales completos sobre inicio rápido, gestión de dispositivos, flasheo de firmware, diseñador de lienzo y generación con IA. |
+| **[Guías Web](/es/guides/getting_started/)** | Inicio rápido, gestión de dispositivos, actualización de firmware, Workspace y Canvas Designer, generación con IA y compartir dispositivos. |
+| **[Guías de la app](/es/guides/app/getting_started/)** | Instalar la app, añadir un dispositivo por BLE, gestionar listas de reproducción y contenido, y configurar el dispositivo. |
 | **[Notas de versión](/es/release-notes/)** | Historial de versiones, últimas actualizaciones y changelogs. |

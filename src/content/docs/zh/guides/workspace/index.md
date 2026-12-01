@@ -1,9 +1,9 @@
 ---
-description: 学习如何使用 SenseCraft Seeedash 工作区，包括基础绘制、高级组件、数据集成和自定义组件。
-title: Canvas Designer
+description: 学习如何使用 SenseCraft Seeedash 工作区与 Canvas Designer，包括内容组织、播放列表、基础绘制、高级组件、数据集成和自定义组件。
+title: 工作区与 Canvas Designer
 last_update:
-  date: 11/05/2026
-  author: dimo
+  date: 11/12/2026
+  author: meilily
 ---
 
 <!-- <div style={{textAlign:'center'}}><img src="https://files.seeedstudio.com/wiki/hmi/img/weather.jpg" style={{width:800, height:'auto'}}/></div> -->
@@ -11,6 +11,37 @@ last_update:
 <a id="overview"></a>
 
 在这一节中，您将了解如何使用 Canvas Designer 创建设计。我们会先带您熟悉界面布局，再一步步完成第一个设计，最后介绍各类组件的功能，帮助您更顺畅地开始设计。
+
+<a id="workspace"></a>
+
+## 工作区
+
+**工作区**是 SenseCraft Seeedash 在内容下发到设备之前组织内容的地方。从侧边栏打开工作区，可以使用三个标签页：
+
+- **My Designs**：所有已保存的设计。每张卡片显示设计名称、创建日期和画布尺寸。
+- **My Photos**：您上传的图片。
+- **My Playlist**：设备用于轮播的有序内容列表。
+
+### 创建设计
+
+在 **My Designs** 中点击 **+** 卡片打开 **New Design** 对话框：
+
+1. 在 **Give It a Name** 中输入名称。
+2. 在 **Designed for** 中选择目标设备。列表会显示每台设备的屏幕尺寸、分辨率和颜色模式，例如 `reTerminal E1002, 7.3", 800x480, Full-Color`。
+3. 点击 **Confirm** 创建设计，或点击 **Cancel** 关闭对话框。
+
+### 快捷操作
+
+- 在 **My Designs** 中点击 **+** 卡片创建新设计。
+- 打开 **My Photos** 上传和管理用于设计和播放列表的图片。
+- 点击设计缩略图，在 Canvas Designer 中打开。
+- 右键点击单个设计，可使用 **Duplicate**、**Apply**、**Copies on devices**、**Share**、**Publish**、**Download** 和 **Delete**。
+- 要选择多个项目，可拖动选择框，或按住 **Ctrl**（Mac 上为 **Cmd**）逐个点击。右键点击所选内容可执行 **Duplicate**、**Apply** 或 **Delete**。多选时无法使用 **Copies on devices**、**Share**、**Publish** 和 **Download**。
+- 使用 **My Playlist** 查看并调整设备上显示内容的顺序。
+
+### 照片与设计
+
+设计在 **My Designs** 中管理，上传的图片在 **My Photos** 中管理。您可以从任一标签页将内容添加到播放列表，或在 Canvas Designer 中打开设计。要控制设备实际显示的内容，请管理播放列表并下发更改。
 
 <a id="workspace-layout"></a>
 ## 了解 Canvas Designer
@@ -93,7 +124,145 @@ last_update:
 
 ---
 
+<a id="save-and-deploy"></a>
+
+## 保存与下发
+
+保存和下发是两个不同的操作：
+
+- **Save（保存）**：将设计保存到工作区，不会改变设备显示的内容。
+- **Deploy（下发）**：将内容发送到设备并使其生效。在 Canvas Designer 中，点击右上角的 **Apply** 即可下发。
+- **Publish（发布）**：将设计分享到社区，不会将设计下发到您的设备。
+- 从应用添加的内容也必须执行下发，才会出现在设备上。
+
+<a id="playlist-and-rotation"></a>
+
+## 播放列表与内容轮播
+
+设备会显示其**播放列表**中的内容，这是一个由设计和图片组成的有序列表。设备按照设备设置中的 **Refresh Interval** 轮播播放列表。
+
+内容有两种处理方式：
+
+- **静态内容**：设备保留当前内容，并定期检查播放列表是否发生变化。这种方式功耗更低。
+- **动态内容**：设备从云端请求最新数据，也可以接收平台推送的内容。
+
+如果您添加、移除或重新排序播放列表中的项目，请再次下发播放列表，以便设备获取变更。
+
+<a id="multi-device-content"></a>
+
+## 跨多台设备管理内容
+
+Web 平台支持批量内容管理。在 **My Designs** 或 **My Photos** 中，拖动选择框选中多个项目，或按住 **Ctrl**（Mac 上为 **Cmd**）逐个点击，然后右键点击所选内容并选择 **Apply**，将所选项目下发到设备；也可以选择 **Delete** 将其从库中移除。
+
+此工作流在 Web 平台上管理，不属于 SenseCraft Seeedash 应用的功能。
+
+---
+
 现在您已经完成了自己的设计并将其下发到设备，接下来的几个章节会继续带您了解各个主要组件板块的具体用法。我们会按照 **Basic**、**Component**、**My Widgets** 和 **Data Widgets** 的顺序来介绍。其中 **Basic Widgets** 是最基础、最适合先开始了解的板块。
+
+---
+
+<a id="basic"></a>
+## Basic Widgets
+
+**Basic Widgets** 区域涵盖文本、图片、日期、简单图形，甚至条形码和二维码等基础设计需求。
+
+下表按类别列出了 Basic Widgets 区域中的组件：
+
+| Component | What It Does |
+|---|---|
+| Text | Adds plain text content to the page. |
+| Image | Inserts an image into the page. |
+| Date/Time | Displays the current date or time. |
+| Day Counter | Shows the number of days before or after a target date. |
+| Rectangle | Adds a rectangular shape for layout or decoration. |
+| Circle | Adds a circular shape to the page. |
+| Ellipse | Adds an ellipse shape for visual decoration. |
+| Triangle | Adds a triangle shape to the page. |
+| Polygon | Adds a polygon shape with multiple sides. |
+| Line | Adds a straight line for separation or decoration. |
+| Draw | Lets you draw custom freeform graphics manually. |
+| QRCode | Generates a QR code from text or a link. |
+| Barcode | Generates a barcode for encoded data. |
+接下来，按照下面的步骤使用 Basic Widgets 区域中的组件创建一个简易的时钟页面。
+
+**步骤 1.** 点击 Basic 标签中的 **Date/Time** 组件，它会自动出现在画布中。
+
+**步骤 2.** 点击该组件，在右侧边栏中查看属性，您可以调整日期/时间格式、字体大小、颜色等参数。
+
+**步骤 3.** 在属性栏中修改格式，例如改为 `YYYY-MM-DD HH:mm:ss`。
+
+**步骤 4.** 取消选中该组件或点击画布，即可看到日期/时间按照新的格式更新。
+
+<div style={{textAlign:'center'}}><img src="https://files.seeedstudio.com/wiki/hmi/img/124.png" style={{width:800, height:'auto'}}/></div>
+
+**步骤 5.** 选择 **Text** 组件并输入您想显示的文字。您可以在右侧属性面板中调整字体大小、文字颜色等设置。
+
+<div style={{textAlign:'center'}}><img src="https://files.seeedstudio.com/wiki/hmi/img/125.png" style={{width:800, height:'auto'}}/></div>
+
+**步骤 6.** 选择 **Rectangle** 组件，将其作为背景图形使用。您可以在右侧属性面板中调整它的大小和颜色。
+
+<div style={{textAlign:'center'}}><img src="https://files.seeedstudio.com/wiki/hmi/img/126.png" style={{width:800, height:'auto'}}/></div>
+
+**步骤 7.** 选择 **Image** 组件。在右侧属性面板中，您可以输入图片 URL 或 Base64 内容。如果暂时没有想使用的图片，也可以在属性面板中的 **Icon Library** 里查找合适的图标。
+
+<div style={{textAlign:'center'}}><img src="https://files.seeedstudio.com/wiki/hmi/img/127.png" style={{width:800, height:'auto'}}/></div>
+
+**步骤 8.** 调整各个组件的位置，让整体布局更整洁。您也可以使用底部的画布设置来进一步优化页面外观。
+
+**步骤 9.** 点击 **Preview** 预览页面效果。确认无误后，点击 **Apply** 将页面下发到您的设备。
+
+<div style={{textAlign:'center'}}><img src="https://files.seeedstudio.com/wiki/hmi/img/128.png" style={{width:800, height:'auto'}}/></div>
+
+---
+
+<a id="component"></a>
+## Component Widgets
+
+**Component Widgets** 区域包含更复杂的组件，例如图表、仪表盘、日历和时钟，可以理解为 Basic Widgets 区域的增强版。
+
+下表按类别列出了 Component Widgets 区域中的组件：
+
+| Component | What It Does |
+|---|---|
+| Calendar | Displays a calendar view for a selected date. |
+| Clock | Displays an analog clock on the page. |
+| List | Shows multiple items in a list layout. |
+| Table | Displays structured data in rows and columns. |
+| Line Chart | Displays trends over time or across connected data points. |
+| Bar Chart | Visualizes values with bars for easy comparison. |
+| Pie Chart | Shows proportions as slices of a circle. |
+| Scatter Chart | Shows the distribution of data points across two axes. |
+| K-Line Chart | Displays open, high, low, and close values over time. |
+| Gauge Chart | Displays a value within a gauge-style range. |
+接下来，延续上一部分 Basic 的示例，继续使用 Component Widgets 区域中的组件来完善时钟页面。
+
+**步骤 1.** 点击 Component 标签中的 **Calendar** 组件，将其添加到画布中。
+
+**步骤 2.** 点击该组件，配置其属性，例如显示的日期和配色方案。
+
+**步骤 3.** 点击画布，即可看到日历按照所选设置更新。
+
+<div style={{textAlign:'center'}}><img src="https://files.seeedstudio.com/wiki/hmi/img/129.png" style={{width:800, height:'auto'}}/></div>
+
+**步骤 4.** 在画布中添加一个 **Clock** 组件，然后在右侧属性面板中调整其样式、大小和颜色等设置。
+
+<div style={{textAlign:'center'}}><img src="https://files.seeedstudio.com/wiki/hmi/img/130.png" style={{width:800, height:'auto'}}/></div>
+
+**步骤 5.** 调整各组件的位置，让页面布局更加整洁。您也可以使用底部的画布设置来进一步优化整体外观。
+
+**步骤 6.** 点击 **Preview** 预览页面效果。确认无误后，点击 **Apply** 将页面下发到设备上。
+
+<div style={{textAlign:'center'}}><img src="https://files.seeedstudio.com/wiki/hmi/img/131.png" style={{width:800, height:'auto'}}/></div>
+
+---
+
+<a id="my-widgets"></a>
+## My Widgets
+
+**My Widgets** 区域用于保存您的自定义组件。如果您经常使用某个数据源组件，可以点击右下角的 **Add to My Widgets** 按钮，将该组件保存到个人组件库中，下次即可直接拖拽使用，而无需重新配置 API。
+
+<div style={{textAlign:'center'}}><img src="https://files.seeedstudio.com/wiki/hmi/img/hmi_worksp_advance_2.png" style={{width:800, height:'auto'}}/></div>
 
 ---
 
@@ -314,6 +483,18 @@ After simple layout and style adjustments, your result can look like this commun
 
 --- 
 
+#### Community Templates
+经过简单的布局和样式调整后，您的效果可以参考这个社区模板：
+
+<div style="text-align:center">
+  <a href="https://sensecraft.seeed.cc/hmi/template/89" target="_blank" rel="noopener noreferrer"><img width="300" src="https://files.seeedstudio.com/wiki/hmi/img/153.png" alt="Google Calendar community template" /></a>
+</div>
+<div class="community-template-actions" style="text-align:center">
+  <a class="community-template-button" href="https://sensecraft.seeed.cc/hmi/template/89" target="_blank" rel="noopener noreferrer">
+    <strong><span><font color="#FFFFFF" size="4">View Template</font></span></strong>
+  </a>
+</div>
+
 ### RSS Widget
 RSS Widget 可将 RSS 源中的更新内容显示在屏幕上，例如新闻网站、博客或公告页面。
 当您希望屏幕自动刷新最新标题、而不需要手动更新内容时，推荐使用该组件。
@@ -471,122 +652,3 @@ After simple layout and style adjustments, your result can look like this commun
 <div style={{textAlign:'center'}}><img src="https://files.seeedstudio.com/wiki/hmi/img/w9.jpg" style={{width:800, height:'auto'}}/></div>
 
 这一功能非常适合实时监控温度、湿度、光照等传感器数据。
-
----
-
-<a id="basic"></a>
-## Basic Widgets
-
-**Basic Widgets** 区域涵盖文本、图片、日期、简单图形，甚至条形码和二维码等基础设计需求。
-
-下表按类别列出了 Basic Widgets 区域中的组件：
-
-| Component | What It Does |
-|---|---|
-| Text | Adds plain text content to the page. |
-| Image | Inserts an image into the page. |
-| Date/Time | Displays the current date or time. |
-| Day Counter | Shows the number of days before or after a target date. |
-| Rectangle | Adds a rectangular shape for layout or decoration. |
-| Circle | Adds a circular shape to the page. |
-| Ellipse | Adds an ellipse shape for visual decoration. |
-| Triangle | Adds a triangle shape to the page. |
-| Polygon | Adds a polygon shape with multiple sides. |
-| Line | Adds a straight line for separation or decoration. |
-| Draw | Lets you draw custom freeform graphics manually. |
-| QRCode | Generates a QR code from text or a link. |
-| Barcode | Generates a barcode for encoded data. |
-接下来，按照下面的步骤使用 Basic Widgets 区域中的组件创建一个简易的时钟页面。
-
-**步骤 1.** 点击 Basic 标签中的 **Date/Time** 组件，它会自动出现在画布中。
-
-**步骤 2.** 点击该组件，在右侧边栏中查看属性，您可以调整日期/时间格式、字体大小、颜色等参数。
-
-**步骤 3.** 在属性栏中修改格式，例如改为 `YYYY-MM-DD HH:mm:ss`。
-
-**步骤 4.** 取消选中该组件或点击画布，即可看到日期/时间按照新的格式更新。
-
-<div style={{textAlign:'center'}}><img src="https://files.seeedstudio.com/wiki/hmi/img/124.png" style={{width:800, height:'auto'}}/></div>
-
-**步骤 5.** 选择 **Text** 组件并输入您想显示的文字。您可以在右侧属性面板中调整字体大小、文字颜色等设置。
-
-<div style={{textAlign:'center'}}><img src="https://files.seeedstudio.com/wiki/hmi/img/125.png" style={{width:800, height:'auto'}}/></div>
-
-**步骤 6.** 选择 **Rectangle** 组件，将其作为背景图形使用。您可以在右侧属性面板中调整它的大小和颜色。
-
-<div style={{textAlign:'center'}}><img src="https://files.seeedstudio.com/wiki/hmi/img/126.png" style={{width:800, height:'auto'}}/></div>
-
-**步骤 7.** 选择 **Image** 组件。在右侧属性面板中，您可以输入图片 URL 或 Base64 内容。如果暂时没有想使用的图片，也可以在属性面板中的 **Icon Library** 里查找合适的图标。
-
-<div style={{textAlign:'center'}}><img src="https://files.seeedstudio.com/wiki/hmi/img/127.png" style={{width:800, height:'auto'}}/></div>
-
-**步骤 8.** 调整各个组件的位置，让整体布局更整洁。您也可以使用底部的画布设置来进一步优化页面外观。
-
-**步骤 9.** 点击 **Preview** 预览页面效果。确认无误后，点击 **Apply** 将页面下发到您的设备。
-
-<div style={{textAlign:'center'}}><img src="https://files.seeedstudio.com/wiki/hmi/img/128.png" style={{width:800, height:'auto'}}/></div>
-
----
-
-<a id="component"></a>
-## Component Widgets
-
-**Component Widgets** 区域包含更复杂的组件，例如图表、仪表盘、日历和时钟，可以理解为 Basic Widgets 区域的增强版。
-
-下表按类别列出了 Component Widgets 区域中的组件：
-
-| Component | What It Does |
-|---|---|
-| Calendar | Displays a calendar view for a selected date. |
-| Clock | Displays an analog clock on the page. |
-| List | Shows multiple items in a list layout. |
-| Table | Displays structured data in rows and columns. |
-| Line Chart | Displays trends over time or across connected data points. |
-| Bar Chart | Visualizes values with bars for easy comparison. |
-| Pie Chart | Shows proportions as slices of a circle. |
-| Scatter Chart | Shows the distribution of data points across two axes. |
-| K-Line Chart | Displays open, high, low, and close values over time. |
-| Gauge Chart | Displays a value within a gauge-style range. |
-接下来，延续上一部分 Basic 的示例，继续使用 Component Widgets 区域中的组件来完善时钟页面。
-
-**步骤 1.** 点击 Component 标签中的 **Calendar** 组件，将其添加到画布中。
-
-**步骤 2.** 点击该组件，配置其属性，例如显示的日期和配色方案。
-
-**步骤 3.** 点击画布，即可看到日历按照所选设置更新。
-
-<div style={{textAlign:'center'}}><img src="https://files.seeedstudio.com/wiki/hmi/img/129.png" style={{width:800, height:'auto'}}/></div>
-
-**步骤 4.** 在画布中添加一个 **Clock** 组件，然后在右侧属性面板中调整其样式、大小和颜色等设置。
-
-<div style={{textAlign:'center'}}><img src="https://files.seeedstudio.com/wiki/hmi/img/130.png" style={{width:800, height:'auto'}}/></div>
-
-**步骤 5.** 调整各组件的位置，让页面布局更加整洁。您也可以使用底部的画布设置来进一步优化整体外观。
-
-**步骤 6.** 点击 **Preview** 预览页面效果。确认无误后，点击 **Apply** 将页面下发到设备上。
-
-<div style={{textAlign:'center'}}><img src="https://files.seeedstudio.com/wiki/hmi/img/131.png" style={{width:800, height:'auto'}}/></div>
-
----
-
-<a id="my-widgets"></a>
-## My Widgets
-
-**My Widgets** 区域用于保存您的自定义组件。如果您经常使用某个数据源组件，可以点击右下角的 **Add to My Widgets** 按钮，将该组件保存到个人组件库中，下次即可直接拖拽使用，而无需重新配置 API。
-
-<div style={{textAlign:'center'}}><img src="https://files.seeedstudio.com/wiki/hmi/img/hmi_worksp_advance_2.png" style={{width:800, height:'auto'}}/></div>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-

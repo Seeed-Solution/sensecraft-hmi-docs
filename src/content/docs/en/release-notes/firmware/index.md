@@ -20,9 +20,3 @@ This firmware update focuses on more reliable screen refreshes, consistent updat
 - Fixed the issue where saved content failed to refresh after wake-up despite Wi-Fi being connected.
 
 Thank you for sharing your feedback! If you experience any issues, please let us know in our [Discord channel](https://discord.com/invite/Jj2CBXCjtf).
-
-<a id="version-history"></a>
-
-## Version History
-
-<!-- TODO: List previous firmware versions and their changes, newest first. -->

@@ -7,7 +7,7 @@ last_update:
 
 <a id="overview"></a>
 
-The SenseCraft Seeedash app (v1.3.0) lets you manage compatible ePaper devices from your phone. This guide covers the first-use workflow: installing the app, signing in, adding a device over Bluetooth Low Energy (BLE), connecting it to Wi-Fi, and deploying your first content.
+The SenseCraft Seeedash app (v1.4.0) lets you manage compatible ePaper devices from your phone. This guide covers the first-use workflow: installing the app, signing in, adding a device over Bluetooth Low Energy (BLE), connecting it to Wi-Fi, and deploying your first content.
 
 :::note
 The app supports **reTerminal E1001**, **reTerminal E1002**, **reTerminal E1003**, **reTerminal E1004**, and **reTerminal Sticky**. The device must run firmware **v2.0.0 or later**.

@@ -217,9 +217,7 @@ If you add, remove, or reorder items in the playlist, deploy the playlist again 
 
 ## Manage Content Across Multiple Devices
 
-Batch content management is available on the Web platform. In **My Designs** or **My Photos**, drag a selection box around multiple items or hold **Ctrl** (or **Cmd** on Mac) and click each item, then right-click the selection and choose **Apply** to deploy them, or **Delete** to remove them from your library.
-
-<!-- TODO: confirm whether Apply supports selecting multiple target devices at once. -->
+Batch content management is available on the Web platform. In **My Designs** or **My Photos**, drag a selection box around multiple items or hold **Ctrl** (or **Cmd** on Mac) and click each item, then right-click the selection and choose **Apply** to deploy the selected items to a device, or **Delete** to remove them from your library.
 
 This workflow is managed on the Web platform and is not part of the SenseCraft Seeedash app.
 

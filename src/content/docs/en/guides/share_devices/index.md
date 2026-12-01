@@ -25,11 +25,11 @@ Device sharing lets the owner of a SenseCraft Seeedash device invite another acc
 1. Open the **Device** page.
 2. Right-click the device you want to share and select **Share**.
 
-<div style={{textAlign:'center'}}><img src="https://files.seeedstudio.com/wiki/hmi/img/web/6.png" style={{width:600, height:'auto'}}/></div><br />
+    <img class="doc-screenshot" src="https://files.seeedstudio.com/wiki/hmi/img/web/6.png" style="width:600px;height:auto" alt="Right-click menu on a device with the Share option" />
 
 3. In the **Device Sharing** dialog, copy the **Invite Code**.
 
-<div style={{textAlign:'center'}}><img src="https://files.seeedstudio.com/wiki/hmi/img/web/7.png" style={{width:600, height:'auto'}}/></div><br />
+    <img class="doc-screenshot" src="https://files.seeedstudio.com/wiki/hmi/img/web/7.png" style="width:600px;height:auto" alt="Device Sharing dialog with an invite code and the People with Access list" />
 
 4. Send the code to the person you want to invite.
 
@@ -46,7 +46,7 @@ The **People with Access** section lists the owner and current members, up to 8 
 3. Enter the 6-digit invite code.
 4. Click **Join**.
 
-<div style={{textAlign:'center'}}><img src="https://files.seeedstudio.com/wiki/hmi/img/web/8.png" style={{width:600, height:'auto'}}/></div><br />
+<img class="doc-screenshot" src="https://files.seeedstudio.com/wiki/hmi/img/web/8.png" style="width:600px;height:auto" alt="Add New Device dialog with the Join Shared Device option" />
 
 The shared device then appears in your device list.
 
@@ -73,8 +73,6 @@ The device owner can change all pages.
 To review who has access, right-click the device and select **Share**. The **People with Access** section lists the owner and current members.
 
 To revoke access, remove the member from **People with Access**.
-
-<!-- TODO: confirm the exact control for removing a member. -->
 
 <a id="notes-and-limitations"></a>
 
