@@ -18,7 +18,7 @@ SenseCraft Seeedash は、対応する ePaper ディスプレイデバイスの�
 | [reTerminal E1003](https://www.seeedstudio.com/reTerminal-E1003-p-6731.html) | 10.3" | モノクロ（16 階調グレースケール） | 1404×1872 | Web とアプリ |
 | [reTerminal E1004](https://www.seeedstudio.com/reTerminal-E1004-p-6692.html) | 13.3" | フルカラー（Spectra 6） | 1200×1600 | Web とアプリ |
 | [reTerminal Sticky](https://www.seeedstudio.com/reTerminal-Sticky-p-6861.html) | 3.97" | モノクロ（4 階調グレースケール） | 800×480 | Web とアプリ |
-| [XIAO ePaper DIY Kit EE02](https://www.seeedstudio.com/XIAO-ePaper-DIY-Kit-EE02-for-13-3-Spectratm-6-E-Ink.html) | 13.3" | フルカラー（Spectra 6） | 1200×1600 | Web のみ |
+| [XIAO ePaper DIY Kit EE02](https://www.seeedstudio.com/XIAO-ePaper-DIY-Kit-EE02-for-13-3-Spectratm-6-E-Ink.html) | 13.3" / 7.09" | フルカラー（Spectra 6） | 1200×1600 | Web のみ |
 | [XIAO ePaper DIY Kit EE03](https://www.seeedstudio.com/XIAO-ePaper-DIY-Kit-EE03-for-10-3-Monochrome-ePaper-Display.html) | 10.3" | モノクロ（16 階調グレースケール） | 1404×1872 | Web のみ |
 | [XIAO ePaper DIY Kit EE04](https://www.seeedstudio.com/XIAO-ePaper-EE04-DIY-Bundle-Kit.html) | 1.54"/2.13"/2.9"/4.2"/4.26"/5.83"/7.3"/7.5" | パネルによって異なります | パネルによって異なります | Web のみ |
 | [XIAO ePaper DIY Kit EE05](https://www.seeedstudio.com/XIAO-ePaper-DIY-Kit-ESP32-S3-EE05.html) | 複数の 24-pin ePaper サイズに対応 | パネルによって異なります | パネルによって異なります | Web のみ |

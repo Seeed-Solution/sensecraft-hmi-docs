@@ -18,7 +18,7 @@ SenseCraft Seeedash 支持越来越多的 ePaper 显示设备。以下是按产�
 | [reTerminal E1003](https://www.seeedstudio.com/reTerminal-E1003-p-6731.html) | 10.3" | 单色（16 级灰度） | 1404×1872 | Web 与 App |
 | [reTerminal E1004](https://www.seeedstudio.com/reTerminal-E1004-p-6692.html) | 13.3" | 全彩（Spectra 6） | 1200×1600 | Web 与 App |
 | [reTerminal Sticky](https://www.seeedstudio.com/reTerminal-Sticky-p-6861.html) | 3.97" | 单色（4 级灰度） | 800×480 | Web 与 App |
-| [XIAO ePaper DIY Kit EE02](https://www.seeedstudio.com/XIAO-ePaper-DIY-Kit-EE02-for-13-3-Spectratm-6-E-Ink.html) | 13.3" | 全彩（Spectra 6） | 1200×1600 | 仅 Web |
+| [XIAO ePaper DIY Kit EE02](https://www.seeedstudio.com/XIAO-ePaper-DIY-Kit-EE02-for-13-3-Spectratm-6-E-Ink.html) | 13.3" / 7.09" | 全彩（Spectra 6） | 1200×1600 | 仅 Web |
 | [XIAO ePaper DIY Kit EE03](https://www.seeedstudio.com/XIAO-ePaper-DIY-Kit-EE03-for-10-3-Monochrome-ePaper-Display.html) | 10.3" | 单色（16 级灰度） | 1404×1872 | 仅 Web |
 | [XIAO ePaper DIY Kit EE04](https://www.seeedstudio.com/XIAO-ePaper-EE04-DIY-Bundle-Kit.html) | 1.54"/2.13"/2.9"/4.2"/4.26"/5.83"/7.3"/7.5" | 因屏幕型号而异 | 因屏幕型号而异 | 仅 Web |
 | [XIAO ePaper DIY Kit EE05](https://www.seeedstudio.com/XIAO-ePaper-DIY-Kit-ESP32-S3-EE05.html) | 支持多种 24-pin ePaper 尺寸 | 因屏幕型号而异 | 因屏幕型号而异 | 仅 Web |
