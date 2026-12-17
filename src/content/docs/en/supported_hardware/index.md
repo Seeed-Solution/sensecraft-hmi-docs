@@ -18,7 +18,7 @@ last_update:
 | [reTerminal E1003](https://www.seeedstudio.com/reTerminal-E1003-p-6731.html) | 10.3" | Monochrome (16-level grayscale) | 1404×1872 | Web & App |
 | [reTerminal E1004](https://www.seeedstudio.com/reTerminal-E1004-p-6692.html) | 13.3" | Full color (Spectra 6) | 1200×1600 | Web & App |
 | [reTerminal Sticky](https://www.seeedstudio.com/reTerminal-Sticky-p-6861.html) | 3.97" | Monochrome (4-level grayscale) | 800×480 | Web & App |
-| [XIAO ePaper DIY Kit EE02](https://www.seeedstudio.com/XIAO-ePaper-DIY-Kit-EE02-for-13-3-Spectratm-6-E-Ink.html) | 13.3" | Full color (Spectra 6) | 1200×1600 | Web only |
+| [XIAO ePaper DIY Kit EE02](https://www.seeedstudio.com/XIAO-ePaper-DIY-Kit-EE02-for-13-3-Spectratm-6-E-Ink.html) | 13.3" / 7.09" | Full color (Spectra 6) | 1200×1600 | Web only |
 | [XIAO ePaper DIY Kit EE03](https://www.seeedstudio.com/XIAO-ePaper-DIY-Kit-EE03-for-10-3-Monochrome-ePaper-Display.html) | 10.3" | Monochrome (16-level grayscale) | 1404×1872 | Web only |
 | [XIAO ePaper DIY Kit EE04](https://www.seeedstudio.com/XIAO-ePaper-EE04-DIY-Bundle-Kit.html) | 1.54"–7.5" | Monochrome / Color | Varies by panel | Web only |
 | [XIAO ePaper DIY Kit EE05](https://www.seeedstudio.com/XIAO-ePaper-DIY-Kit-ESP32-S3-EE05.html) | 1.54"–7.5" | Monochrome / Color | Varies by panel | Web only |
@@ -220,7 +220,10 @@ The reTerminal Sticky is a **3.97-inch monochrome ePaper display** built as an A
         <th>XIAO ePaper DIY Kit EE02</th>
     </tr>
     <tr>
-    <td><div align="center"><img width ={300} src="https://files.seeedstudio.com/wiki/hmi/img/ee02.png"/></div>
+    <td><div class="device-image-pair">
+        <img src="https://files.seeedstudio.com/wiki/hmi/img/ee02.png" alt="XIAO ePaper DIY Kit EE02" loading="lazy" />
+        <img src="https://files.seeedstudio.com/wiki/hmi/img/ee02_2.jpg" alt="XIAO ePaper DIY Kit EE02 detail" loading="lazy" />
+    </div>
     <div class="get_one_now_container" style={{textAlign: 'center'}}>
         <a class="get_one_now_item" href="https://wiki.seeedstudio.com/getting_started_with_ee02/" target="_blank" rel="noopener noreferrer">
                 <strong><span><font color={'FFFFFF'} size={"4"}>XIAO ePaper DIY Kit EE02 Wiki</font></span></strong>
@@ -234,12 +237,12 @@ The reTerminal Sticky is a **3.97-inch monochrome ePaper display** built as an A
 </div>
 
 #### Introduction
-The **EE02** is a high-performance **ESP32-S3** driver board optimized for **13.3-inch** E-ink displays. It features integrated Wi-Fi and Bluetooth for seamless wireless connectivity in IoT applications. The EE02 simplifies large-format display control and fully supports the **[SenseCraft Seeedash](https://sensecraft.seeed.cc/hmi)** platform for effortless no-code content management.
+The **EE02** is a high-performance **ESP32-S3** driver board optimized for **13.3-inch** and **7.09-inch** E-ink displays. It features integrated Wi-Fi and Bluetooth for seamless wireless connectivity in IoT applications. The EE02 simplifies large-format display control and fully supports the **[SenseCraft Seeedash](https://sensecraft.seeed.cc/hmi)** platform for effortless no-code content management.
 
 #### Features
 
 - **Powerful Controller**: Built around the ESP32-S3, offering robust processing power and wireless capabilities.
-- **Dedicated for Large Screens**: Specifically optimized to drive 13.3-inch E-ink displays with high stability and clarity.
+- **Optimized for High-Resolution Color ePaper**: Specifically designed to drive high-resolution, full-color ePaper displays, delivering stable performance, vibrant colors, and exceptional image clarity.
 - **Wireless Connectivity**: Supports Wi-Fi and Bluetooth 5.0 (LE), enabling remote data updates and cloud integration.
 - **Low Power Consumption**: Designed for energy efficiency, suitable for battery-powered applications.
 - **Versatile Interfaces**: Includes Type-C for power/programming and standard connectors for E-ink screens.

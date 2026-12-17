@@ -18,7 +18,7 @@ SenseCraft Seeedash es compatible con una gama cada vez mayor de dispositivos co
 | [reTerminal E1003](https://www.seeedstudio.com/reTerminal-E1003-p-6731.html) | 10.3" | Monocromo (16 niveles de escala de grises) | 1404×1872 | Web y app |
 | [reTerminal E1004](https://www.seeedstudio.com/reTerminal-E1004-p-6692.html) | 13.3" | Color completo (Spectra 6) | 1200×1600 | Web y app |
 | [reTerminal Sticky](https://www.seeedstudio.com/reTerminal-Sticky-p-6861.html) | 3.97" | Monocromo (4 niveles de escala de grises) | 800×480 | Web y app |
-| [XIAO ePaper DIY Kit EE02](https://www.seeedstudio.com/XIAO-ePaper-DIY-Kit-EE02-for-13-3-Spectratm-6-E-Ink.html) | 13.3" | Color completo (Spectra 6) | 1200×1600 | Solo Web |
+| [XIAO ePaper DIY Kit EE02](https://www.seeedstudio.com/XIAO-ePaper-DIY-Kit-EE02-for-13-3-Spectratm-6-E-Ink.html) | 13.3" / 7.09" | Color completo (Spectra 6) | 1200×1600 | Solo Web |
 | [XIAO ePaper DIY Kit EE03](https://www.seeedstudio.com/XIAO-ePaper-DIY-Kit-EE03-for-10-3-Monochrome-ePaper-Display.html) | 10.3" | Monocromo (16 niveles de escala de grises) | 1404×1872 | Solo Web |
 | [XIAO ePaper DIY Kit EE04](https://www.seeedstudio.com/XIAO-ePaper-EE04-DIY-Bundle-Kit.html) | 1.54"/2.13"/2.9"/4.2"/4.26"/5.83"/7.3"/7.5" | Varía según el panel | Varía según el panel | Solo Web |
 | [XIAO ePaper DIY Kit EE05](https://www.seeedstudio.com/XIAO-ePaper-DIY-Kit-ESP32-S3-EE05.html) | Compatible con varios tamaños ePaper de 24 pines | Varía según el panel | Varía según el panel | Solo Web |
@@ -218,7 +218,10 @@ El reTerminal Sticky es una **pantalla ePaper monocroma de 3.97 pulgadas** dise�
         <th>XIAO ePaper DIY Kit EE02</th>
     </tr>
     <tr>
-    <td><div align="center"><img width ={300} src="https://files.seeedstudio.com/wiki/hmi/img/ee02.png"/></div>
+    <td><div class="device-image-pair">
+        <img src="https://files.seeedstudio.com/wiki/hmi/img/ee02.png" alt="XIAO ePaper DIY Kit EE02" loading="lazy" />
+        <img src="https://files.seeedstudio.com/wiki/hmi/img/ee02_2.jpg" alt="XIAO ePaper DIY Kit EE02 detalle" loading="lazy" />
+    </div>
     <div class="get_one_now_container" style={{textAlign: 'center'}}>
         <a class="get_one_now_item" href="https://wiki.seeedstudio.com/getting_started_with_ee02/" target="_blank" rel="noopener noreferrer">
                 <strong><span><font color={'FFFFFF'} size={"4"}>XIAO ePaper DIY Kit EE02 Wiki</font></span></strong>
@@ -232,14 +235,14 @@ El reTerminal Sticky es una **pantalla ePaper monocroma de 3.97 pulgadas** dise�
 </div>
 
 #### Introducción
-**EE02** es una placa controladora de alto rendimiento basada en **ESP32-S3**, optimizada para pantallas E-Ink de **13.3 pulgadas**. Incorpora Wi-Fi y Bluetooth para una conectividad inalámbrica fluida en aplicaciones IoT. EE02 simplifica el proceso de control de pantallas de gran formato y es totalmente compatible con la plataforma **SenseCraft Seeedash** para una gestión de contenido sin código.
+**EE02** es una placa controladora de alto rendimiento basada en **ESP32-S3**, optimizada para pantallas E-Ink de **13.3 pulgadas** y **7.09 pulgadas**. Incorpora Wi-Fi y Bluetooth para una conectividad inalámbrica fluida en aplicaciones IoT. EE02 simplifica el control de pantallas de gran formato y es totalmente compatible con la plataforma **[SenseCraft Seeedash](https://sensecraft.seeed.cc/hmi)** para una gestión de contenido sin código.
 
 #### Características
 
 - **Controlador potente**: construido sobre ESP32-S3, con gran capacidad de procesamiento y conectividad inalámbrica
-- **Optimizado para pantallas grandes**: diseñado específicamente para controlar pantallas E-Ink de 13.3 pulgadas con gran estabilidad y nitidez
+- **Optimizado para ePaper en color de alta resolución**: diseñado específicamente para controlar pantallas ePaper a todo color de alta resolución, con rendimiento estable, colores vivos y una nitidez de imagen excepcional
 - **Conectividad inalámbrica**: compatible con Wi-Fi y Bluetooth 5.0 (LE), permitiendo actualizaciones remotas y conexión con la nube
-- **Bajo consumo energético**: ideal para aplicaciones alimentadas por batería
+- **Bajo consumo energético**: diseñado para la eficiencia energética, ideal para aplicaciones alimentadas por batería
 - **Interfaces versátiles**: incluye Type-C para alimentación/programación y conectores estándar para pantallas E-Ink
 
 ---

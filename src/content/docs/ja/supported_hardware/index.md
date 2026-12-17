@@ -18,7 +18,7 @@ SenseCraft Seeedash は、対応する ePaper ディスプレイデバイスの�
 | [reTerminal E1003](https://www.seeedstudio.com/reTerminal-E1003-p-6731.html) | 10.3" | モノクロ（16 階調グレースケール） | 1404×1872 | Web とアプリ |
 | [reTerminal E1004](https://www.seeedstudio.com/reTerminal-E1004-p-6692.html) | 13.3" | フルカラー（Spectra 6） | 1200×1600 | Web とアプリ |
 | [reTerminal Sticky](https://www.seeedstudio.com/reTerminal-Sticky-p-6861.html) | 3.97" | モノクロ（4 階調グレースケール） | 800×480 | Web とアプリ |
-| [XIAO ePaper DIY Kit EE02](https://www.seeedstudio.com/XIAO-ePaper-DIY-Kit-EE02-for-13-3-Spectratm-6-E-Ink.html) | 13.3" | フルカラー（Spectra 6） | 1200×1600 | Web のみ |
+| [XIAO ePaper DIY Kit EE02](https://www.seeedstudio.com/XIAO-ePaper-DIY-Kit-EE02-for-13-3-Spectratm-6-E-Ink.html) | 13.3" / 7.09" | フルカラー（Spectra 6） | 1200×1600 | Web のみ |
 | [XIAO ePaper DIY Kit EE03](https://www.seeedstudio.com/XIAO-ePaper-DIY-Kit-EE03-for-10-3-Monochrome-ePaper-Display.html) | 10.3" | モノクロ（16 階調グレースケール） | 1404×1872 | Web のみ |
 | [XIAO ePaper DIY Kit EE04](https://www.seeedstudio.com/XIAO-ePaper-EE04-DIY-Bundle-Kit.html) | 1.54"/2.13"/2.9"/4.2"/4.26"/5.83"/7.3"/7.5" | パネルによって異なります | パネルによって異なります | Web のみ |
 | [XIAO ePaper DIY Kit EE05](https://www.seeedstudio.com/XIAO-ePaper-DIY-Kit-ESP32-S3-EE05.html) | 複数の 24-pin ePaper サイズに対応 | パネルによって異なります | パネルによって異なります | Web のみ |
@@ -218,7 +218,10 @@ reTerminal Sticky は、家庭向けの AI メモボードとして設計され�
         <th>XIAO ePaper DIY Kit EE02</th>
     </tr>
     <tr>
-    <td><div align="center"><img width ={300} src="https://files.seeedstudio.com/wiki/hmi/img/ee02.png"/></div>
+    <td><div class="device-image-pair">
+        <img src="https://files.seeedstudio.com/wiki/hmi/img/ee02.png" alt="XIAO ePaper DIY Kit EE02" loading="lazy" />
+        <img src="https://files.seeedstudio.com/wiki/hmi/img/ee02_2.jpg" alt="XIAO ePaper DIY Kit EE02 の詳細画像" loading="lazy" />
+    </div>
     <div class="get_one_now_container" style={{textAlign: 'center'}}>
         <a class="get_one_now_item" href="https://wiki.seeedstudio.com/getting_started_with_ee02/" target="_blank" rel="noopener noreferrer">
                 <strong><span><font color={'FFFFFF'} size={"4"}>XIAO ePaper DIY Kit EE02 Wiki</font></span></strong>
@@ -232,14 +235,14 @@ reTerminal Sticky は、家庭向けの AI メモボードとして設計され�
 </div>
 
 #### 紹介
-**EE02** は、**13.3 インチ** E-Ink ディスプレイ向けに最適化された高性能 **ESP32-S3** ドライバーボードです。Wi-Fi と Bluetooth を内蔵しており、IoT アプリケーションでシームレスな無線接続を実現します。大型ディスプレイの制御を簡素化し、**SenseCraft Seeedash** プラットフォームを完全サポートしているため、ノーコードで効率的なコンテンツ管理が可能です。
+**EE02** は、**13.3 インチ** および **7.09 インチ** E-Ink ディスプレイ向けに最適化された高性能 **ESP32-S3** ドライバーボードです。Wi-Fi と Bluetooth を内蔵しており、IoT アプリケーションでシームレスな無線接続を実現します。大型ディスプレイの制御を簡素化し、**[SenseCraft Seeedash](https://sensecraft.seeed.cc/hmi)** プラットフォームを完全サポートしているため、ノーコードで効率的なコンテンツ管理が可能です。
 
 #### 特徴
 
 - **高性能コントローラー**：ESP32-S3 ベースで、強力な処理性能と無線機能を提供
-- **大型画面向けに最適化**：13.3 インチ E-Ink ディスプレイを安定かつ高精細に駆動
+- **高解像度カラー ePaper に最適化**：高解像度のフルカラー ePaper ディスプレイ駆動専用設計で、安定した性能、鮮やかな色彩、優れた画質を実現
 - **無線接続**：Wi-Fi と Bluetooth 5.0（LE）に対応し、リモート更新やクラウド連携を実現
-- **低消費電力設計**：バッテリー駆動アプリケーションに最適
+- **低消費電力設計**：エネルギー効率を重視し、バッテリー駆動アプリケーションに最適
 - **豊富なインターフェース**：電源/書き込み用 Type-C と、E-Ink 画面向け標準コネクタを搭載
 
 ---
