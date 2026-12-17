@@ -168,6 +168,26 @@ body {
   margin: 1.25rem auto;
 }
 
+/* Hardware product image pair (side by side) */
+.sl-markdown-content .device-image-pair {
+  display: flex;
+  gap: 1.25rem;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  margin: 1rem 0;
+}
+
+/* Two images share the same height; width follows each image's own aspect ratio */
+.sl-markdown-content .device-image-pair img {
+  display: block;
+  width: auto;
+  height: 220px;
+  max-width: 100%;
+  object-fit: contain;
+  border-radius: 8px;
+}
+
 /* 响应式优化 */
 @media (max-width: 768px) {
   .sl-markdown-content {

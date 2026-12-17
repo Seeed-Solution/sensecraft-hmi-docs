@@ -220,7 +220,10 @@ The reTerminal Sticky is a **3.97-inch monochrome ePaper display** built as an A
         <th>XIAO ePaper DIY Kit EE02</th>
     </tr>
     <tr>
-    <td><div align="center"><img width ={300} src="https://files.seeedstudio.com/wiki/hmi/img/ee02.png"/></div>
+    <td><div class="device-image-pair">
+        <img src="https://files.seeedstudio.com/wiki/hmi/img/ee02.png" alt="XIAO ePaper DIY Kit EE02" loading="lazy" />
+        <img src="https://files.seeedstudio.com/wiki/hmi/img/ee02_2.jpg" alt="XIAO ePaper DIY Kit EE02 detail" loading="lazy" />
+    </div>
     <div class="get_one_now_container" style={{textAlign: 'center'}}>
         <a class="get_one_now_item" href="https://wiki.seeedstudio.com/getting_started_with_ee02/" target="_blank" rel="noopener noreferrer">
                 <strong><span><font color={'FFFFFF'} size={"4"}>XIAO ePaper DIY Kit EE02 Wiki</font></span></strong>
@@ -234,12 +237,12 @@ The reTerminal Sticky is a **3.97-inch monochrome ePaper display** built as an A
 </div>
 
 #### Introduction
-The **EE02** is a high-performance **ESP32-S3** driver board optimized for **13.3-inch** E-ink displays. It features integrated Wi-Fi and Bluetooth for seamless wireless connectivity in IoT applications. The EE02 simplifies large-format display control and fully supports the **[SenseCraft Seeedash](https://sensecraft.seeed.cc/hmi)** platform for effortless no-code content management.
+The **EE02** is a high-performance **ESP32-S3** driver board optimized for **13.3-inch** and **7.09-inch** E-ink displays. It features integrated Wi-Fi and Bluetooth for seamless wireless connectivity in IoT applications. The EE02 simplifies large-format display control and fully supports the **[SenseCraft Seeedash](https://sensecraft.seeed.cc/hmi)** platform for effortless no-code content management.
 
 #### Features
 
 - **Powerful Controller**: Built around the ESP32-S3, offering robust processing power and wireless capabilities.
-- **Dedicated for Large Screens**: Specifically optimized to drive 13.3-inch E-ink displays with high stability and clarity.
+- **Optimized for High-Resolution Color ePaper**: Specifically designed to drive high-resolution, full-color ePaper displays, delivering stable performance, vibrant colors, and exceptional image clarity.
 - **Wireless Connectivity**: Supports Wi-Fi and Bluetooth 5.0 (LE), enabling remote data updates and cloud integration.
 - **Low Power Consumption**: Designed for energy efficiency, suitable for battery-powered applications.
 - **Versatile Interfaces**: Includes Type-C for power/programming and standard connectors for E-ink screens.
